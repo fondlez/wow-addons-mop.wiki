@@ -54,7 +54,7 @@ Hunter
 ------
  
 Interface Enhancements 
-------
+----------------------
 
 Inventory 
 ---------
