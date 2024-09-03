@@ -55,7 +55,7 @@ Hunter
  
 Interface Enhancements 
 ----------------------
-* `Addon Control Panel<A>`_
+* `Addon Control Panel<https://github.com/fondlez/wow-addons-mop/wiki#a>`_
 
 Inventory 
 ---------
