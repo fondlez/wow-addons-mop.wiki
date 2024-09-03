@@ -10,4 +10,5 @@ Browse by Name
 ==============
 
 A
-- **Addon Control Panel** - ACP allows you to manage your addons in-game
+- 
+**Addon Control Panel** - ACP allows you to manage your addons in-game
