@@ -55,7 +55,7 @@ Hunter
  
 Interface Enhancements 
 ----------------------
-* <a name='A'/>Addon Control Panel
+* `Addon Control Panel`_
 
 Inventory 
 ---------
@@ -115,4 +115,5 @@ Browse by Name
 
 A
 - 
-* [A](#A)**Addon Control Panel** - ACP allows you to manage your addons in-game
+.. _addon control panel:
+* **Addon Control Panel** - ACP allows you to manage your addons in-game
