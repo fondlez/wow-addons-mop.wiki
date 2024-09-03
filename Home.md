@@ -51,7 +51,7 @@
 
 
 ### Interface Enhancements 
-
+* [Addon Control Panel](#addon-control-panel)
 
 ### Inventory 
 
@@ -109,4 +109,4 @@
 ### A
 
 * **Aargh**  This is a test
-* **Addon Control Panel**  ACP allows you to manage your addons ingame
+* <a name="#addon-control-panel"/>**Addon Control Panel**  ACP allows you to manage your addons ingame
