@@ -116,8 +116,6 @@ Browse by Name
 A
 - 
 
-* **BigWigs** - This is a test.
-
+* **BigWigs** - This is a test
 .. _`Addon Control Panel`:
-
 * **Addon Control Panel** - ACP allows you to manage your addons in-game
