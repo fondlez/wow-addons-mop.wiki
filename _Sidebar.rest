@@ -2,5 +2,37 @@ Home
 ----
 
 * By Category
-   * Action Bars
+   * Action Bars 
    * Auction
+   * Audio 
+   * Battlegrounds/PvP 
+   * Buffs 
+   * Caster 
+   * Chat/Communication 
+   * Combat 
+   * Compilations 
+   * Data Export 
+   * Development Tools 
+   * Druid 
+   * Frame Modification 
+   * Guild
+   * Healer 
+   * Hunter 
+   * Interface Enhancements 
+   * Inventory 
+   * Library 
+   * Mage 
+   * Mail 
+   * Map 
+   * Miscellaneous
+   * Paladin
+   * Priest
+   * Quest
+   * Raid
+   * Rogue
+   * Shaman
+   * Tank
+   * Tradeskill
+   * UnitFrame
+   * Warlock
+   * Warrior
