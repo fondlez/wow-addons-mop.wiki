@@ -55,7 +55,7 @@ Hunter
  
 Interface Enhancements 
 ----------------------
-* `Addon Control Panel <#a>`_
+* `Addon Control Panel <a>`_
 
 Inventory 
 ---------
