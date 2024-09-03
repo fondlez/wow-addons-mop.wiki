@@ -1,7 +1,7 @@
-Home
+`Home`_
 ----
 
-* By Category
+* `By Category`_
    * Action Bars 
    * Auction
    * Audio 
@@ -36,7 +36,7 @@ Home
    * UnitFrame
    * Warlock
    * Warrior
-* By Name
+* `By Name`_
    * A
    * B
    * C
