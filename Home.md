@@ -80,7 +80,7 @@
 
 
 ### Map 
-
+* [AtlasLoot](#atlasloot)
 
 ### Miscellaneous
 
@@ -118,3 +118,4 @@
 * <a id='analyst'></a>**[Analyst](https://github.com/fondlez/wow-addons-mop/raw/main/a/Analyst-1.2.1.zip)** - collects, analyzes and presents information about the in-game economy.
 * <a id='angry'></a>**[Angry Assignments](https://github.com/fondlez/wow-addons-mop/raw/main/a/AngryAssignments-v1.4.zip)** - store and share assignments for different raid bosses.
 * <a id='ark'></a>**[ArkInventory](https://github.com/fondlez/wow-addons-mop/raw/main/a/ArkInventory-3.03.36.zip)** - bag addon showing items from all characters.
+*  <a id='atlasloot'></a>**[AtlasLoot](https://github.com/fondlez/wow-addons-mop/raw/main/a/AtlasLoot-v7.07.03.zip)** - shows the possible loot from the bosses.
