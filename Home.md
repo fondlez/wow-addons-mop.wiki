@@ -109,4 +109,4 @@
 ### A
 
 * **Aargh** - This is a test
-* <a id='addon-control-panel'></a>**Addon Control Panel** - ACP allows you to manage your addons ingame
+* <a id='addon-control-panel'></a>**[Addon Control Panel](/fondlez/wow-addons-mop/raw/main/ACP-3.4.9.zip)** - ACP allows you to manage your addons ingame
