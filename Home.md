@@ -51,7 +51,7 @@
 
 
 ### Interface Enhancements 
-* [Addon Control Panel](#test3)
+* [Addon Control Panel](#test-3)
 
 ### Inventory 
 
@@ -109,4 +109,4 @@
 ### A
 
 * **Aargh**  This is a test
-* **Addon Control Panel**<a id='test3'></a>  ACP allows you to manage your addons ingame
+* **Addon Control Panel**<a id='test-3'></a>  ACP allows you to manage your addons ingame
