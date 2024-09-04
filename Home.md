@@ -83,6 +83,7 @@
 * [AtlasLoot](#atlasloot)
 * [AtlasMajorCities Enhanced](#atlascities)
 * [AtlasQuest](#atlasquest)
+* [Atlas Battlegrounds](#atlasbattlegrounds)
 
 ### Miscellaneous
 
@@ -123,6 +124,7 @@
 * <a id='atlasloot'></a>**[AtlasLoot](https://github.com/fondlez/wow-addons-mop/raw/main/a/AtlasLoot-v7.07.03.zip)** - shows the possible loot from the bosses.
 * <a id='atlascities'></a>**[AtlasMajorCities Enhanced](https://github.com/fondlez/wow-addons-mop/raw/main/a/AtlasMajorCitiesEnhanced-v1.02-5.4.0.zip)** - major cities NPC browser.
 * <a id='atlasquest'></a>**[AtlasQuest](https://github.com/fondlez/wow-addons-mop/raw/main/a/AtlasQuest4.8.8_20140225.zip)** - shows the Quests for dungeons and battlegrounds.
+* <a id='atlasbattlegrounds'></a>**[Atlas Battlegrounds](https://github.com/fondlez/wow-addons-mop/raw/main/a/Atlas_Battlegrounds_v1.26.00.zip)** - battleground maps.
 * <a id=''></a>**[]()** - .
 
 ### B
