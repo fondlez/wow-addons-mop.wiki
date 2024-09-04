@@ -12,7 +12,7 @@
 
 
 ### Battlegrounds/PvP 
-
+* [Afflicted](#afflicted)
 
 ### Buffs 
 
@@ -100,7 +100,7 @@
 
 
 ### Warlock
-* [Afflicted](#afflicted)
+
 
 ### Warrior
 
