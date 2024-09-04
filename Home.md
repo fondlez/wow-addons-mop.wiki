@@ -21,7 +21,7 @@
 
 
 ### Chat/Communication 
-
+* [Angry Assignments](#angry)
 
 ### Combat
 * [Acheron](#acheron)
@@ -84,7 +84,7 @@
 
 
 ### Raid
-
+* [Angry Assignments](#angry)
 
 ### Rogue
 
@@ -122,3 +122,4 @@
 * <a id='aloft'></a>**[Aloft](https://github.com/fondlez/wow-addons-mop/raw/main/a/Aloft-5.2.8-2574.zip)** - customize and enhance nameplates.
 * <a id='altoholic'></a>**[Altoholic](https://github.com/fondlez/wow-addons-mop/raw/main/a/Altoholic-5.4.001-r139.zip)** - provides information about your alts.
 * <a id='analyst'></a>**[Analyst](https://github.com/fondlez/wow-addons-mop/raw/main/a/Analyst-1.2.1.zip)** - collects, analyzes and presents information about the in-game economy.
+* <a id='angry'></a>**[Angry Assignments](https://github.com/fondlez/wow-addons-mop/raw/main/a/AngryAssignments-v1.4.zip)** - store and share assignments for different raid bosses.
