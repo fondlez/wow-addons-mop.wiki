@@ -31,7 +31,7 @@
 
 
 ### Data Export 
-
+* [Altoholic](#altoholic)
 
 ### Development Tools 
 
@@ -119,3 +119,4 @@
 * <a id='afflicted'></a>**[Afflicted](https://github.com/fondlez/wow-addons-mop/raw/main/a/Afflicted-2.3.4.zip)** - PvP timer and cool down tracking mod.
 * <a id='ailo'></a>**[Ailo](https://github.com/fondlez/wow-addons-mop/raw/main/a/Ailo-2.9.4.zip)** - Am I locked out? Remembers which of your chars are saved to which instance.
 * <a id='aloft'></a>**[Aloft](https://github.com/fondlez/wow-addons-mop/raw/main/a/Aloft-5.2.8-2574.zip)** - customize and enhance nameplates.
+* <a id='altoholic'></a>**[Altoholic](https://github.com/fondlez/wow-addons-mop/raw/main/a/Altoholic-5.4.001-r139.zip)** - provides information about your alts.
