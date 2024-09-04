@@ -109,4 +109,4 @@
 ### A
 
 * <a id='addon-control-panel'></a>**[Addon Control Panel](https://github.com/fondlez/wow-addons-mop/raw/main/a/ACP-3.4.9.zip)** - ACP allows you to manage your addons ingame
-* <a id='acheron'></a>**[Acheron](https://github.com/fondlez/wow-addons-mop/blob/raw/a/Acheron-r105.zip)
+* <a id='acheron'></a>**[Acheron](https://github.com/fondlez/wow-addons-mop/blob/raw/a/Acheron-r105.zip)** - death reports
