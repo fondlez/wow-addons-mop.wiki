@@ -10,7 +10,7 @@
     - [Buffs ](#buffs-)
     - [Caster ](#caster-)
     - [Chat/Communication ](#chatcommunication-)
-    - [*Classes*](#classes)
+    - [*Class*](#class)
       - [Druid ](#druid-)
       - [Hunter](#hunter)
       - [Mage ](#mage-)
