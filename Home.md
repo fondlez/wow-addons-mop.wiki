@@ -25,6 +25,7 @@
 
 ### Combat
 * [Acheron](#acheron)
+* [Ailo](#ailo)
 
 ### Compilations 
 
@@ -115,3 +116,4 @@
 * <a id='adibags'></a>**[AdiBags](https://github.com/fondlez/wow-addons-mop/raw/main/a/AdiBags-v1.6.16-1-g0670368.zip)** - Adirelle's bag addon.
 * <a id='atsw'></a>**[Advanced Trade Skill Window](https://github.com/fondlez/wow-addons-mop/raw/main/a/AdvancedTradeSkillWindow-v0.10.4.zip)** - an improved window for your tradeskills.
 * <a id='afflicted'></a>**[Afflicted](https://github.com/fondlez/wow-addons-mop/raw/main/a/Afflicted-2.3.4.zip)** - PvP timer and cool down tracking mod.
+* <a id='ailo'></a>**[Ailo](https://github.com/fondlez/wow-addons-mop/raw/main/a/Ailo-2.9.4.zip)** - Am I locked out? Remembers which of your chars are saved to which instance.
