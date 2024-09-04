@@ -23,7 +23,7 @@
 ### Chat/Communication 
 * [Angry Assignments](#angry)
 
-### *Classes*
+### *Class*
 
 #### Druid 
 
