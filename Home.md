@@ -23,6 +23,26 @@
 ### Chat/Communication 
 * [Angry Assignments](#angry)
 
+### *Classes*
+
+#### Druid 
+
+#### Hunter
+
+#### Mage 
+
+#### Paladin
+
+#### Priest
+
+#### Rogue
+
+#### Shaman
+
+#### Warlock
+
+#### Warrior
+
 ### Combat
 * [Acheron](#acheron)
 * [Ailo](#ailo)
@@ -37,20 +57,13 @@
 ### Development Tools 
 
 
-### Druid 
-
-
 ### Frame Modification 
 
 
 ### Guild
 
 
-### Healer 
-
-
-### Hunter
-
+### Healer
 
 ### Interface Enhancements 
 * [Addon Control Panel](#addon-control-panel)
@@ -58,11 +71,9 @@
 
 ### Inventory 
 * [AdiBags](#adibags)
+* [ArkInventory](#ark)
 
 ### Library 
-
-
-### Mage 
 
 
 ### Mail
@@ -73,24 +84,11 @@
 
 ### Miscellaneous
 
-
-### Paladin
-
-
-### Priest
-
-
 ### Quest
 
 
 ### Raid
 * [Angry Assignments](#angry)
-
-### Rogue
-
-
-### Shaman
-
 
 ### Tank
 
@@ -100,12 +98,6 @@
 * [Advanced Trade Skill Window](#atsw)
 
 ### UnitFrame
-
-
-### Warlock
-
-
-### Warrior
 
 
 ## Browse by Name
@@ -123,3 +115,4 @@
 * <a id='altoholic'></a>**[Altoholic](https://github.com/fondlez/wow-addons-mop/raw/main/a/Altoholic-5.4.001-r139.zip)** - provides information about your alts.
 * <a id='analyst'></a>**[Analyst](https://github.com/fondlez/wow-addons-mop/raw/main/a/Analyst-1.2.1.zip)** - collects, analyzes and presents information about the in-game economy.
 * <a id='angry'></a>**[Angry Assignments](https://github.com/fondlez/wow-addons-mop/raw/main/a/AngryAssignments-v1.4.zip)** - store and share assignments for different raid bosses.
+* <a id='ark'></a>**[ArkInventory](https://github.com/fondlez/wow-addons-mop/raw/main/a/ArkInventory-3.03.36.zip)** - bag addon showing items from all characters.
