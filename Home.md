@@ -102,6 +102,8 @@
 
 ## Browse by Name
 
+a|b|c|d|e|f|g|h|i|j|k|l|m|n|o|p|q|r|s|u|v|w|x|y|z
+
 ### A
 
 * <a id='addon-control-panel'></a>**[Addon Control Panel](https://github.com/fondlez/wow-addons-mop/raw/main/a/ACP-3.4.9.zip)** - ACP allows you to manage your addons in-game.
