@@ -100,7 +100,7 @@
 
 
 ### Warlock
-
+* [Afflicted](#afflicted)
 
 ### Warrior
 
@@ -114,3 +114,4 @@
 * <a id='ackis'></a>**[Ackis Recipe List](https://github.com/fondlez/wow-addons-mop/raw/main/a/AckisRecipeList-3.0.5.zip)** - scan your trade skills and provide information on how to obtain recipes.
 * <a id='adibags'></a>**[AdiBags](https://github.com/fondlez/wow-addons-mop/raw/main/a/AdiBags-v1.6.16-1-g0670368.zip)** - Adirelle's bag addon.
 * <a id='atsw'></a>**[Advanced Trade Skill Window](https://github.com/fondlez/wow-addons-mop/raw/main/a/AdvancedTradeSkillWindow-v0.10.4.zip)** - an improved window for your tradeskills.
+* <a id='afflicted'></a>**[Afflicted](https://github.com/fondlez/wow-addons-mop/raw/main/a/Afflicted-2.3.4.zip)** - PvP timer and cool down tracking mod.
