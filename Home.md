@@ -108,5 +108,5 @@
 
 ### A
 
-* **Aargh**  This is a test
-* <a id='addon-control-panel'></a>**Addon Control Panel** ACP allows you to manage your addons ingame
+* **Aargh** - This is a test
+* <a id='addon-control-panel'></a>**Addon Control Panel** - ACP allows you to manage your addons ingame
