@@ -81,7 +81,7 @@
 
 ### Map 
 * [AtlasLoot](#atlasloot)
-* [AtlasMajorCities Enhanced](#altascities)
+* [AtlasMajorCities Enhanced](#atlascities)
 
 ### Miscellaneous
 
