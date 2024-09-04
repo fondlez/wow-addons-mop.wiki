@@ -54,7 +54,7 @@
 * [Addon Control Panel](#addon-control-panel)
 
 ### Inventory 
-
+* [AdiBags](#adibags)
 
 ### Library 
 
@@ -111,3 +111,4 @@
 * <a id='addon-control-panel'></a>**[Addon Control Panel](https://github.com/fondlez/wow-addons-mop/raw/main/a/ACP-3.4.9.zip)** - ACP allows you to manage your addons in-game.
 * <a id='acheron'></a>**[Acheron](https://github.com/fondlez/wow-addons-mop/raw/main/a/Acheron-r105.zip)** - death reports.
 * <a id='ackis'></a>**[Ackis Recipe List](https://github.com/fondlez/wow-addons-mop/raw/main/a/AckisRecipeList-3.0.5.zip)** - scan your trade skills and provide information on how to obtain recipes.
+* <a id='adibags'></a>**[AdiBags](https://github.com/fondlez/wow-addons-mop/raw/main/a/AdiBags-v1.6.16-1-g0670368.zip)** - Adirelle's bag addon.
