@@ -82,6 +82,7 @@
 ### Map 
 * [AtlasLoot](#atlasloot)
 * [AtlasMajorCities Enhanced](#atlascities)
+* [AtlasQuest](#atlasquest)
 
 ### Miscellaneous
 
@@ -121,6 +122,8 @@
 * <a id='ark'></a>**[ArkInventory](https://github.com/fondlez/wow-addons-mop/raw/main/a/ArkInventory-3.03.36.zip)** - bag addon showing items from all characters.
 * <a id='atlasloot'></a>**[AtlasLoot](https://github.com/fondlez/wow-addons-mop/raw/main/a/AtlasLoot-v7.07.03.zip)** - shows the possible loot from the bosses.
 * <a id='atlascities'></a>**[AtlasMajorCities Enhanced](https://github.com/fondlez/wow-addons-mop/raw/main/a/AtlasMajorCitiesEnhanced-v1.02-5.4.0.zip)** - major cities NPC browser.
+* <a id='atlasquest'></a>**[AtlasQuest](https://github.com/fondlez/wow-addons-mop/blob/main/a/AtlasQuest4.8.8_20140225.zip)** - shows the Quests for dungeons and battlegrounds.
+* <a id=''></a>**[]()** - .
 
 ### B
 ### C
