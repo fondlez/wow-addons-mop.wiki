@@ -297,6 +297,16 @@
 * <a id='ouf-p3lim'></a>**[oUF_P3lim](<https://github.com/fondlez/wow-addons-mop/raw/main/o/oUF_P3lim-50400.20-Release.zip>)** - Minimalistic layout
 
 ### P
+
+* <a id='passloot'></a>**[PassLoot](<https://github.com/fondlez/wow-addons-mop/raw/main/p/PassLoot-r141.zip>)** - Auto roll greed, need, pass or manually roll on items.
+* <a id='pawn'></a>**[Pawn](<https://github.com/fondlez/wow-addons-mop/raw/main/p/Pawn-1.8.11.zip>)** - Pawn calculates scores for items that let you easily see which one is better for you.
+* <a id='phoeni-le-eb1b'></a>**[PhoenixStyle](<https://github.com/fondlez/wow-addons-mop/raw/main/p/PhoenixStyle5.431.zip>)** - famous WoW addon that tracks many fails, and other useful and interesting information on boss fights and has some interesting thing for raid leaders
+* <a id='pitbull4'></a>**[PitBull4](<https://github.com/fondlez/wow-addons-mop/raw/main/p/PitBull4-v4.0.0-beta51.zip>)** - Dog-themed unit frames. Woof. Arf. Yip.
+* <a id='platebuffs'></a>**[PlateBuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/p/PlateBuffs-r228.zip>)** - Show buffs on nameplates. FanUpd by Alea
+* <a id='postal'></a>**[Postal](<https://github.com/fondlez/wow-addons-mop/raw/main/p/Postal-v3.5.2.zip>)** - Postal: Enhanced Mailbox support
+* <a id='prat-3-0'></a>**[Prat-3.0](<https://github.com/fondlez/wow-addons-mop/raw/main/p/Prat-3.0-r935.zip>)** - A framework for chat ehancement modules.
+* <a id='profes-sva-gjao'></a>**[ProfessionsVault](<https://github.com/fondlez/wow-addons-mop/raw/main/p/ProfessionsVault-7.1.9.zip>)** - Simple and super light-weight tracking of profession links for all your alts.
+
 ### Q
 ### R
 ### S
