@@ -252,6 +252,12 @@
 * <a id='kgpanels'></a>**[kgPanels](<https://github.com/fondlez/wow-addons-mop/raw/main/k/kgPanels-1.18.zip>)** - Create panels for customizing your UI, sucessor to eePanels
 
 ### L
+
+* <a id='larger-oic-nds9'></a>**[LargerMacroIconSelection](<https://github.com/fondlez/wow-addons-mop/raw/main/l/LargerMacroIconSelection-v1.0.2.zip>)** - Shows you a much bigger macro icon selection frame instead of the standard 5x4 one
+* <a id='leatri-plu-5rdh'></a>**[Leatrix_Plus](<https://github.com/fondlez/wow-addons-mop/raw/main/l/LeatrixPlus_5.4.8.zip>)** - quality of life improvements to enhance the default user interface
+* <a id='loseco-l-onmj'></a>**[LoseControl](<https://github.com/fondlez/wow-addons-mop/raw/main/l/LoseControl-5.41.zip>)** - Displays the duration of CC effects on your character
+* <a id='ludwig'></a>**[Ludwig](<https://github.com/fondlez/wow-addons-mop/raw/main/l/Ludwig_6.0.0.zip>)** - Item Database
+
 ### M
 ### N
 ### O
