@@ -276,6 +276,14 @@
 * <a id='mature-uag-is0v'></a>**[MatureLanguageFilterOFF](<https://github.com/fondlez/wow-addons-mop/raw/main/m/maturelanguagefilteroff-4.3.0.7-mop.zip>)** - Turn the filter off and KEEP it off because it keeps getting turned on, even in-game sometimes.
 
 ### N
+
+* <a id='namepl-ool-b7vs'></a>**[NameplateCooldowns](<https://github.com/fondlez/wow-addons-mop/raw/main/n/NameplateCooldowns-50400.17.zip>)** - Shows the cooldowns of an enemy player above their nameplates
+* <a id='noguild'></a>**[NoGuild](<https://github.com/fondlez/wow-addons-mop/raw/main/n/NoGuild-f838fcb79d3b7eabb91180332a2045ffdab7717d.zip>)** - Block guild advertisements in whispers and public chat channels.
+* <a id='nugcom-r-zkjy'></a>**[NugComboBar](<https://github.com/fondlez/wow-addons-mop/raw/main/n/NugComboBar-5.2.17.zip>)** - Combopoints counter
+* <a id='npcscan'></a>**[_NPCScan](<https://github.com/fondlez/wow-addons-mop/raw/main/n/_NPCScan-5.4.8.6.zip>)** - Scans NPCs around you for rare ones.
+* <a id='npcsca-ove-fwxw'></a>**[_NPCScan.Overlay](<https://github.com/fondlez/wow-addons-mop/raw/main/n/_NPCScan.Overlay-5.4.8.5.zip>)** - Adds mob patrol paths to your map.
+* <a id='npc-sil-n88g'></a>**[npc-silencer](<https://github.com/fondlez/wow-addons-mop/raw/main/n/npc-silencer-version-r257.zip>)** - Silent NPC's, so they no longer spam the chat fully. Example: Topper McNabb
+
 ### O
 ### P
 ### Q
