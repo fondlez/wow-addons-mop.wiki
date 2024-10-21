@@ -192,6 +192,18 @@
 * <a id='xct-'></a>**[Dandruff xCT+](<https://github.com/fondlez/wow-addons-mop/raw/main/d/dandruff-xCT_3.7.1_5.4.8_.zip>)** - An Add-On that enhances and out-performs the default Floating Combat Text!
 
 ### E
+
+* <a id='elephant'></a>**[Elephant](<https://github.com/fondlez/wow-addons-mop/raw/main/e/Elephant-3.3.7.zip>)** - A friendly companion that remembers the chat.
+* <a id='elkbuf-s-ezxo'></a>**[ElkBuffBars](<https://github.com/fondlez/wow-addons-mop/raw/main/e/ElkBuffBars-r176.zip>)** - EBB adds groups of bars to your screen showing you which (de)buffs currently affect your toon or some other units.
+* <a id='engbags'></a>**[engbags](<https://github.com/fondlez/wow-addons-mop/raw/main/e/EngBags-5.1.zip>)** - AutoSorting Bags
+* <a id='epicmu-lay-u5xf'></a>**[EpicMusicPlayer](<https://github.com/fondlez/wow-addons-mop/raw/main/e/EpicMusicPlayer-r66-plus-PlaylistManager.zip>)** - Mp3Player
+* <a id='errorf-r-sbqn'></a>**[ErrorFilter](<https://github.com/fondlez/wow-addons-mop/raw/main/e/ErrorFilter-v2.10.zip>)** - Filters the errors dislayed in the UIErrorsFrame.
+* <a id='errorm-er-wqgp'></a>**[ErrorMonster](<https://github.com/fondlez/wow-addons-mop/raw/main/e/ErrorMonster-r96-release.zip>)** - Redirecter for errors, system messages and information messages.
+* <a id='exrt'></a>**[ExRT](<https://github.com/fondlez/wow-addons-mop/raw/main/e/ExRT2567.zip>)** - Exorsus Raid Tools
+* <a id='extrabar'></a>**[ExtraBar](<https://github.com/fondlez/wow-addons-mop/raw/main/e/ExtraBar_v0.7.16.zip>)** - Adds an extra moveable bar of buttons to the interface without changing the existing bars
+* <a id='extracd'></a>**[ExtraCD](<https://github.com/fondlez/wow-addons-mop/raw/main/e/ExtraCD-1.2.3.zip>)** - Internal CDs of Talent, Item and Enchant
+* <a id='ealign-ted-lyho'></a>**[eAlignUpdated](<https://github.com/fondlez/wow-addons-mop/raw/main/e/eAlignUpdated.zip>)** - A simple alignment grid.
+
 ### F
 ### G
 ### H
