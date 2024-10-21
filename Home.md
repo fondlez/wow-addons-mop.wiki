@@ -259,6 +259,22 @@
 * <a id='ludwig'></a>**[Ludwig](<https://github.com/fondlez/wow-addons-mop/raw/main/l/Ludwig_6.0.0.zip>)** - Item Database
 
 ### M
+
+* <a id='macrot-it-3xwd'></a>**[MacroToolkit](<https://github.com/fondlez/wow-addons-mop/raw/main/m/MacroToolkit-v5.4.0.4.zip>)** - Enhanced macro frame with additional tools
+* <a id='magicm-r-17ev'></a>**[MagicMarker](<https://github.com/fondlez/wow-addons-mop/raw/main/m/MagicMarker-1.0.193.zip>)** - Automated smart raid marking to speed up trash clearing in instance runs
+* <a id='mailminder'></a>**[MailMinder](<https://github.com/fondlez/wow-addons-mop/raw/main/m/MailMinder-5.2.0-1.0-1-ge953615.zip>)** - Records mail when visiting the mailbox to make keeping track of mail and expiration dates easy.
+* <a id='mapofscars'></a>**[MapOfScars](<https://github.com/fondlez/wow-addons-mop/raw/main/m/MapOfScars-1.2.zip>)** - SkyCompass
+* <a id='mapster'></a>**[Mapster](<https://github.com/fondlez/wow-addons-mop/raw/main/m/Mapster_5.4.8.zip>)** - Simple Map Mod
+* <a id='masque'></a>**[Masque](<https://github.com/fondlez/wow-addons-mop/raw/main/m/Masque-5.4.396.zip>)** - A dynamic button skinning add-on.
+* <a id='mikscr-ngb-pdpb'></a>**[MikScrollingBattleText](<https://github.com/fondlez/wow-addons-mop/raw/main/m/MikScrollingBattleText-5.7.131.zip>)** - Scrolls battle information around the character model.
+* <a id='minimalist'></a>**[Minimalist](<https://github.com/fondlez/wow-addons-mop/raw/main/m/Minimalist-r125.zip>)** - A Collection of Automations and Interface Tweaks.
+* <a id='mistra-blo-q4bo'></a>**[MistrasDiabloOrbs](<https://github.com/fondlez/wow-addons-mop/raw/main/m/MistrasDiabloOrbs.zip>)** - Fully customizable Diablo Orbs, for WoW!
+* <a id='mogit'></a>**[MogIt](<https://github.com/fondlez/wow-addons-mop/raw/main/m/MogIt-3.3.2.zip>)** - Transmogrification Assistant
+* <a id='mousel-and-0tzt'></a>**[MouselookHandler](<https://github.com/fondlez/wow-addons-mop/raw/main/m/MouselookHandler-v1.3.4.zip>)** - Allows controlling when mouselook is started and stopped.
+* <a id='movean-ng-7ktq'></a>**[MoveAnything](<https://github.com/fondlez/wow-addons-mop/raw/main/m/MoveAnything_14.0.8.zip>)** - Move, scale, hide and adjust transparency of just about any screen element in the game.
+* <a id='multishot'></a>**[Multishot](<https://github.com/fondlez/wow-addons-mop/raw/main/m/Multishot-3.1.1.zip>)** - Takes screenshots of memorable events in your World of Warcraft career.
+* <a id='mature-uag-is0v'></a>**[MatureLanguageFilterOFF](<https://github.com/fondlez/wow-addons-mop/raw/main/m/maturelanguagefilteroff-4.3.0.7-mop.zip>)** - Turn the filter off and KEEP it off because it keeps getting turned on, even in-game sometimes.
+
 ### N
 ### O
 ### P
