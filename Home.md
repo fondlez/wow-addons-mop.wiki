@@ -374,6 +374,9 @@
 * <a id='unitfr-imp-ne3z'></a>**[UnitFramesImproved](<https://github.com/fondlez/wow-addons-mop/raw/main/u/UnitFramesImproved_1.4.11.zip>)** - Extends the Blizzard unitframes for better visuals, with a minimal footprint.
 
 ### V
+
+* <a id='vuhdo'></a>**[VuhDo](<https://github.com/fondlez/wow-addons-mop/raw/main/v/VuhDo_3.53.zip>)** - Raid Frames providing click-heal functionality, buff and debuff control, main tank management and much more
+
 ### W
 ### X
 ### Y
