@@ -308,6 +308,13 @@
 * <a id='profes-sva-gjao'></a>**[ProfessionsVault](<https://github.com/fondlez/wow-addons-mop/raw/main/p/ProfessionsVault-7.1.9.zip>)** - Simple and super light-weight tracking of profession links for all your alts.
 
 ### Q
+
+* <a id='quartz'></a>**[Quartz](<https://github.com/fondlez/wow-addons-mop/raw/main/q/Quartz-3.1.4-1-gd02546c.zip>)** - Modular casting bar.
+* <a id='questa-nce-hxcz'></a>**[QuestAnnouncer4](<https://github.com/fondlez/wow-addons-mop/raw/main/q/QuestAnnouncer4.zip>)** - Sends a party message as you advance in a quest.
+* <a id='questc-eti-msgk'></a>**[QuestCompletist](<https://github.com/fondlez/wow-addons-mop/raw/main/q/QuestCompletist_v1.00.zip>)** - Enables you to see what quests you have completed, and what ones you have left to do.
+* <a id='questguru'></a>**[QuestGuru](<https://github.com/fondlez/wow-addons-mop/raw/main/q/QuestGuru2.2.18-50400.zip>)** - Quest Log Enhancement
+* <a id='quickquest'></a>**[QuickQuest](<https://github.com/fondlez/wow-addons-mop/raw/main/q/QuickQuest-50400.14-Release.zip>)** - Quest automization wizardry
+
 ### R
 ### S
 ### T
