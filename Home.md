@@ -228,6 +228,11 @@
 * <a id='grypho-mov-ncyl'></a>**[GryphonsRemover](<https://github.com/fondlez/wow-addons-mop/raw/main/g/GryphonsRemover-v5.4-r13.zip>)** - Simply removes the Gryphons from your Buttonbar
 
 ### H
+
+* <a id='healbot'></a>**[HealBot](<https://github.com/fondlez/wow-addons-mop/raw/main/h/HealBot_5.4.8.4.ALL.zip>)** - Adds a panel with skinable bars for healing, decursive, buffing, ressing, range checking and aggro tracking
+* <a id='healer-ve--zo72'></a>**[Healers-Have-To-Die](<https://github.com/fondlez/wow-addons-mop/raw/main/h/Healers-Have-To-Die-2.3-NamePlateHooker-fix.zip>)** - Spot those bloody healers instantly and help them accomplish their destiny! (PVP and PVE)
+* <a id='healium'></a>**[Healium](<https://github.com/fondlez/wow-addons-mop/raw/main/h/Healium-v_2.1.13.zip>)** - A healing user-interface addon that provides up to 15 customizable buttons next to each party or raid members name. Based on FB Healbox.
+
 ### I
 ### J
 ### K
