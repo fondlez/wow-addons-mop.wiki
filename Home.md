@@ -205,6 +205,12 @@
 * <a id='ealign-ted-lyho'></a>**[eAlignUpdated](<https://github.com/fondlez/wow-addons-mop/raw/main/e/eAlignUpdated.zip>)** - A simple alignment grid.
 
 ### F
+
+* <a id='factio-r-74y4'></a>**[Factionizer](<https://github.com/fondlez/wow-addons-mop/raw/main/f/Factionizer_5.04.00.7.2_14.5.6.zip>)** - Tells you what you can do to improve your factions
+* <a id='farmhud'></a>**[FarmHud](<https://github.com/fondlez/wow-addons-mop/raw/main/f/FarmHud-6.0-Release3.zip>)** - Turns your minimap into a hud for gathering resources!
+* <a id='fishin-dy-6tzy'></a>**[FishingBuddy](<https://github.com/fondlez/wow-addons-mop/raw/main/f/FishingBuddy-v1.4c.zip>)** - Help with fishing related tasks -- clothing, fish information, etc.
+* <a id='fizzle'></a>**[Fizzle](<https://github.com/fondlez/wow-addons-mop/raw/main/f/Fizzle-50400-1.zip>)** - Show item durability and quality in the character frame.
+
 ### G
 ### H
 ### I
