@@ -370,6 +370,9 @@
 * <a id='trinke-u-7lbv'></a>**[TrinketMenu](<https://github.com/fondlez/wow-addons-mop/raw/main/t/TrinketMenu 5.0.2.zip>)** - AddOn to manage trinkets.
 
 ### U
+
+* <a id='unitfr-imp-ne3z'></a>**[UnitFramesImproved](<https://github.com/fondlez/wow-addons-mop/raw/main/u/UnitFramesImproved_1.4.11.zip>)** - Extends the Blizzard unitframes for better visuals, with a minimal footprint.
+
 ### V
 ### W
 ### X
