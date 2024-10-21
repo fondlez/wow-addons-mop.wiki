@@ -316,6 +316,22 @@
 * <a id='quickquest'></a>**[QuickQuest](<https://github.com/fondlez/wow-addons-mop/raw/main/q/QuickQuest-50400.14-Release.zip>)** - Quest automization wizardry
 
 ### R
+
+* <a id='rsa'></a>**[RSA](<https://github.com/fondlez/wow-addons-mop/raw/main/r/RSA-wod-r248.zip>)** - Easy Spell Announcements! Amongst other things.
+* <a id='raidac-eme-94by'></a>**[RaidAchievement](<https://github.com/fondlez/wow-addons-mop/raw/main/r/RaidAchievement5.425.zip>)** - Group and raid achievements tracker
+* <a id='raidbu-atu-bap4'></a>**[RaidBuffStatus](<https://github.com/fondlez/wow-addons-mop/raw/main/r/RaidBuffStatus-5.9.2.zip>)** - Reports on a configurable dashboard or to group chat on consumables, buffs, AFK, mana and many many others but in an intelligent automagic way. RBS is the last nail in the coffin of all slacking level max-level raiders
+* <a id='ranged-ay-gd2z'></a>**[RangeDisplay](<https://github.com/fondlez/wow-addons-mop/raw/main/r/RangeDisplay-r359.zip>)** - Estimated range display. Type /rangedisplay for config
+* <a id='raresp-ver-z6tq'></a>**[RareSpawnOverlay](<https://github.com/fondlez/wow-addons-mop/raw/main/r/RareSpawnOverlay5.2.zip>)** - World Map Overlay for rare NPC's
+* <a id='rating-er-4cde'></a>**[RatingBuster](<https://github.com/fondlez/wow-addons-mop/raw/main/r/RatingBuster-r398.zip>)** - Item stat breakdown, analysis and comparison
+* <a id='raven'></a>**[Raven](<https://github.com/fondlez/wow-addons-mop/raw/main/r/Raven-r317.zip>)** - Monitors spells, provides timers, cooldowns, action bar highlights, helpful notifications
+* <a id='reagen-toc-m4d6'></a>**[ReagentRestocker](<https://github.com/fondlez/wow-addons-mop/raw/main/r/ReagentRestocker-v8.2.zip>)** - Automatically restocks your reagents, arrows, etc. when you visit the appropriate vendors or your bank.
+* <a id='recap'></a>**[Recap](<https://github.com/fondlez/wow-addons-mop/raw/main/r/Recap_4dot773.zip>)** - Displays the damage and healing of all participants in combat
+* <a id='recount'></a>**[Recount](<https://github.com/fondlez/wow-addons-mop/raw/main/r/Recount-2014-09-06-r1269.zip>)** - Records Damage and Healing for Graph Based Display.
+* <a id='reforg-e-0rlj'></a>**[ReforgeLite](<https://github.com/fondlez/wow-addons-mop/raw/main/r/ReforgeLite-v1.38.zip>)** - Calculates optimal reforging for given weights/caps.
+* <a id='rightclick'></a>**[RightClick](<https://github.com/fondlez/wow-addons-mop/raw/main/r/RightClick-1.0.0-fondlez.zip>)** - Disables right click to attack enemy units
+* <a id='rightc-mod-4prh'></a>**[RightClickModifier](<https://github.com/fondlez/wow-addons-mop/raw/main/r/RightClickModifier.zip>)** - allows you to modify the behavior of right clicking in game. You can enable or disable right click targeting, as well as double click targeting, in and out of combat. You can also set a value for the time between double clicks. This behavior affects units and objects.
+* <a id='routes'></a>**[Routes](<https://github.com/fondlez/wow-addons-mop/raw/main/r/Routes-v1.4.2-8-g4b93fad.zip>)** - Routes on your worldmap and minimap!
+
 ### S
 ### T
 ### U
