@@ -234,6 +234,14 @@
 * <a id='healium'></a>**[Healium](<https://github.com/fondlez/wow-addons-mop/raw/main/h/Healium-v_2.1.13.zip>)** - A healing user-interface addon that provides up to 15 customizable buttons next to each party or raid members name. Based on FB Healbox.
 
 ### I
+
+* <a id='icehud'></a>**[IceHUD](<https://github.com/fondlez/wow-addons-mop/raw/main/i/IceHUD-r20140428233844.zip>)** - Another HUD addon
+* <a id='immature'></a>**[Immature](<https://github.com/fondlez/wow-addons-mop/raw/main/i/Immature-[Jx+fondlez]-v1.0.1.zip>)** - This AddOn is a work-around solution to the persistent mature chat filter bug.
+* <a id='itemle-isp-vapm'></a>**[ItemLevelDisplay](<https://github.com/fondlez/wow-addons-mop/raw/main/i/ItemLevelDisplay-1.3.2.zip>)** - Useful automation routines
+* <a id='inspectfix'></a>**[!InspectFix](<https://github.com/fondlez/wow-addons-mop/raw/main/i/_InspectFix-4.4.2.zip>)** - Fixes some bugs that arise in the Blizzard UI while inspecting characters
+* <a id='ilvlr'></a>**[iLvLr](<https://github.com/fondlez/wow-addons-mop/raw/main/i/iLvLr-2.1.102.zip>)** - Tool to help gearing a character
+* <a id='idtip'></a>**[idTip](<https://github.com/fondlez/wow-addons-mop/raw/main/i/idTip-6.1.3.zip>)** - Adds IDs to the ingame tooltips.
+
 ### J
 ### K
 ### L
