@@ -382,6 +382,8 @@
 * <a id='wim'></a>**[WIM](<https://github.com/fondlez/wow-addons-mop/raw/main/w/WIM-3.6.18.zip>)** - Give whispers an instant messenger feel.
 * <a id='weakauras'></a>**[WeakAuras 2.0.8](<https://github.com/fondlez/wow-addons-mop/raw/main/w/WeakAuras-2.0.8.zip>)** - A powerful, comprehensive utilty for displaying graphics and information based on buffs, debuffs, and other triggers.
 * <a id='weakauras'></a>**[WeakAuras Maczuga (get this version)](<https://github.com/fondlez/wow-addons-mop/raw/main/w/WeakAuras-MoP-1.2.14.zip>)** - A powerful, comprehensive utility for displaying graphics and information based on buffs, debuffs, and other triggers.
+* <a id='wholly'></a>**[Wholly](<https://github.com/fondlez/wow-addons-mop/raw/main/w/Wholly-046.zip>)** - Shows quest database and map pins
+* <a id='wowpro'></a>**[WowPro](<https://github.com/fondlez/wow-addons-mop/raw/main/w/WoWPro_v2.7.0T.zip>)** - Guides created by the WoW-Pro Community. You will need either TomTom or Carbonite installed for full functionality.
 
 ### X
 ### Y
