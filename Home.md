@@ -244,6 +244,13 @@
 
 ### J
 ### K
+
+* <a id='kkonfersk'></a>**[KKonferSK](<https://github.com/fondlez/wow-addons-mop/raw/main/k/KKonferSK-r544.zip>)** - Suicide Kings loot distribution system.
+* <a id='kibsit-vel-dsbw'></a>**[KibsItemLevel](<https://github.com/fondlez/wow-addons-mop/raw/main/k/KibsItemLevel_5.4.8.zip>)** - enhances Character and Inspection panes
+* <a id='killshot'></a>**[Killshot](<https://github.com/fondlez/wow-addons-mop/raw/main/k/Killshot-v6.00.zip>)** - Killingblow notification for Raid, Party, Guild, BG and Arena.
+* <a id='kui-nam-6u34'></a>**[Kui_Nameplates](<https://github.com/fondlez/wow-addons-mop/raw/main/k/Kui_Nameplates-242.zip>)** - Prettier, lightweight, configurable nameplates.
+* <a id='kgpanels'></a>**[kgPanels](<https://github.com/fondlez/wow-addons-mop/raw/main/k/kgPanels-1.18.zip>)** - Create panels for customizing your UI, sucessor to eePanels
+
 ### L
 ### M
 ### N
