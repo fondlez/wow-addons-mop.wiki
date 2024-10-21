@@ -356,6 +356,19 @@
 * <a id='spew'></a>**[Spew](<https://github.com/fondlez/wow-addons-mop/raw/main/s/spew-3.0.3.5-Release.zip>)** - Spews out lua
 
 ### T
+
+* <a id='trades-mas-ke78'></a>**[TradeSkillMaster](<https://github.com/fondlez/wow-addons-mop/raw/main/t/TSM.MoP-v2.8.zip>)** - an addon designed to help both casual gold makers as well as experienced goblins streamline their gold-making processes. TSM's features include everything from improving the native crafting and auctioning experiences to helping you gather needed materials and sniping that low-hanging auction house fruit!
+* <a id='tellmewhen'></a>**[TellMeWhen](<https://github.com/fondlez/wow-addons-mop/raw/main/t/TellMeWhen-7.0.2-19-g023f7d6.zip>)** - Provides visual, auditory, and textual notifications about cooldowns, buffs, and pretty much every other element of combat.
+* <a id='tidyplates'></a>**[TidyPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/t/TidyPlates_6_13_4.zip>)** - enhances World of Warcraft's nameplates.
+* <a id='tidypl-cle-9w1p'></a>**[TidyPlates_CleanPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/t/TidyPlates_CleanPlates_v1.9g.zip>)** - Requires Tidy Plates! Clean Plates theme by Syronius.
+* <a id='tidypl-thr-o1st'></a>**[TidyPlates_ThreatPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/t/TidyPlates_ThreatPlates_v6.008.zip>)** - Revolutionary threat reactive nameplates by Suicidal Katt.
+* <a id='tiptac'></a>**[TipTac](<https://github.com/fondlez/wow-addons-mop/raw/main/t/TipTac14.05.24.zip>)** - Highly Customizable Tooltip Enhancement Addon
+* <a id='titan'></a>**[Titan](<https://github.com/fondlez/wow-addons-mop/raw/main/t/TitanPanel-5.2.3.50400.zip>)** - Adds a display bar on the top and/or bottom of the screen. Allows users to show and control information/launcher plugins.
+* <a id='tomtom'></a>**[TomTom](<https://github.com/fondlez/wow-addons-mop/raw/main/t/TomTom-v50400-1.0.0.zip>)** - Acts as your portable navigation assistant
+* <a id='topfit'></a>**[TopFit](<https://github.com/fondlez/wow-addons-mop/raw/main/t/TopFit-5.3v1.zip>)** - Gear Optimization made easy
+* <a id='totemt-s-y9qi'></a>**[TotemTimers](<https://github.com/fondlez/wow-addons-mop/raw/main/t/TotemTimers-11.0.18.zip>)** - Show timers for totems and shaman spells (duration, cooldown).
+* <a id='trinke-u-7lbv'></a>**[TrinketMenu](<https://github.com/fondlez/wow-addons-mop/raw/main/t/TrinketMenu 5.0.2.zip>)** - AddOn to manage trinkets.
+
 ### U
 ### V
 ### W
