@@ -386,5 +386,9 @@
 * <a id='wowpro'></a>**[WowPro](<https://github.com/fondlez/wow-addons-mop/raw/main/w/WoWPro_v2.7.0T.zip>)** - Guides created by the WoW-Pro Community. You will need either TomTom or Carbonite installed for full functionality.
 
 ### X
+
+* <a id='xloot'></a>**[XLoot](<https://github.com/fondlez/wow-addons-mop/raw/main/x/XLoot-z14h-release.zip>)** - Core module for Loot and Looting-related UI improvements
+* <a id='xperl'></a>**[XPerl](<https://github.com/fondlez/wow-addons-mop/raw/main/x/XPerl-r872.zip>)** - Replaces the normal unit, party, target, pet frames and adds target-of-target.
+
 ### Y
 ### Z
