@@ -167,17 +167,17 @@
 
 * <a id='ct-core'></a>**[CT_Mod](<https://github.com/fondlez/wow-addons-mop/raw/main/c/CTMod-2014-05-16-v5.4.7.0.zip>)** - General nifty features for CTMod.
 * <a id='capping'></a>**[Capping](<https://github.com/fondlez/wow-addons-mop/raw/main/c/Capping-5.4.003.zip>)** - Battleground timers and other goodies.
-* <a id='carbonite'></a>**[Carbonite (5106)](<https://github.com/fondlez/wow-addons-mop/raw/main/c/Carbonite-5106.zip>)** - Released Under GPL
-* <a id='carbonite'></a>**[Carbonite BETA (542a)](<https://github.com/fondlez/wow-addons-mop/raw/main/c/CarboniteBETA-542a1.zip>)** - Released Under GPL
+* <a id='carbonite'></a>**[Carbonite (5106)](<https://github.com/fondlez/wow-addons-mop/raw/main/c/Carbonite-5106.zip>)** - a google style map replacement for world of World of Warcraft.
+* <a id='carbonite'></a>**[Carbonite BETA (542a)](<https://github.com/fondlez/wow-addons-mop/raw/main/c/CarboniteBETA-542a1.zip>)** - a google style map replacement for world of World of Warcraft.
 * <a id='chatter'></a>**[Chatter](<https://github.com/fondlez/wow-addons-mop/raw/main/c/Chatter-1.4.4-7-g8355e08.zip>)** - Lightweight Chat Improvements
 * <a id='chinchilla'></a>**[Chinchilla](<https://github.com/fondlez/wow-addons-mop/raw/main/c/Chinchilla-v2.6.3.zip>)** - Minimap addon of awesomeness. *chewing sound*. It'll nibble your hay pellets.
 * <a id='clique'></a>**[Clique](<https://github.com/fondlez/wow-addons-mop/raw/main/c/Clique-v50400-1.0.0.zip>)** - Simply powerful click-casting interface
 * <a id='collectme'></a>**[CollectMe](<https://github.com/fondlez/wow-addons-mop/raw/main/c/CollectMe-v2.4.13.zip>)** - Displays a list of mounts, companions and titles which the character is missing and allows to summon companions and mounts
 * <a id='colortools'></a>**[ColorTools](<https://github.com/fondlez/wow-addons-mop/raw/main/c/ColorTools-[Magss].zip>)** - Tools (for colors).
-* <a id='compac-d-pt0i'></a>**[CompactRaid](<https://github.com/fondlez/wow-addons-mop/raw/main/c/CompactRaid_3.83.zip>)** - 
+* <a id='compac-d-pt0i'></a>**[CompactRaid](<https://github.com/fondlez/wow-addons-mop/raw/main/c/CompactRaid_3.83.zip>)** - an addon that simply answers "Yes" to your question, it greatly improves the Blizzard's default raid frame UI to make it become compatitive with, if not better than, any other third-party raid frame UI.
 * <a id='coolline'></a>**[CoolLine](<https://github.com/fondlez/wow-addons-mop/raw/main/c/CoolLine-5.4.001.zip>)** - Shows cooldowns on a single bar.
 * <a id='cooldo-unt-gehb'></a>**[CooldownCount](<https://github.com/fondlez/wow-addons-mop/raw/main/c/CooldownCount-v5.2.zip>)** - Display Cooldown Count of Spell Icon and Item
-* <a id='cursor-bar-0z4o'></a>**[CursorCastbar](<https://github.com/fondlez/wow-addons-mop/raw/main/c/CursorCastbar_2.5b.zip>)** - 
+* <a id='cursor-bar-0z4o'></a>**[CursorCastbar](<https://github.com/fondlez/wow-addons-mop/raw/main/c/CursorCastbar_2.5b.zip>)** - adds circular cast bar(s) to your mouse cursor.
 * <a id='cursor'></a>**[_Cursor](<https://github.com/fondlez/wow-addons-mop/raw/main/c/_Cursor-5.4.8.4.zip>)** - Adds custom effects to your cursor.
 
 ### D
