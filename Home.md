@@ -143,6 +143,26 @@
 * <a id='autovendor'></a>**[AutoVendor](<https://github.com/fondlez/wow-addons-mop/raw/main/a/AutoVendor-v0.23.zip>)** - Automatically sells useless stuff and repairs your gear
 
 ### B
+
+* <a id='bagnon'></a>**[Bagnon](<https://github.com/fondlez/wow-addons-mop/raw/main/b/Bagnon_5.4.15.zip>)** - Single window displays for your inventory and bank
+* <a id='bankitems'></a>**[BankItems](<https://github.com/fondlez/wow-addons-mop/raw/main/b/BankItems-v50400.zip>)** - View bank, inventory, mail, equipped and guild bank contents from any character anywhere!
+* <a id='bankstack'></a>**[BankStack](<https://github.com/fondlez/wow-addons-mop/raw/main/b/BankStack-v35.zip>)** - From bags we came, to bank we return
+* <a id='bartender4'></a>**[Bartender4](<https://github.com/fondlez/wow-addons-mop/raw/main/b/Bartender4-4.5.13.2-10-g430843a.zip>)** - Simple and Advanced combined - Bartender4 ActionBar AddOn
+* <a id='basicc-ods-989a'></a>**[BasicChatMods](<https://github.com/fondlez/wow-addons-mop/raw/main/b/BasicChatMods-v7.47.zip>)** - Basic Chat Mods!
+* <a id='bazooka'></a>**[Bazooka](<https://github.com/fondlez/wow-addons-mop/raw/main/b/Bazooka-r261.zip>)** - Data Broker Display similar to FuBar
+* <a id='betterexp'></a>**[BetterEXP](<https://github.com/fondlez/wow-addons-mop/raw/main/b/BetterEXP.zip>)** - Advanced EXP bar - Was Maintained by Ture of Sister's of Elune, Updated for Cataclysm and MoP by Joelan of Terokkar
+* <a id='bigdebuffs'></a>**[BigDebuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/b/BigDebuffs-v1.2.zip>)** - Increases the debuff size of crowd control effects on the Blizzard raid frames
+* <a id='bigwigs'></a>**[BigWigs](<https://github.com/fondlez/wow-addons-mop/raw/main/b/Bigwigs-r12023-release-tauriwigs.zip>)** - Modular, lightweight, non-intrusive approach to boss encounter warnings.
+* <a id='bindpad'></a>**[BindPad](<https://github.com/fondlez/wow-addons-mop/raw/main/b/BindPad_2.6.8.zip>)** - BindPad - Keybinding UI for Items, Spells and Macroes. Drag anything into BindPad's slot and click it to bind a key.
+* <a id='blizzmove'></a>**[BlizzMove](<https://github.com/fondlez/wow-addons-mop/raw/main/b/BlizzMove-v1.3.2.zip>)** - Move those blizzard windows
+* <a id='broker-eve-qdgy'></a>**[Broker_Everything](<https://github.com/fondlez/wow-addons-mop/raw/main/b/Broker_Everything_v5.4.3.final2.zip>)** - Broker plugins for: zone text, durability, calendar, tracking, bags, xp, dualspec, gold, clock, curency, location, fps, latency, memory usage, nameplates, guild and friends. You know, the bare essentials.
+* <a id='bugsack'></a>**[BugSack](<https://github.com/fondlez/wow-addons-mop/raw/main/b/BugSack-r278-release.zip>)** - Toss those bugs inna sack.
+* <a id='buttonbin'></a>**[ButtonBin](<https://github.com/fondlez/wow-addons-mop/raw/main/b/ButtonBin-r86.zip>)** - A bin for all your LibDataBroker buttons
+* <a id='button-e-cghx'></a>**[ButtonForge](<https://github.com/fondlez/wow-addons-mop/raw/main/b/ButtonForge_v0.9.32.zip>)** - Add as many or few extra Action Bars and Buttons to your user interface to complement the standard (or other) Action Bars
+* <a id='buyemall'></a>**[BuyEmAll](<https://github.com/fondlez/wow-addons-mop/raw/main/b/BuyEmAll-5.4.8.zip>)** - Enhances shift-click interface at vendors.
+* <a id='buggrabber'></a>**[!BugGrabber](<https://github.com/fondlez/wow-addons-mop/raw/main/b/_BugGrabber-r203-release.zip>)** - Grabs bugs for the bug sack.
+* <a id='bloodh-2-2e0h'></a>**[Bloodhound2](<https://github.com/fondlez/wow-addons-mop/raw/main/b/bloodhound2-r21.zip>)** - An herb and ore gathering add-on with a focus on ease-of-use.
+
 ### C
 ### D
 ### E
