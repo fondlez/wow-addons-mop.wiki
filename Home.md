@@ -127,7 +127,20 @@
 * <a id='atlasquest'></a>**[AtlasQuest](https://github.com/fondlez/wow-addons-mop/raw/main/a/AtlasQuest4.8.8_20140225.zip)** - shows the Quests for dungeons and battlegrounds.
 * <a id='atlasbattlegrounds'></a>**[Atlas Battlegrounds](https://github.com/fondlez/wow-addons-mop/raw/main/a/Atlas_Battlegrounds_v1.26.00.zip)** - battleground maps.
 * <a id='atlasbc'></a>**[Atlas Burning Crusade](https://github.com/fondlez/wow-addons-mop/raw/main/a/Atlas_BurningCrusade_v1.26.00.zip)** - Burning Crusade dungeon maps.
-* <a id=''></a>**[]()** - .
+* <a id='atlas-cat-pkk6'></a>**[Atlas_Cataclysm](<https://github.com/fondlez/wow-addons-mop/raw/main/a/Atlas_Cataclysm_v1.26.00.zip>)** - Cataclysm Dungeon Maps
+* <a id='atlas-cla-0wxf'></a>**[Atlas_ClassicWoW](<https://github.com/fondlez/wow-addons-mop/raw/main/a/Atlas_ClassicWoW_v1.26.00.zip>)** - Classic WoW Dungeon Maps
+* <a id='atlas-dun-afym'></a>**[Atlas_DungeonLocs](<https://github.com/fondlez/wow-addons-mop/raw/main/a/Atlas_DungeonLocs_v1.26.00.zip>)** - Dungeon Locations
+* <a id='atlas-out-qhw2'></a>**[Atlas_OutdoorRaids](<https://github.com/fondlez/wow-addons-mop/raw/main/a/Atlas_OutdoorRaids_v1.26.00.zip>)** - Outdoor Raid Encounters
+* <a id='atlas-sce-2a0d'></a>**[Atlas_Scenarios](<https://github.com/fondlez/wow-addons-mop/raw/main/a/Atlas_Scenarios_v1.26.00.zip>)** - Scenarios Maps
+* <a id='atlas-tra-nids'></a>**[Atlas_Transportation](<https://github.com/fondlez/wow-addons-mop/raw/main/a/Atlas_Transportation_v1.26.04.zip>)** - Transportation Maps
+* <a id='atlas-wor-fxn0'></a>**[Atlas_WorldEvents](<https://github.com/fondlez/wow-addons-mop/raw/main/a/Atlas_WorldEvents-v3.07.zip>)** - An Atlas Plugin that displays world events maps.
+* <a id='atlas-wra-0d9i'></a>**[Atlas_WrathoftheLichKing](<https://github.com/fondlez/wow-addons-mop/raw/main/a/Atlas_WrathoftheLichKing_v1.26.00.zip>)** - Wrath of the Lich King Dungeon Maps
+* <a id='atlas'></a>**[Atlas](<https://github.com/fondlez/wow-addons-mop/raw/main/a/Atlas_v1.26.02.zip>)** - Instance Map Browser
+* <a id='auctio-r-ho75'></a>**[Auctionator](<https://github.com/fondlez/wow-addons-mop/raw/main/a/Auctionator_v0315.zip>)** - A lightweight addon that makes it easy and fast to buy, sell and manage auctions
+* <a id='auc-adv-jwag'></a>**[Auc-Advanced](<https://github.com/fondlez/wow-addons-mop/raw/main/a/Auctioneer-Suite-5.19.5445-2013-09-10-(QuiescentQuoll).zip>)** - Auctioneer assists players to track item values; whether buying or selling. You must enable at least one statistics extension (like Auc:Stats:Simple) to begin. Combines with other modules to form the powerful, fully configurable Auctioneer Suite.
+* <a id='auraframes'></a>**[AuraFrames](<https://github.com/fondlez/wow-addons-mop/raw/main/a/AuraFrames-1.3.6-Release.zip>)** - Managing your aura frames
+* <a id='autobar'></a>**[AutoBar](<https://github.com/fondlez/wow-addons-mop/raw/main/a/AutoBar-6.0.2.00.zip>)** - Dynamic bars with buttons that automatically add potions, water, food and other items you specify into a button for use. Does not use action slots.
+* <a id='autovendor'></a>**[AutoVendor](<https://github.com/fondlez/wow-addons-mop/raw/main/a/AutoVendor-v0.23.zip>)** - Automatically sells useless stuff and repairs your gear
 
 ### B
 ### C
