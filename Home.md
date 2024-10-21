@@ -378,6 +378,11 @@
 * <a id='vuhdo'></a>**[VuhDo](<https://github.com/fondlez/wow-addons-mop/raw/main/v/VuhDo_3.53.zip>)** - Raid Frames providing click-heal functionality, buff and debuff control, main tank management and much more
 
 ### W
+
+* <a id='wim'></a>**[WIM](<https://github.com/fondlez/wow-addons-mop/raw/main/w/WIM-3.6.18.zip>)** - Give whispers an instant messenger feel.
+* <a id='weakauras'></a>**[WeakAuras 2.0.8](<https://github.com/fondlez/wow-addons-mop/raw/main/w/WeakAuras-2.0.8.zip>)** - A powerful, comprehensive utilty for displaying graphics and information based on buffs, debuffs, and other triggers.
+* <a id='weakauras'></a>**[WeakAuras Maczuga (get this version)](<https://github.com/fondlez/wow-addons-mop/raw/main/w/WeakAuras-MoP-1.2.14.zip>)** - A powerful, comprehensive utility for displaying graphics and information based on buffs, debuffs, and other triggers.
+
 ### X
 ### Y
 ### Z
