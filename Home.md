@@ -181,6 +181,16 @@
 * <a id='cursor'></a>**[_Cursor](<https://github.com/fondlez/wow-addons-mop/raw/main/c/_Cursor-5.4.8.4.zip>)** - Adds custom effects to your cursor.
 
 ### D
+
+* <a id='deathnote'></a>**[DeathNote](<https://github.com/fondlez/wow-addons-mop/raw/main/d/DeathNote-v1.8b.zip>)** - Death analysis tool
+* <a id='decursive'></a>**[Decursive](<https://github.com/fondlez/wow-addons-mop/raw/main/d/Decursive-2.7.3.2.zip>)** - Afflictions display and cleaning for solo, group and raid with advanced filtering and priority system.
+* <a id='details'></a>**[Details](<https://github.com/fondlez/wow-addons-mop/raw/main/d/Details_Backported_5.4.8.zip>)** - Essential tool to impress that chick in your raid.
+* <a id='dominos'></a>**[Dominos](<https://github.com/fondlez/wow-addons-mop/raw/main/d/Dominos_5.4.12.zip>)** - A main actionbar replacement
+* <a id='doom-coo-2ddv'></a>**[Doom_CooldownPulse](<https://github.com/fondlez/wow-addons-mop/raw/main/d/Doom_CooldownPulse-MoP.zip>)** - Flash an ability's icon in the middle of the screen when it comes off cooldown.
+* <a id='dreads-vr-j8sy'></a>**[DreadSprayVR](<https://github.com/fondlez/wow-addons-mop/raw/main/d/DreadSprayVR-r5.zip>)** - VR HUD for Dread Spray sequences in the Sha of Fear encounter
+* <a id='dropth-ape-u7xu'></a>**[DropTheCheapestThing](<https://github.com/fondlez/wow-addons-mop/raw/main/d/DropTheCheapestThing-v3.6.5.zip>)** - Drop the cheapest thing you're carrying
+* <a id='xct-'></a>**[Dandruff xCT+](<https://github.com/fondlez/wow-addons-mop/raw/main/d/dandruff-xCT_3.7.1_5.4.8_.zip>)** - An Add-On that enhances and out-performs the default Floating Combat Text!
+
 ### E
 ### F
 ### G
