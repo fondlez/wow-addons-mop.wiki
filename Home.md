@@ -1,43 +1,78 @@
 # World of Warcraft  Mists of Pandaria 5.4.8 Addons
 
 ## Browse by Category
+### Achievements
+* [Overachiever](#overac-er-mesh)
 
-### Action Bars 
+### Action Bars
 * [AutoBar](#autobar)
 * [Bartender4](#bartender4)
 * [BindPad](#bindpad)
+* [ButtonForge](#button-e-cghx)
 * [Dominos](#dominos)
 * [ExtraBar](#extrabar)
 * [OPie](#opie)
 
-### Auction
+### Addons Management
+* [Addon Control Panel](#addon-control-panel)
+
+### Artwork
+* [GryphonsRemover](#grypho-mov-ncyl)
+* [kgPanels](#kgpanels)
+* [Masque](#masque)
+* [MistrasDiabloOrbs](#mistra-blo-q4bo)
+* [SunnArt](#sunnart)
+
+### Auction and Economy
 * [Auctionator](#auctio-r-ho75)
 * [Auc-Advanced](#auc-adv-jwag)
 * [TradeSkillMaster](#trades-mas-ke78)
 
-### Audio 
+### Audio and Video
 * [EpicMusicPlayer](#epicmu-lay-u5xf)
 
-### Battlegrounds/PvP 
-* [Afflicted](#afflicted)
-* [Capping](#capping)
-* [GladiatorlosSA](#gladia-oss-pw0m)
-* [Gladius](#gladius)
-* [Healers-Have-To-Die](#healer-ve--zo72)
-* [LoseControl](#loseco-l-onmj)
-* [RSA](#rsa)
+### Bags and Inventory
+* [AdiBags](#adibags)
+* [ArkInventory](#ark)
+* [AutoVendor](#autovendor)
+* [Bagnon](#bagnon)
+* [BankItems](#bankitems)
+* [BankStack](#bankstack)
+* [BuyEmAll](#buyemall)
+* [DropTheCheapestThing](#dropth-ape-u7xu)
+* [engbags](#engbags)
+* [Genie](#genie)
+* [GnomishVendorShrinker](#gnomis-dor-cpk2)
+* [ReagentRestocker](#reagen-toc-m4d6)
+* [Scrap](#scrap)
+* [SellJunk](#selljunk)
+* [SushiSort](#sushisort)
+* [idTip](#idtip)
 
-### Buffs 
+### Boss Encounters and Raids
+* [Ailo](#ailo)
+* [Angry Assignments](#angry-assignments)
+* [BigWigs](#bigwigs)
+* [DreadSprayVR](#dreads-vr-j8sy)
+* [ExRT](#exrt)
+* [KKonferSK](#kkonfersk)
+* [oRA3](#ora3)
+* [PhoenixStyle](#phoeni-le-eb1b)
+* [RaidAchievement](#raidac-eme-94by)
+* [RaidBuffStatus](#raidbu-atu-bap4)
+* [SavedInstances](#savedi-nce-bzno)
+* [ShaOfFearAssist](#shaoff-ssi-z5ps)
+* [SimpleRaidTargetIcons](#simple-tar-h7qf)
+
+### Buffs and Debuffs
+* [BigDebuffs](#bigdebuffs)
 * [ElkBuffBars](#elkbuf-s-ezxo)
 * [Raven](#raven)
 * [TellMeWhen](#tellmewhen)
 * [WeakAuras 2.0.8](#weakauras)
 * [WeakAuras Maczuga (get this version)](#weakauras)
 
-### Caster 
-* [Gnosis](#gnosis)
-
-### Chat/Communication 
+### Chat and Communications
 * [Angry Assignments](#angry-assignments)
 * [BasicChatMods](#basicc-ods-989a)
 * [Chatter](#chatter)
@@ -49,91 +84,72 @@
 * [Prat-3.0](#prat-3-0)
 * [WIM](#wim)
 
-### *Class*
-
-#### Druid 
-
-#### Hunter
-
-#### Mage 
-
-#### Paladin
-
-#### Priest
-
-#### Rogue
-
-#### Shaman
-* [TotemTimers](#totemt-s-y9qi)
-
-#### Warlock
-
-#### Warrior
-
 ### Combat
 * [Acheron](#acheron)
-* [Ailo](#ailo)
+* [CooldownCount](#cooldo-unt-gehb)
+* [CoolLine](#coolline)
 * [DeathNote](#deathnote)
 * [Decursive](#decursive)
-* [Details](#details)
 * [Doom_CooldownPulse](#doom-coo-2ddv)
-* [DreadSprayVR](#dreads-vr-j8sy)
 * [Dandruff xCT+](#xct-)
-* [ExRT](#exrt)
+* [ErrorFilter](#errorf-r-sbqn)
+* [ErrorMonster](#errorm-er-wqgp)
+* [ExtraCD](#extracd)
+* [Gnosis](#gnosis)
 * [GTFO](#gtfo)
+* [IceHUD](#icehud)
 * [Killshot](#killshot)
-* [Kui_Nameplates](#kui-nam-6u34)
 * [MagicMarker](#magicm-r-17ev)
 * [MikScrollingBattleText](#mikscr-ngb-pdpb)
-* [MouselookHandler](#mousel-and-0tzt)
-* [Multishot](#multishot)
-* [NameplateCooldowns](#namepl-ool-b7vs)
 * [NugComboBar](#nugcom-r-zkjy)
 * [Omen](#omen)
+* [OmniCC](#omnicc)
 * [Ovale](#ovale)
 * [PlateBuffs](#platebuffs)
 * [Quartz](#quartz)
 * [RangeDisplay](#ranged-ay-gd2z)
-* [Recap](#recap)
-* [Recount](#recount)
 * [RightClick](#rightclick)
 * [RightClickModifier](#rightc-mod-4prh)
-* [ShaOfFearAssist](#shaoff-ssi-z5ps)
-* [Skada](#skada)
 * [SmartRes2](#smartres2)
-* [Spy](#spy)
 * [sct](#sct)
-* [TidyPlates](#tidyplates)
-* [TidyPlates_CleanPlates](#tidypl-cle-9w1p)
-* [TidyPlates_ThreatPlates](#tidypl-thr-o1st)
 
-### Compilations 
-* [Bazooka](#bazooka)
-* [Broker_Everything](#broker-eve-qdgy)
-* [CT_Mod](#ct-core)
-* [Leatrix_Plus](#leatri-plu-5rdh)
-* [Minimalist](#minimalist)
-* [Titan](#titan)
+### Cursor
+* [_Cursor](#cursor)
+* [CursorCastbar](#cursor-bar-0z4o)
+* [MouselookHandler](#mousel-and-0tzt)
+* [SnowfallCursor](#snowfa-rso-3p53)
 
-### Data Export 
+### Database
+* [Ludwig](#ludwig)
+
+### Data Export
 * [Altoholic](#altoholic)
 * [Analyst](#analyst)
-* [Overachiever](#overac-er-mesh)
+* [CollectMe](#collectme)
+* [Multishot](#multishot)
 
-### Development Tools 
+### Damage Meters
+* [Details](#details)
+* [Recap](#recap)
+* [Recount](#recount)
+* [Skada](#skada)
+
+### Development Tools
 * [BugSack](#bugsack)
 * [!BugGrabber](#buggrabber)
 * [Spew](#spew)
 
-### Frame Modification 
-* [BigDebuffs](#bigdebuffs)
-* [BlizzMove](#blizzmove)
-* [ColorTools](#colortools)
+### Gear
 * [Fizzle](#fizzle)
+* [iLvLr](#ilvlr)
 * [!InspectFix](#inspectfix)
-* [LargerMacroIconSelection](#larger-oic-nds9)
-* [MoveAnything](#movean-ng-7ktq)
-* [StrataFix](#stratafix)
+* [ItemLevelDisplay](#itemle-isp-vapm)
+* [KibsItemLevel](#kibsit-vel-dsbw)
+* [RatingBuster](#rating-er-4cde)
+* [SimpleILevel](#simple-el-u74g)
+* [TopFit](#topfit)
+* [TrinketMenu](#trinke-u-7lbv)
+* [MogIt](#mogit)
 
 ### Guild
 * [NoGuild](#noguild)
@@ -145,74 +161,20 @@
 * [ShieldsUp](#shieldsup)
 * [VuhDo](#vuhdo)
 
-### Interface Enhancements 
-* [Addon Control Panel](#addon-control-panel)
-* [Aloft](#aloft)
-* [BetterEXP](#betterexp)
-* [ButtonBin](#buttonbin)
-* [ButtonForge](#button-e-cghx)
-* [Chinchilla](#chinchilla)
-* [CoolLine](#coolline)
-* [CooldownCount](#cooldo-unt-gehb)
-* [CursorCastbar](#cursor-bar-0z4o)
-* [_Cursor](#cursor)
-* [ErrorFilter](#errorf-r-sbqn)
-* [ErrorMonster](#errorm-er-wqgp)
-* [ExtraCD](#extracd)
-* [eAlignUpdated](#ealign-ted-lyho)
-* [Factionizer](#factio-r-74y4)
-* [GnomishVendorShrinker](#gnomis-dor-cpk2)
-* [GryphonsRemover](#grypho-mov-ncyl)
-* [IceHUD](#icehud)
-* [ItemLevelDisplay](#itemle-isp-vapm)
-* [iLvLr](#ilvlr)
-* [idTip](#idtip)
-* [KibsItemLevel](#kibsit-vel-dsbw)
-* [kgPanels](#kgpanels)
-* [MacroToolkit](#macrot-it-3xwd)
-* [Masque](#masque)
-* [MistrasDiabloOrbs](#mistra-blo-q4bo)
-* [MogIt](#mogit)
-* [OmniCC](#omnicc)
-* [SexyReputation](#sexyre-tio-o0dw)
-* [SnowfallCursor](#snowfa-rso-3p53)
-* [SunnArt](#sunnart)
-* [TipTac](#tiptac)
-* [TomTom](#tomtom)
-
-### Inventory 
-* [AdiBags](#adibags)
-* [ArkInventory](#ark)
-* [AutoVendor](#autovendor)
-* [Bagnon](#bagnon)
-* [BankItems](#bankitems)
-* [BankStack](#bankstack)
-* [BuyEmAll](#buyemall)
-* [DropTheCheapestThing](#dropth-ape-u7xu)
-* [engbags](#engbags)
-* [Genie](#genie)
-* [Ludwig](#ludwig)
-* [PassLoot](#passloot)
+### Looking for Group
+### Loot
 * [Pawn](#pawn)
-* [RatingBuster](#rating-er-4cde)
-* [ReagentRestocker](#reagen-toc-m4d6)
-* [ReforgeLite](#reforg-e-0rlj)
-* [Scrap](#scrap)
-* [SellJunk](#selljunk)
-* [SimpleILevel](#simple-el-u74g)
-* [SushiSort](#sushisort)
-* [TopFit](#topfit)
-* [TrinketMenu](#trinke-u-7lbv)
 * [XLoot](#xloot)
 
-### Library 
-
+### Macro
+* [LargerMacroIconSelection](#larger-oic-nds9)
+* [MacroToolkit](#macrot-it-3xwd)
 
 ### Mail
 * [MailMinder](#mailminder)
 * [Postal](#postal)
 
-### Map 
+### Map and Minimap
 * [AtlasLoot](#atlasloot)
 * [AtlasMajorCities Enhanced](#atlascities)
 * [AtlasQuest](#atlasquest)
@@ -227,8 +189,10 @@
 * [Atlas_WorldEvents](#atlas-wor-fxn0)
 * [Atlas_WrathoftheLichKing](#atlas-wra-0d9i)
 * [Atlas](#atlas)
+* [ButtonBin](#buttonbin)
 * [Carbonite (5106)](#carbonite)
 * [Carbonite BETA (542a)](#carbonite)
+* [Chinchilla](#chinchilla)
 * [MapOfScars](#mapofscars)
 * [Mapster](#mapster)
 * [_NPCScan](#npcscan)
@@ -237,34 +201,23 @@
 * [Routes](#routes)
 * [SexyMap](#sexymap)
 * [SilverDragon](#silver-on-9dfp)
+* [TomTom](#tomtom)
 
 ### Miscellaneous
-* [CollectMe](#collectme)
+* [BlizzMove](#blizzmove)
+* [ColorTools](#colortools)
+* [MoveAnything](#movean-ng-7ktq)
+* [StrataFix](#stratafix)
 
-### Quest
-* [Grail](#grail)
-* [QuestAnnouncer4](#questa-nce-hxcz)
-* [QuestCompletist](#questc-eti-msgk)
-* [QuestGuru](#questguru)
-* [QuickQuest](#quickquest)
-* [Wholly](#wholly)
-* [WowPro](#wowpro)
+### Nameplates
+* [Aloft](#aloft)
+* [Kui_Nameplates](#kui-nam-6u34)
+* [NameplateCooldowns](#namepl-ool-b7vs)
+* [TidyPlates](#tidyplates)
+* [TidyPlates_CleanPlates](#tidypl-cle-9w1p)
+* [TidyPlates_ThreatPlates](#tidypl-thr-o1st)
 
-### Raid
-* [Angry Assignments](#angry-assignments)
-* [BigWigs](#bigwigs)
-* [KKonferSK](#kkonfersk)
-* [oRA3](#ora3)
-* [PhoenixStyle](#phoeni-le-eb1b)
-* [RaidAchievement](#raidac-eme-94by)
-* [RaidBuffStatus](#raidbu-atu-bap4)
-* [SavedInstances](#savedi-nce-bzno)
-* [SimpleRaidTargetIcons](#simple-tar-h7qf)
-
-### Tank
-
-
-### Tradeskill
+### Professions or Tradeskill
 * [Ackis Recipe List](#ackis)
 * [Advanced Trade Skill Window](#atsw)
 * [Bloodhound2](#bloodh-2-2e0h)
@@ -275,7 +228,36 @@
 * [GemHelper](#gemhelper)
 * [ProfessionsVault](#profes-sva-gjao)
 
-### UnitFrame
+### PvP
+* [Afflicted](#afflicted)
+* [Capping](#capping)
+* [GladiatorlosSA](#gladia-oss-pw0m)
+* [Gladius](#gladius)
+* [Healers-Have-To-Die](#healer-ve--zo72)
+* [LoseControl](#loseco-l-onmj)
+* [RSA](#rsa)
+* [Spy](#spy)
+
+### Quests and Leveling
+* [BetterEXP](#betterexp)
+* [Factionizer](#factio-r-74y4)
+* [Grail](#grail)
+* [QuestAnnouncer4](#questa-nce-hxcz)
+* [QuestCompletist](#questc-eti-msgk)
+* [QuestGuru](#questguru)
+* [QuickQuest](#quickquest)
+* [SexyReputation](#sexyre-tio-o0dw)
+* [Wholly](#wholly)
+* [WowPro](#wowpro)
+
+### Roleplay (RP)
+### Talents and Reforging
+* [ReforgeLite](#reforg-e-0rlj)
+
+### Tooltip
+* [TipTac](#tiptac)
+
+### Unit Frames
 * [AuraFrames](#auraframes)
 * [CompactRaid](#compac-d-pt0i)
 * [Grid2](#grid2)
@@ -286,6 +268,27 @@
 * [ShadowedUnitFrames](#shadow-itf-upky)
 * [UnitFramesImproved](#unitfr-imp-ne3z)
 * [XPerl](#xperl)
+
+### Quality of Life (QoL)
+* [Bazooka](#bazooka)
+* [Broker_Everything](#broker-eve-qdgy)
+* [CT_Mod](#ct-core)
+* [eAlignUpdated](#ealign-ted-lyho)
+* [Leatrix_Plus](#leatri-plu-5rdh)
+* [Minimalist](#minimalist)
+* [Titan](#titan)
+
+### *Class*
+#### Druid 
+#### Hunter
+#### Mage 
+#### Paladin
+#### Priest
+#### Rogue
+#### Shaman
+* [TotemTimers](#totemt-s-y9qi)
+
+#### Warlock
 
 ## Browse by Name
 [A](#A) | [B](#B) | [C](#C) | [D](#D) | [E](#E) | [F](#F) | [G](#G) | [H](#H) | [I](#I) | [J](#J) | [K](#K) | [L](#L) | [M](#M) | [N](#N) | [O](#O) | [P](#P) | [Q](#Q) | [R](#R) | [S](#S) | [U](#U) | [V](#V) | [W](#W) | [X](#X) | [Y](#Y) | [Z](#Z) 
