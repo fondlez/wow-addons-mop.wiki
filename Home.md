@@ -286,6 +286,8 @@
 
 ### <a name="class"></a>*Class* <a href="#toc" class="goToc">⇧</a>
 #### <a name="druid-"></a>Druid  <a href="#toc" class="goToc">⇧</a> 
+* [DroodFocus](#droodfocus)
+
 #### <a name="hunter"></a>Hunter <a href="#toc" class="goToc">⇧</a>
 #### <a name="mage-"></a>Mage  <a href="#toc" class="goToc">⇧</a> 
 #### <a name="paladin"></a>Paladin <a href="#toc" class="goToc">⇧</a>
@@ -379,6 +381,7 @@
 * <a id='dominos'></a>**[Dominos](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Dominos_5.4.12.zip>)** - A main actionbar replacement
 * <a id='doom-coo-2ddv'></a>**[Doom_CooldownPulse](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Doom_CooldownPulse-MoP.zip>)** - Flash an ability's icon in the middle of the screen when it comes off cooldown.
 * <a id='dreads-vr-j8sy'></a>**[DreadSprayVR](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DreadSprayVR-r5.zip>)** - VR HUD for Dread Spray sequences in the Sha of Fear encounter
+* <a id='droodfocus'></a>**[DroodFocus](https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DroodFocus_5.2.3.zip)** - Buffs / Debuffs tracker, energy monitor, combo points, and more... for druid feral/guardian
 * <a id='dropth-ape-u7xu'></a>**[DropTheCheapestThing](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DropTheCheapestThing-v3.6.5.zip>)** - Drop the cheapest thing you're carrying
 * <a id='xct-'></a>**[Dandruff xCT+](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/dandruff-xCT_3.7.1_5.4.8_.zip>)** - An Add-On that enhances and out-performs the default Floating Combat Text!
 
