@@ -133,6 +133,7 @@
 * [Altoholic](#altoholic)
 * [Analyst](#analyst)
 * [CollectMe](#collectme)
+* [FriendsShare](#friendsshare)
 * [Multishot](#multishot)
 
 ### <a name="damage-meters"></a>Damage Meters <a href="#toc" class="goToc">⇧</a>
@@ -406,6 +407,7 @@
 * <a id='farmhud'></a>**[FarmHud](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FarmHud-6.0-Release3.zip>)** - Turns your minimap into a hud for gathering resources!
 * <a id='fishin-dy-6tzy'></a>**[FishingBuddy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FishingBuddy-v1.4c.zip>)** - Help with fishing related tasks -- clothing, fish information, etc.
 * <a id='fizzle'></a>**[Fizzle](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/Fizzle-50400-1.zip>)** - Show item durability and quality in the character frame.
+* <a id='friendsshare'></a>**[FriendsShare Resurrection](https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FriendsShare-25.zip)** - an addOn that lets you keep the same friends list across characters, on a per server basis.
 
 ### <a name="g"></a>G <a href="#toc" class="goToc">⇧</a>
 
