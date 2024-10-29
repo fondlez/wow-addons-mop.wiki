@@ -51,6 +51,7 @@
 * [GnomishVendorShrinker](#gnomis-dor-cpk2)
 * [ReagentRestocker](#reagen-toc-m4d6)
 * [Scrap](#scrap)
+* [Scrap Cleaner(#scrap-cleaner)
 * [SellJunk](#selljunk)
 * [SushiSort](#sushisort)
 * [idTip](#idtip)
@@ -534,6 +535,7 @@
 
 * <a id='savedi-nce-bzno'></a>**[SavedInstances](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SavedInstances-5.8.2.zip>)** - Tracks raid/instance/worldboss lockouts for all your characters, daily/weekly quests, currencies, trade cooldowns, and more!
 * <a id='scrap'></a>**[Scrap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Scrap_12.13.zip>)** - Sells all your junk at the merchant.
+* <a id='scrap-cleaner'></a>**[Scrap Cleaner](https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Scrap_Cleaner_9.zip)** - Deletes your cheapest Scrap when your bags get full, keeping them ready for more loot.
 * <a id='selljunk'></a>**[SellJunk](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SellJunk-3.0.10.zip>)** - Sells all junk in your inventory at once.
 * <a id='sexymap'></a>**[SexyMap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SexyMap-v2.4.15.zip>)** - Spice up your minimap with some sexy options.
 * <a id='sexyre-tio-o0dw'></a>**[SexyReputation](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SexyReputation-1.0.41.zip>)** - A fancy LDB reputation display, show faction reputation and reputation change history
