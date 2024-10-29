@@ -60,6 +60,7 @@
 * [Angry Assignments](#angry-assignments)
 * [BigWigs](#bigwigs)
 * [DreadSprayVR](#dreads-vr-j8sy)
+* [DXE](#dxe)
 * [ExRT](#exrt)
 * [KKonferSK](#kkonfersk)
 * [oRA3](#ora3)
@@ -384,6 +385,7 @@
 * <a id='droodfocus'></a>**[DroodFocus](https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DroodFocus_5.2.3.zip)** - Buffs / Debuffs tracker, energy monitor, combo points, and more... for druid feral/guardian
 * <a id='dropth-ape-u7xu'></a>**[DropTheCheapestThing](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DropTheCheapestThing-v3.6.5.zip>)** - Drop the cheapest thing you're carrying
 * <a id='xct-'></a>**[Dandruff xCT+](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/dandruff-xCT_3.7.1_5.4.8_.zip>)** - An Add-On that enhances and out-performs the default Floating Combat Text!
+* <a id='dxe'></a>**[DXE](https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DXE-v635-69-g3cd6560.zip)** - Deus Vox Encounters (DXE) is a boss mod inspired by RDX
 
 ### <a name="e"></a>E <a href="#toc" class="goToc">⇧</a>
 
