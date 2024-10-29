@@ -51,7 +51,7 @@
 * [GnomishVendorShrinker](#gnomis-dor-cpk2)
 * [ReagentRestocker](#reagen-toc-m4d6)
 * [Scrap](#scrap)
-* [Scrap Cleaner(#scrap-cleaner)
+* [Scrap Cleaner](#scrap-cleaner)
 * [SellJunk](#selljunk)
 * [SushiSort](#sushisort)
 * [idTip](#idtip)
