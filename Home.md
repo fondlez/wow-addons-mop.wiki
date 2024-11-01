@@ -235,6 +235,7 @@
 * [GatherMate2](#gather-2-tio6)
 * [Gatherer](#gatherer)
 * [GemHelper](#gemhelper)
+* [Professions Leveling Guide](#plg)
 * [ProfessionsVault](#profes-sva-gjao)
 
 ### <a name="pvp"></a>PvP <a href="#toc" class="goToc">⇧</a>
@@ -504,6 +505,7 @@
 * <a id='platebuffs'></a>**[PlateBuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PlateBuffs-r228.zip>)** - Show buffs on nameplates. FanUpd by Alea
 * <a id='postal'></a>**[Postal](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Postal-v3.5.2.zip>)** - Postal: Enhanced Mailbox support
 * <a id='prat-3-0'></a>**[Prat-3.0](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Prat-3.0-r935.zip>)** - A framework for chat ehancement modules.
+* <a id='plg'></a>**[Professions Leveling Guide](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PLG_v5.4.8.1.zip>)** - an in-game, load on demand guide to help you level your professions faster.
 * <a id='profes-sva-gjao'></a>**[ProfessionsVault](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/ProfessionsVault-7.1.9.zip>)** - Simple and super light-weight tracking of profession links for all your alts.
 
 ### <a name="q"></a>Q <a href="#toc" class="goToc">⇧</a>
