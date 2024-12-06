@@ -159,6 +159,7 @@
 * [TopFit](#topfit)
 * [TrinketMenu](#trinke-u-7lbv)
 * [MogIt](#mogit)
+* [MogIt (all modules)](#mogit-full)
 
 ### <a name="guild"></a>Guild <a href="#toc" class="goToc">⇧</a>
 * [NoGuild](#noguild)
@@ -469,7 +470,8 @@
 * <a id='mikscr-ngb-pdpb'></a>**[MikScrollingBattleText](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MikScrollingBattleText-5.7.131.zip>)** - Scrolls battle information around the character model.
 * <a id='minimalist'></a>**[Minimalist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Minimalist-r125.zip>)** - A Collection of Automations and Interface Tweaks.
 * <a id='mistra-blo-q4bo'></a>**[MistrasDiabloOrbs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MistrasDiabloOrbs.zip>)** - Fully customizable Diablo Orbs, for WoW!
-* <a id='mogit'></a>**[MogIt](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt-3.3.2.zip>)** - Transmogrification Assistant
+* <a id='mogit'></a>**[MogIt](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt-3.3.2.zip>)** - Transmogrification Assistant. Modules: Accessories, Cloth, Leather, Mail, OneHanded, Other, Plate, Ranged, TwoHanded.
+* <a id='mogit-full'></a>**[MogIt (all modules)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt-full-%5BAelobin%2BLombra%5D-3.3.2.zip>)** - Transmogrification Assistant. Modules: Accessories, Boutique, Cloth, Highlighter, Leather, Mail, OneHanded, Other, Plate, Ranged, TwoHanded, Wardrobe, WowHead.
 * <a id='mousel-and-0tzt'></a>**[MouselookHandler](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MouselookHandler-v1.3.4.zip>)** - Allows controlling when mouselook is started and stopped.
 * <a id='movean-ng-7ktq'></a>**[MoveAnything](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MoveAnything_14.0.8.zip>)** - Move, scale, hide and adjust transparency of just about any screen element in the game.
 * <a id='multishot'></a>**[Multishot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Multishot-3.1.1.zip>)** - Takes screenshots of memorable events in your World of Warcraft career.
