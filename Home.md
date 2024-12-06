@@ -173,6 +173,8 @@
 * [VuhDo](#vuhdo)
 
 ### <a name="looking-for-group"></a>Looking for Group <a href="#toc" class="goToc">⇧</a>
+* [SafeQueue](#safequeue)
+
 ### <a name="loot"></a>Loot <a href="#toc" class="goToc">⇧</a>
 * [Pawn](#pawn)
 * [XLoot](#xloot)
