@@ -160,6 +160,7 @@
 * [TrinketMenu](#trinke-u-7lbv)
 * [MogIt](#mogit)
 * [MogIt (all modules)](#mogit-full)
+* [oGear](#ogear)
 
 ### <a name="guild"></a>Guild <a href="#toc" class="goToc">⇧</a>
 * [NoGuild](#noguild)
@@ -488,6 +489,7 @@
 
 ### <a name="o"></a>O <a href="#toc" class="goToc">⇧</a>
 
+* <a id='ogear'></a>**[oGear](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oGear-0.1.8.zip>)** - Check your gear at a glance. With one look you can see which piece you've forgotten to enchant or gem up. You can do the same with any friendly target.. just control-click and you'll see their gems, enchants and average item level in the lower right. Shift-clicking any gems or enchants will also insert the link into your current chat or auction window.
 * <a id='opie'></a>**[OPie](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/OPie-Mango1-2013-12-14.zip>)** - Group abilities into rings that appear when you hold down a binding.
 * <a id='omen'></a>**[Omen](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Omen-v3.1.8.zip>)** - A lightweight, flexible, multi-target threat meter.
 * <a id='omnicc'></a>**[OmniCC](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/OmniCC_5.4.3.zip>)** - Cooldown count for everything
