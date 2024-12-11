@@ -266,6 +266,7 @@
 * [QuestGuru](#questguru)
 * [QuickQuest](#quickquest)
 * [SexyReputation](#sexyre-tio-o0dw)
+* [SorhaQuestLog](#sorha-questlog)
 * [Wholly](#wholly)
 * [WowPro](#wowpro)
 
@@ -565,6 +566,7 @@
 * <a id='skada'></a>**[Skada](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skada-r569.zip>)** - Modular damage meter.
 * <a id='smartres2'></a>**[SmartRes2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SmartRes2-Release_2.7.4.zip>)** - Co-ordinated targetless Party and Raid wipe recovery. Evolved
 * <a id='snowfa-rso-3p53'></a>**[SnowfallCursor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SnowfallCursor_1.0.zip>)** - Highlights the cursor when it is moving
+* <a id='sorha-questlog'></a>**[SorhaQuestLog](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SorhaQuestLog-r106.zip>)** - allows the display of quests and achievements on the screen in a configurable way
 * <a id='spy'></a>**[Spy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Spy-3.1.6-release.zip>)** - Detects and alerts you to the presence of nearby enemy players.
 * <a id='stratafix'></a>**[StrataFix](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/StrataFix-3.4.2.zip>)** - Fixes strata bugs in UI windows
 * <a id='sunnart'></a>**[SunnArt](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SunnArt-3.68.zip>)** - Allows you to modify the size of the rendered 3D area of the screen with textured bars in the non-rendered areas
