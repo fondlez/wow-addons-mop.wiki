@@ -207,6 +207,7 @@
 * [Carbonite (5106)](#carbonite)
 * [Carbonite BETA (542a)](#carbonite)
 * [Chinchilla](#chinchilla)
+* [HandyNotes](#handynotes)
 * [MapOfScars](#mapofscars)
 * [Mapster](#mapster)
 * [_NPCScan](#npcscan)
@@ -437,6 +438,7 @@
 
 ### <a name="h"></a>H <a href="#toc" class="goToc">⇧</a>
 
+* <a id='handynotes'></a>**[HandyNotes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HandyNotes-1.2.1.zip>)** - Handy notes for your maps
 * <a id='healbot'></a>**[HealBot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HealBot_5.4.8.4.ALL.zip>)** - Adds a panel with skinable bars for healing, decursive, buffing, ressing, range checking and aggro tracking
 * <a id='healer-ve--zo72'></a>**[Healers-Have-To-Die](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Healers-Have-To-Die-2.3-NamePlateHooker-fix.zip>)** - Spot those bloody healers instantly and help them accomplish their destiny! (PVP and PVE)
 * <a id='healium'></a>**[Healium](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Healium-v_2.1.13.zip>)** - A healing user-interface addon that provides up to 15 customizable buttons next to each party or raid members name. Based on FB Healbox.
