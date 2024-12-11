@@ -49,6 +49,7 @@
 * [engbags](#engbags)
 * [Genie](#genie)
 * [GnomishVendorShrinker](#gnomis-dor-cpk2)
+* [GnomishVendorShrinker (backport - Vaniron)](#gnomis-vaniron) 
 * [ReagentRestocker](#reagen-toc-m4d6)
 * [Scrap](#scrap)
 * [Scrap Cleaner](#scrap-cleaner)
@@ -428,6 +429,7 @@
 * <a id='gladius'></a>**[Gladius](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gladius_3.3.6.zip>)** - Arena enemy unit frames.
 * <a id='global-rel-c1q1'></a>**[GlobalIgnoreList](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GlobalIgnoreList_6.0.4.zip>)** - Maintain an ignore list across all characters and optionally servers
 * <a id='gnomis-dor-cpk2'></a>**[GnomishVendorShrinker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GnomishVendorShrinker-6.0.0.16-Beta.zip>)** - Compact scrolling vendor frame
+* <a id='gnomis-vaniron'></a>**[GnomishVendorShrinker (backport- Vaniron)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GnomishVendorShrinker-5.0.1.15-backport-%5Bvaniron%5D.zip>)** - compact scrolling vendor frame (includes PvP currency)
 * <a id='gnosis'></a>**[Gnosis](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gnosis-r97.zip>)** - Highly configurable castbar and single timer addon.
 * <a id='grail'></a>**[Grail](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Grail-065.zip>)** - Knows about quests
 * <a id='grid2'></a>**[Grid2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Grid2-r720.zip>)** - A modular, lightweight and screen-estate saving grid of party/raid unit frames
