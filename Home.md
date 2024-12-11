@@ -260,6 +260,7 @@
 * [BetterEXP](#betterexp)
 * [Factionizer](#factio-r-74y4)
 * [Grail](#grail)
+* [LightHeaded](#lightheaded)
 * [QuestAnnouncer4](#questa-nce-hxcz)
 * [QuestCompletist](#questc-eti-msgk)
 * [QuestGuru](#questguru)
@@ -465,6 +466,7 @@
 
 * <a id='larger-oic-nds9'></a>**[LargerMacroIconSelection](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LargerMacroIconSelection-v1.0.2.zip>)** - Shows you a much bigger macro icon selection frame instead of the standard 5x4 one
 * <a id='leatri-plu-5rdh'></a>**[Leatrix_Plus](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LeatrixPlus_5.4.8.zip>)** - quality of life improvements to enhance the default user interface
+* <a id='lightheaded'></a>**[LightHeaded](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LightHeaded-364.zip>)** - quality of life improvements to enhance the default user interface
 * <a id='loseco-l-onmj'></a>**[LoseControl](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LoseControl-5.41.zip>)** - Displays the duration of CC effects on your character
 * <a id='ludwig'></a>**[Ludwig](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Ludwig_6.0.0.zip>)** - Item Database
 
