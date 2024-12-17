@@ -261,6 +261,7 @@
 * [RSA](#rsa)
 * [SafeQueue](#safequeue)
 * [sArena](#sarena)
+* [SaySapped](#saysapped)
 * [Spy](#spy)
 
 ### <a name="quests-and-leveling"></a>Quests and Leveling <a href="#toc" class="goToc">⇧</a>
@@ -597,6 +598,7 @@
 * <a id='safequeue'></a>**[SafeQueue](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SafeQueue-%5BJordon%5D-v2.3.zip>)** - Removes the Leave Queue button for arenas and battlegrounds.
 * <a id='sarena'></a>**[sArena](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/sArena-%5BStako%5D-1.1.1.zip>)** - Improved arena frames.
 * <a id='savedi-nce-bzno'></a>**[SavedInstances](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SavedInstances-5.8.2.zip>)** - Tracks raid/instance/worldboss lockouts for all your characters, daily/weekly quests, currencies, trade cooldowns, and more!
+* <a id='saysapped'></a>**[SaySapped](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SaySapped131001.zip>)** - Says "Sapped" to alert those around you whenever a rogue saps you. Great for Arenas, Battlegrounds and World PvP!
 * <a id='scrap'></a>**[Scrap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Scrap_12.13.zip>)** - Sells all your junk at the merchant.
 * <a id='scrap-cleaner'></a>**[Scrap Cleaner](https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Scrap_Cleaner_9.zip)** - Deletes your cheapest Scrap when your bags get full, keeping them ready for more loot.
 * <a id='selljunk'></a>**[SellJunk](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SellJunk-3.0.10.zip>)** - Sells all junk in your inventory at once.
