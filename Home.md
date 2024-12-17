@@ -381,6 +381,7 @@
 
 ### <a name="b"></a>B <a href="#toc" class="goToc">⇧</a>
 
+* <a id='baggins'></a>**[Baggins](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Baggins-r465.zip>)** - Inventory Management with virtual bags divided into sections.
 * <a id='bagnon'></a>**[Bagnon](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bagnon_5.4.15.zip>)** - Single window displays for your inventory and bank
 * <a id='bankitems'></a>**[BankItems](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BankItems-v50400.zip>)** - View bank, inventory, mail, equipped and guild bank contents from any character anywhere!
 * <a id='bankstack'></a>**[BankStack](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BankStack-v35.zip>)** - From bags we came, to bank we return
