@@ -276,6 +276,7 @@
 * [QuickQuest](#quickquest)
 * [SexyReputation](#sexyre-tio-o0dw)
 * [SorhaQuestLog](#sorha-questlog)
+* [Turn In](#turnin)
 * [Wholly](#wholly)
 * [WowPro](#wowpro)
 
@@ -638,6 +639,7 @@
 * <a id='topfit'></a>**[TopFit](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TopFit-5.3v1.zip>)** - Gear Optimization made easy
 * <a id='totemt-s-y9qi'></a>**[TotemTimers](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TotemTimers-11.0.18.zip>)** - Show timers for totems and shaman spells (duration, cooldown).
 * <a id='trinke-u-7lbv'></a>**[TrinketMenu](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TrinketMenu 5.0.2.zip>)** - AddOn to manage trinkets.
+* <a id='turnin'></a>**[Turn In](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TurnIn-2.1.4.zip>)** - Automates the selection of quest and gossip options.
 
 ### <a name="u"></a>U <a href="#toc" class="goToc">⇧</a>
 
