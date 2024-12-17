@@ -250,6 +250,7 @@
 * [GladiatorlosSA](#gladia-oss-pw0m)
 * [Gladius](#gladius)
 * [Healers-Have-To-Die](#healer-ve--zo72)
+* [Juked](#juked)
 * [LoseControl](#loseco-l-onmj)
 * [RSA](#rsa)
 * [SafeQueue](#safequeue)
@@ -458,6 +459,8 @@
 * <a id='idtip'></a>**[idTip](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/idTip-6.1.3.zip>)** - Adds IDs to the ingame tooltips.
 
 ### <a name="j"></a>J <a href="#toc" class="goToc">⇧</a>
+* <a id='juked'></a>**[Juked](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/j/Juked-1.4.3.zip>)** - Tracks interrupts and important cooldowns.
+
 ### <a name="k"></a>K <a href="#toc" class="goToc">⇧</a>
 
 * <a id='kkonfersk'></a>**[KKonferSK](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/KKonferSK-r544.zip>)** - Suicide Kings loot distribution system.
