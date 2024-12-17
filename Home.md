@@ -303,6 +303,7 @@
 
 ### <a name="class"></a>*Class* <a href="#toc" class="goToc">⇧</a>
 #### <a name="deathknight"></a>Death Knight <a href="#toc" class="goToc">⇧</a> 
+* [Magic Runes](#magicrunes)
 #### <a name="druid"></a>Druid <a href="#toc" class="goToc">⇧</a> 
 * [DroodFocus](#droodfocus)
 
@@ -488,6 +489,7 @@
 
 * <a id='macrot-it-3xwd'></a>**[MacroToolkit](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MacroToolkit-v5.4.0.4.zip>)** - Enhanced macro frame with additional tools
 * <a id='magicm-r-17ev'></a>**[MagicMarker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MagicMarker-1.0.193.zip>)** - Automated smart raid marking to speed up trash clearing in instance runs
+* <a id='magicrunes'></a>**[Magic Runes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MagicRunes-r97.zip>)** - Deathknight Rune Display.
 * <a id='mailminder'></a>**[MailMinder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MailMinder-5.2.0-1.0-1-ge953615.zip>)** - Records mail when visiting the mailbox to make keeping track of mail and expiration dates easy.
 * <a id='mapofscars'></a>**[MapOfScars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MapOfScars-1.2.zip>)** - SkyCompass
 * <a id='mapster'></a>**[Mapster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Mapster_5.4.8.zip>)** - Simple Map Mod
