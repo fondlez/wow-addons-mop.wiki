@@ -238,6 +238,7 @@
 ### <a name="professions-or-tradeskill"></a>Professions or Tradeskill <a href="#toc" class="goToc">⇧</a>
 * [Ackis Recipe List](#ackis)
 * [Advanced Trade Skill Window](#atsw)
+* [Archy](#archy)
 * [Bloodhound2](#bloodh-2-2e0h)
 * [FarmHud](#farmhud)
 * [FishingBuddy](#fishin-dy-6tzy)
@@ -370,6 +371,7 @@
 * <a id='atlas-wor-fxn0'></a>**[Atlas_WorldEvents](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_WorldEvents-v3.07.zip>)** - An Atlas Plugin that displays world events maps.
 * <a id='atlas-wra-0d9i'></a>**[Atlas_WrathoftheLichKing](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_WrathoftheLichKing_v1.26.00.zip>)** - Wrath of the Lich King Dungeon Maps
 * <a id='atlas'></a>**[Atlas](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_v1.26.02.zip>)** - Instance Map Browser
+* <a id='archy'></a>**[Archy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Archy-1.8.45.zip>)** - Archaeology Assistant.
 * <a id='auctio-r-ho75'></a>**[Auctionator](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Auctionator_v0315.zip>)** - A lightweight addon that makes it easy and fast to buy, sell and manage auctions
 * <a id='auc-adv-jwag'></a>**[Auc-Advanced](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Auctioneer-Suite-5.19.5445-2013-09-10-(QuiescentQuoll).zip>)** - Auctioneer assists players to track item values; whether buying or selling. You must enable at least one statistics extension (like Auc:Stats:Simple) to begin. Combines with other modules to form the powerful, fully configurable Auctioneer Suite.
 * <a id='auraframes'></a>**[AuraFrames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AuraFrames-1.3.6-Release.zip>)** - Managing your aura frames
