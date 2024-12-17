@@ -78,6 +78,7 @@
 * [BigDebuffs](#bigdebuffs)
 * [ElkBuffBars](#elkbuf-s-ezxo)
 * [Raven](#raven)
+* [SmartBuff](#smartbuff)
 * [TellMeWhen](#tellmewhen)
 * [WeakAuras 2.0.8](#weakauras)
 * [WeakAuras Maczuga (get this version)](#weakauras)
@@ -612,6 +613,7 @@
 * <a id='simple-el-u74g'></a>**[SimpleILevel](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SimpleILevel-3.2.13.zip>)** - Adds the Average iLevel (AiL) to the tooltip of other players
 * <a id='simple-tar-h7qf'></a>**[SimpleRaidTargetIcons](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SimpleRaidTargetIcons-1.21-50400.zip>)** - Displays a widget on modifier + left click or double click on a unit to let a player assign Raid Target Icons.
 * <a id='skada'></a>**[Skada](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skada-r569.zip>)** - Modular damage meter.
+* <a id='smartbuff'></a>**[SmartBuff](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SmartBuff_v54b.zip>)** - Cast the most important buffs on you or party/raid members/pets. Use /sbm  for options menu.
 * <a id='smartres2'></a>**[SmartRes2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SmartRes2-Release_2.7.4.zip>)** - Co-ordinated targetless Party and Raid wipe recovery. Evolved
 * <a id='snowfa-rso-3p53'></a>**[SnowfallCursor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SnowfallCursor_1.0.zip>)** - Highlights the cursor when it is moving
 * <a id='sorha-questlog'></a>**[SorhaQuestLog](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SorhaQuestLog-r106.zip>)** - allows the display of quests and achievements on the screen in a configurable way
