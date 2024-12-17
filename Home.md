@@ -157,6 +157,7 @@
 * [!InspectFix](#inspectfix)
 * [ItemLevelDisplay](#itemle-isp-vapm)
 * [KibsItemLevel](#kibsit-vel-dsbw)
+* [Pawn](#pawn)
 * [RatingBuster](#rating-er-4cde)
 * [SimpleILevel](#simple-el-u74g)
 * [TopFit](#topfit)
@@ -179,7 +180,6 @@
 * [SafeQueue](#safequeue)
 
 ### <a name="loot"></a>Loot <a href="#toc" class="goToc">⇧</a>
-* [Pawn](#pawn)
 * [XLoot](#xloot)
 
 ### <a name="macro"></a>Macro <a href="#toc" class="goToc">⇧</a>
