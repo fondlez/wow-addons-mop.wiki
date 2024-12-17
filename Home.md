@@ -325,10 +325,13 @@
 * [NugRunning](#nugrunning)
 
 #### <a name="rogue"></a>Rogue <a href="#toc" class="goToc">⇧</a>
+* [Poisoner](#poisoner)
+
 #### <a name="shaman"></a>Shaman <a href="#toc" class="goToc">⇧</a>
 * [TotemTimers](#totemt-s-y9qi)
 
 #### <a name="warlock"></a>Warlock <a href="#toc" class="goToc">⇧</a>
+
 #### <a name="warrior"></a>Warrior <a href="#toc" class="goToc">⇧</a>
 
 ## <a name="browse-by-name"></a>Browse by Name <a href="#toc" class="goToc">⇧</a>
@@ -546,6 +549,7 @@
 * <a id='phoeni-le-eb1b'></a>**[PhoenixStyle](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PhoenixStyle5.431.zip>)** - famous WoW addon that tracks many fails, and other useful and interesting information on boss fights and has some interesting thing for raid leaders
 * <a id='pitbull4'></a>**[PitBull4](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PitBull4-v4.0.0-beta51.zip>)** - Dog-themed unit frames. Woof. Arf. Yip.
 * <a id='platebuffs'></a>**[PlateBuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PlateBuffs-r228.zip>)** - Show buffs on nameplates. FanUpd by Alea
+* <a id='poisoner'></a>**[Poisoner](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Poisoner-5.4_rev510.zip>)** - Poison application helper for rogues. 
 * <a id='postal'></a>**[Postal](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Postal-v3.5.2.zip>)** - Postal: Enhanced Mailbox support
 * <a id='prat-3-0'></a>**[Prat-3.0](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Prat-3.0-r935.zip>)** - A framework for chat ehancement modules.
 * <a id='plg'></a>**[Professions Leveling Guide](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PLG_v5.4.8.1.zip>)** - an in-game, load on demand guide to help you level your professions faster.
