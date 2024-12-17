@@ -285,6 +285,8 @@
 * [ReforgeLite](#reforg-e-0rlj)
 
 ### <a name="tooltip"></a>Tooltip <a href="#toc" class="goToc">⇧</a>
+* [TinyTip](#tinytip)
+* [TinyTip Options](#tinytipoptions)
 * [TipTac](#tiptac)
 
 ### <a name="unit-frames"></a>Unit Frames <a href="#toc" class="goToc">⇧</a>
@@ -632,6 +634,8 @@
 * <a id='tidyplates'></a>**[TidyPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_6_13_4.zip>)** - enhances World of Warcraft's nameplates.
 * <a id='tidypl-cle-9w1p'></a>**[TidyPlates_CleanPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_CleanPlates_v1.9g.zip>)** - Requires Tidy Plates! Clean Plates theme by Syronius.
 * <a id='tidypl-thr-o1st'></a>**[TidyPlates_ThreatPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_ThreatPlates_v6.008.zip>)** - Requires Tidy Plates! Revolutionary threat reactive nameplates by Suicidal Katt.
+* <a id='tinytip'></a>**[TinyTip](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TinyTip-r274.zip>)** - changes the look of your GameTooltip
+* <a id='tinytipoptions'></a>**[TinyTip Options](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TinyTipOptions-r50005.1.zip>)** - options for TinyTip
 * <a id='tiptac'></a>**[TipTac](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TipTac14.05.24.zip>)** - Highly Customizable Tooltip Enhancement Addon
 * <a id='titan'></a>**[Titan](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TitanPanel-5.2.3.50400.zip>)** - Adds a display bar on the top and/or bottom of the screen. Allows users to show and control information/launcher plugins.
 * <a id='titanfull'></a>**[Titan (full)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TitanPanel-5.2.3.50400-MOP-full.zip>)** - (All plugins!) Adds a display bar on the top and/or bottom of the screen. Allows users to show and control information/launcher plugins.
