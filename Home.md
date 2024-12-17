@@ -175,7 +175,6 @@
 * [Clique](#clique)
 * [HealBot](#healbot)
 * [Healium](#healium)
-* [ShieldsUp](#shieldsup)
 * [VuhDo](#vuhdo)
 
 ### <a name="looking-for-group"></a>Looking for Group <a href="#toc" class="goToc">⇧</a>
@@ -341,6 +340,7 @@
 * [Poisoner](#poisoner)
 
 #### <a name="shaman"></a>Shaman <a href="#toc" class="goToc">⇧</a>
+* [ShieldsUp](#shieldsup)
 * [TotemTimers](#totemt-s-y9qi)
 
 #### <a name="warlock"></a>Warlock <a href="#toc" class="goToc">⇧</a>
