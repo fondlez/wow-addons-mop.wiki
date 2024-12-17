@@ -315,6 +315,8 @@
 * [Mage Nuggets](#magenuggets)
 
 #### <a name="monk"></a>Monk <a href="#toc" class="goToc">⇧</a> 
+* [Monk Timers](#monktimers)
+
 #### <a name="paladin"></a>Paladin <a href="#toc" class="goToc">⇧</a>
 #### <a name="priest"></a>Priest <a href="#toc" class="goToc">⇧</a>
 #### <a name="rogue"></a>Rogue <a href="#toc" class="goToc">⇧</a>
@@ -502,6 +504,7 @@
 * <a id='mistra-blo-q4bo'></a>**[MistrasDiabloOrbs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MistrasDiabloOrbs.zip>)** - Fully customizable Diablo Orbs, for WoW!
 * <a id='mogit'></a>**[MogIt](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt-3.3.2.zip>)** - Transmogrification Assistant. Modules: Accessories, Cloth, Leather, Mail, OneHanded, Other, Plate, Ranged, TwoHanded.
 * <a id='mogit-full'></a>**[MogIt (all modules)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt-full-%5BAelobin%2BLombra%5D-3.3.2.zip>)** - Transmogrification Assistant. Modules: Accessories, Boutique, Cloth, Highlighter, Leather, Mail, OneHanded, Other, Plate, Ranged, TwoHanded, Wardrobe, WowHead.
+* <a id='monktimers'></a>**[Monk Timers](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MonkTimers-1.25.zip>)** - Shows Cooldowns and Buffs for all Monk Specializations.
 * <a id='mousel-and-0tzt'></a>**[MouselookHandler](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MouselookHandler-v1.3.4.zip>)** - Allows controlling when mouselook is started and stopped.
 * <a id='movean-ng-7ktq'></a>**[MoveAnything](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MoveAnything_14.0.8.zip>)** - Move, scale, hide and adjust transparency of just about any screen element in the game.
 * <a id='multishot'></a>**[Multishot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Multishot-3.1.1.zip>)** - Takes screenshots of memorable events in your World of Warcraft career.
