@@ -312,6 +312,8 @@
 * [Kharthus's Hunter Timers](#kht)
 
 #### <a name="mage"></a>Mage <a href="#toc" class="goToc">⇧</a> 
+* [Mage Nuggets](#magenuggets)
+
 #### <a name="monk"></a>Monk <a href="#toc" class="goToc">⇧</a> 
 #### <a name="paladin"></a>Paladin <a href="#toc" class="goToc">⇧</a>
 #### <a name="priest"></a>Priest <a href="#toc" class="goToc">⇧</a>
@@ -488,6 +490,7 @@
 ### <a name="m"></a>M <a href="#toc" class="goToc">⇧</a>
 
 * <a id='macrot-it-3xwd'></a>**[MacroToolkit](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MacroToolkit-v5.4.0.4.zip>)** - Enhanced macro frame with additional tools
+* <a id='magenuggets'></a>**[Mage Nuggets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MageNuggets-3.42.zip>)** - Mage Nuggets is a mage utility with many useful nuggets to make the lives of mages easier.
 * <a id='magicm-r-17ev'></a>**[MagicMarker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MagicMarker-1.0.193.zip>)** - Automated smart raid marking to speed up trash clearing in instance runs
 * <a id='magicrunes'></a>**[Magic Runes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MagicRunes-r97.zip>)** - Deathknight Rune Display.
 * <a id='mailminder'></a>**[MailMinder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MailMinder-5.2.0-1.0-1-ge953615.zip>)** - Records mail when visiting the mailbox to make keeping track of mail and expiration dates easy.
