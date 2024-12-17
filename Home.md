@@ -80,6 +80,7 @@
 * [TellMeWhen](#tellmewhen)
 * [WeakAuras 2.0.8](#weakauras)
 * [WeakAuras Maczuga (get this version)](#weakauras)
+* [ZOMGBuffs](#zomgbuffs)
 
 ### <a name="chat-and-communications"></a>Chat and Communications <a href="#toc" class="goToc">⇧</a>
 * [Angry Assignments](#angry-assignments)
@@ -298,6 +299,7 @@
 * [Leatrix_Plus](#leatri-plu-5rdh)
 * [Minimalist](#minimalist)
 * [Titan](#titan)
+* [Yay Mounts](#yaymounts)
 
 ### <a name="class"></a>*Class* <a href="#toc" class="goToc">⇧</a>
 #### <a name="deathknight"></a>Death Knight <a href="#toc" class="goToc">⇧</a> 
@@ -616,4 +618,7 @@
 * <a id='xperl'></a>**[XPerl](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/x/XPerl-r872.zip>)** - Replaces the normal unit, party, target, pet frames and adds target-of-target.
 
 ### <a name="y"></a>Y <a href="#toc" class="goToc">⇧</a>
+* <a id='yaymounts'></a>**[Yay Mounts](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/y/YayMounts.zip>)** - Manages your Mounts.
+
 ### <a name="z"></a>Z <a href="#toc" class="goToc">⇧</a>
+* <a id='zomgbuffs'></a>**[ZOMGBuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/z/ZOMGBuffs-r217.zip>)** - All in one buffing mod for all classes.
