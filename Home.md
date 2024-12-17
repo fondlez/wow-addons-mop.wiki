@@ -299,11 +299,13 @@
 * [Titan](#titan)
 
 ### <a name="class"></a>*Class* <a href="#toc" class="goToc">⇧</a>
-#### <a name="druid-"></a>Druid  <a href="#toc" class="goToc">⇧</a> 
+#### <a name="deathknight"></a>Death Knight  <a href="#toc" class="goToc">⇧</a> 
+#### <a name="druid"></a>Druid  <a href="#toc" class="goToc">⇧</a> 
 * [DroodFocus](#droodfocus)
 
 #### <a name="hunter"></a>Hunter <a href="#toc" class="goToc">⇧</a>
-#### <a name="mage-"></a>Mage  <a href="#toc" class="goToc">⇧</a> 
+#### <a name="mage"></a>Mage  <a href="#toc" class="goToc">⇧</a> 
+#### <a name="monk"></a>Monk  <a href="#toc" class="goToc">⇧</a> 
 #### <a name="paladin"></a>Paladin <a href="#toc" class="goToc">⇧</a>
 #### <a name="priest"></a>Priest <a href="#toc" class="goToc">⇧</a>
 #### <a name="rogue"></a>Rogue <a href="#toc" class="goToc">⇧</a>
@@ -311,6 +313,7 @@
 * [TotemTimers](#totemt-s-y9qi)
 
 #### <a name="warlock"></a>Warlock <a href="#toc" class="goToc">⇧</a>
+#### <a name="warrior"></a>Warrior <a href="#toc" class="goToc">⇧</a>
 
 ## <a name="browse-by-name"></a>Browse by Name <a href="#toc" class="goToc">⇧</a>
 [A](#A) | [B](#B) | [C](#C) | [D](#D) | [E](#E) | [F](#F) | [G](#G) | [H](#H) | [I](#I) | [J](#J) | [K](#K) | [L](#L) | [M](#M) | [N](#N) | [O](#O) | [P](#P) | [Q](#Q) | [R](#R) | [S](#S) | [T](#T) | [U](#U) | [V](#V) | [W](#W) | [X](#X) | [Y](#Y) | [Z](#Z) 
