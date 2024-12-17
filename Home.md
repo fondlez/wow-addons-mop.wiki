@@ -42,6 +42,7 @@
 * [ArkInventory](#ark)
 * [AutoVendor](#autovendor)
 * [Bagnon](#bagnon)
+* [Baggins](#baggins)
 * [BankItems](#bankitems)
 * [BankStack](#bankstack)
 * [BuyEmAll](#buyemall)
