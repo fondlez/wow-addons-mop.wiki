@@ -180,6 +180,7 @@
 * [SafeQueue](#safequeue)
 
 ### <a name="loot"></a>Loot <a href="#toc" class="goToc">⇧</a>
+* [RCLootCouncil](#rclootcouncil)
 * [XLoot](#xloot)
 
 ### <a name="macro"></a>Macro <a href="#toc" class="goToc">⇧</a>
@@ -576,6 +577,7 @@
 * <a id='raresp-ver-z6tq'></a>**[RareSpawnOverlay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RareSpawnOverlay5.2.zip>)** - World Map Overlay for rare NPC's
 * <a id='rating-er-4cde'></a>**[RatingBuster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RatingBuster-r398.zip>)** - Item stat breakdown, analysis and comparison
 * <a id='raven'></a>**[Raven](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Raven-r317.zip>)** - Monitors spells, provides timers, cooldowns, action bar highlights, helpful notifications
+* <a id='rclootcouncil'></a>**[RCLootCouncil](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RCLootCouncil.zip>)** - Interface for running a Loot Council.
 * <a id='reagen-toc-m4d6'></a>**[ReagentRestocker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/ReagentRestocker-v8.2.zip>)** - Automatically restocks your reagents, arrows, etc. when you visit the appropriate vendors or your bank.
 * <a id='recap'></a>**[Recap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Recap_4dot773.zip>)** - Displays the damage and healing of all participants in combat
 * <a id='recount'></a>**[Recount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Recount-2014-09-06-r1269.zip>)** - Records Damage and Healing for Graph Based Display.
