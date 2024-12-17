@@ -307,6 +307,9 @@
 * [DroodFocus](#droodfocus)
 
 #### <a name="hunter"></a>Hunter <a href="#toc" class="goToc">⇧</a>
+* [JSHB 4 - Formerly JS' Hunter Bar](#jshb)
+* [Kharthus's Hunter Timers](#kht)
+
 #### <a name="mage"></a>Mage <a href="#toc" class="goToc">⇧</a> 
 #### <a name="monk"></a>Monk <a href="#toc" class="goToc">⇧</a> 
 #### <a name="paladin"></a>Paladin <a href="#toc" class="goToc">⇧</a>
@@ -461,15 +464,17 @@
 * <a id='idtip'></a>**[idTip](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/idTip-6.1.3.zip>)** - Adds IDs to the ingame tooltips.
 
 ### <a name="j"></a>J <a href="#toc" class="goToc">⇧</a>
+* <a id='jshb'></a>**[JSHB 4 - Formerly JS' Hunter Bar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/j/JSHB-v4.31.zip>)** - Configurable Hunter bar addon.
 * <a id='juked'></a>**[Juked](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/j/Juked-1.4.3.zip>)** - Tracks interrupts and important cooldowns.
 
 ### <a name="k"></a>K <a href="#toc" class="goToc">⇧</a>
 
-* <a id='kkonfersk'></a>**[KKonferSK](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/KKonferSK-r544.zip>)** - Suicide Kings loot distribution system.
+* <a id='kgpanels'></a>**[kgPanels](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/kgPanels-1.18.zip>)** - Create panels for customizing your UI, sucessor to eePanels
+* <a id='kht'></a>**[Kharthus's Hunter Timers](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/KharthussHunterTimers-3.6.10.zip>)** - Hunter ability timers.
 * <a id='kibsit-vel-dsbw'></a>**[KibsItemLevel](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/KibsItemLevel_5.4.8.zip>)** - enhances Character and Inspection panes
 * <a id='killshot'></a>**[Killshot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/Killshot-v6.00.zip>)** - Killingblow notification for Raid, Party, Guild, BG and Arena.
+* <a id='kkonfersk'></a>**[KKonferSK](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/KKonferSK-r544.zip>)** - Suicide Kings loot distribution system.
 * <a id='kui-nam-6u34'></a>**[Kui_Nameplates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/Kui_Nameplates-242.zip>)** - Prettier, lightweight, configurable nameplates.
-* <a id='kgpanels'></a>**[kgPanels](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/kgPanels-1.18.zip>)** - Create panels for customizing your UI, sucessor to eePanels
 
 ### <a name="l"></a>L <a href="#toc" class="goToc">⇧</a>
 
