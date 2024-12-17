@@ -313,9 +313,12 @@
 * [Yay Mounts](#yaymounts)
 
 ### <a name="class"></a>*Class* <a href="#toc" class="goToc">⇧</a>
+
 #### <a name="deathknight"></a>Death Knight <a href="#toc" class="goToc">⇧</a> 
 * [Magic Runes](#magicrunes)
+
 #### <a name="druid"></a>Druid <a href="#toc" class="goToc">⇧</a> 
+* [Balance Power Tracker](#bpt)
 * [DroodFocus](#droodfocus)
 
 #### <a name="hunter"></a>Hunter <a href="#toc" class="goToc">⇧</a>
