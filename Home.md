@@ -300,6 +300,7 @@
 * [Leatrix_Plus](#leatri-plu-5rdh)
 * [Minimalist](#minimalist)
 * [Titan](#titan)
+* [Titan (full)](#titanfull)
 * [Yay Mounts](#yaymounts)
 
 ### <a name="class"></a>*Class* <a href="#toc" class="goToc">⇧</a>
@@ -619,6 +620,7 @@
 * <a id='tidypl-thr-o1st'></a>**[TidyPlates_ThreatPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_ThreatPlates_v6.008.zip>)** - Requires Tidy Plates! Revolutionary threat reactive nameplates by Suicidal Katt.
 * <a id='tiptac'></a>**[TipTac](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TipTac14.05.24.zip>)** - Highly Customizable Tooltip Enhancement Addon
 * <a id='titan'></a>**[Titan](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TitanPanel-5.2.3.50400.zip>)** - Adds a display bar on the top and/or bottom of the screen. Allows users to show and control information/launcher plugins.
+* <a id='titanfull'></a>**[Titan (full)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TitanPanel-5.2.3.50400-MOP-full.zip>)** - (All plugins!) Adds a display bar on the top and/or bottom of the screen. Allows users to show and control information/launcher plugins.
 * <a id='tomtom'></a>**[TomTom](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TomTom-v50400-1.0.0.zip>)** - Acts as your portable navigation assistant
 * <a id='topfit'></a>**[TopFit](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TopFit-5.3v1.zip>)** - Gear Optimization made easy
 * <a id='totemt-s-y9qi'></a>**[TotemTimers](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TotemTimers-11.0.18.zip>)** - Show timers for totems and shaman spells (duration, cooldown).
