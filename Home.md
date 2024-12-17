@@ -538,15 +538,16 @@
 ### <a name="o"></a>O <a href="#toc" class="goToc">⇧</a>
 
 * <a id='ogear'></a>**[oGear](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oGear-0.1.8.zip>)** - Check your gear at a glance. With one look you can see which piece you've forgotten to enchant or gem up. You can do the same with any friendly target.. just control-click and you'll see their gems, enchants and average item level in the lower right. Shift-clicking any gems or enchants will also insert the link into your current chat or auction window.
-* <a id='opie'></a>**[OPie](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/OPie-Mango1-2013-12-14.zip>)** - Group abilities into rings that appear when you hold down a binding.
 * <a id='omen'></a>**[Omen](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Omen-v3.1.8.zip>)** - A lightweight, flexible, multi-target threat meter.
 * <a id='omnicc'></a>**[OmniCC](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/OmniCC_5.4.3.zip>)** - Cooldown count for everything
-* <a id='ovale'></a>**[Ovale](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Ovale-5.4.36.zip>)** - Show the icon of the next spell to cast
-* <a id='overac-er-mesh'></a>**[Overachiever](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Overachiever-v0.73.zip>)** - Tools and tweaks to make the lives of players seeking Achievements a little bit easier.
+* <a id='opie'></a>**[OPie](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/OPie-Mango1-2013-12-14.zip>)** - Group abilities into rings that appear when you hold down a binding.
 * <a id='ora3'></a>**[oRA3](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oRA3-r751-release.zip>)** - Raid and Party Assist
 * <a id='ouf'></a>**[oUF](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oUF-1.6.8.zip>)** - Unit frame framework. Does nothing by itself.
 * <a id='ouf-lan-vrre'></a>**[oUF_Lanerra](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oUF_Lanerra-1.5.4.zip>)** - oUF layout by Lanerra
 * <a id='ouf-p3lim'></a>**[oUF_P3lim](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oUF_P3lim-50400.20-Release.zip>)** - Minimalistic layout
+* <a id='outfitter'></a>**[Outfitter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Outfitter_5.9.1.zip>)** - Clothing and weapon management and automated equipment changes.
+* <a id='ovale'></a>**[Ovale](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Ovale-5.4.36.zip>)** - Show the icon of the next spell to cast
+* <a id='overac-er-mesh'></a>**[Overachiever](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Overachiever-v0.73.zip>)** - Tools and tweaks to make the lives of players seeking Achievements a little bit easier.
 
 ### <a name="p"></a>P <a href="#toc" class="goToc">⇧</a>
 
