@@ -318,6 +318,8 @@
 * [Monk Timers](#monktimers)
 
 #### <a name="paladin"></a>Paladin <a href="#toc" class="goToc">⇧</a>
+* [PallyPower](#pallypower)
+
 #### <a name="priest"></a>Priest <a href="#toc" class="goToc">⇧</a>
 #### <a name="rogue"></a>Rogue <a href="#toc" class="goToc">⇧</a>
 #### <a name="shaman"></a>Shaman <a href="#toc" class="goToc">⇧</a>
@@ -534,6 +536,7 @@
 
 ### <a name="p"></a>P <a href="#toc" class="goToc">⇧</a>
 
+* <a id='pallypower'></a>**[PallyPower](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PallyPower%203.2.20.2.zip>)** - Raid/Party Paladin buffs.
 * <a id='passloot'></a>**[PassLoot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PassLoot-r141.zip>)** - Auto roll greed, need, pass or manually roll on items.
 * <a id='pawn'></a>**[Pawn](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Pawn-1.8.11.zip>)** - Pawn calculates scores for items that let you easily see which one is better for you.
 * <a id='phoeni-le-eb1b'></a>**[PhoenixStyle](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PhoenixStyle5.431.zip>)** - famous WoW addon that tracks many fails, and other useful and interesting information on boss fights and has some interesting thing for raid leaders
