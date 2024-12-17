@@ -331,6 +331,7 @@
 * [TotemTimers](#totemt-s-y9qi)
 
 #### <a name="warlock"></a>Warlock <a href="#toc" class="goToc">⇧</a>
+* [AffDots](#affdots)
 
 #### <a name="warrior"></a>Warrior <a href="#toc" class="goToc">⇧</a>
 
@@ -344,6 +345,7 @@
 * <a id='ackis'></a>**[Ackis Recipe List](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AckisRecipeList-3.0.5.zip)** - scan your trade skills and provide information on how to obtain recipes.
 * <a id='adibags'></a>**[AdiBags](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AdiBags-v1.6.16-1-g0670368.zip)** - Adirelle's bag addon.
 * <a id='atsw'></a>**[Advanced Trade Skill Window](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AdvancedTradeSkillWindow-v0.10.4.zip)** - an improved window for your tradeskills.
+* <a id='affdots'></a>**[AffDots](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AffDots-v1.3.5-1-gdf63ba4.zip)** - DoT power tracker for Warlocks.
 * <a id='afflicted'></a>**[Afflicted](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Afflicted-2.3.4.zip)** - PvP timer and cool down tracking mod.
 * <a id='ailo'></a>**[Ailo](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Ailo-2.9.4.zip)** - Am I locked out? Remembers which of your chars are saved to which instance.
 * <a id='aloft'></a>**[Aloft](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Aloft-5.2.8-2574.zip)** - customize and enhance nameplates.
