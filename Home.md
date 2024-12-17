@@ -98,6 +98,7 @@
 
 ### <a name="combat"></a>Combat <a href="#toc" class="goToc">⇧</a>
 * [Acheron](#acheron)
+* [Combo Points Redux](#com-poi-red)
 * [CooldownCount](#cooldo-unt-gehb)
 * [CoolLine](#coolline)
 * [DeathNote](#deathnote)
@@ -422,6 +423,7 @@
 * <a id='clique'></a>**[Clique](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Clique-v50400-1.0.0.zip>)** - Simply powerful click-casting interface
 * <a id='collectme'></a>**[CollectMe](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CollectMe-v2.4.13.zip>)** - Displays a list of mounts, companions and titles which the character is missing and allows to summon companions and mounts
 * <a id='colortools'></a>**[ColorTools](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/ColorTools-[Magss].zip>)** - Tools (for colors).
+* <a id='com-poi-red'></a>**[ComboPointsRedux](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/ComboPointsRedux-2.2.19.zip>)** - Numerical and graphical display of Combo Points and similar buffs/debuffs. Also tracks Holy Power and Soul Shards.
 * <a id='compac-d-pt0i'></a>**[CompactRaid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CompactRaid_3.83.zip>)** - an addon that simply answers "Yes" to your question, it greatly improves the Blizzard's default raid frame UI to make it become compatitive with, if not better than, any other third-party raid frame UI.
 * <a id='coolline'></a>**[CoolLine](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CoolLine-5.4.001.zip>)** - Shows cooldowns on a single bar.
 * <a id='cooldo-unt-gehb'></a>**[CooldownCount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CooldownCount-v5.2.zip>)** - Display Cooldown Count of Spell Icon and Item
