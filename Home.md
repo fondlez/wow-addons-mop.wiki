@@ -334,6 +334,7 @@
 * [AffDots](#affdots)
 
 #### <a name="warrior"></a>Warrior <a href="#toc" class="goToc">⇧</a>
+* [Shield Maid](#shieldmaid)
 
 ## <a name="browse-by-name"></a>Browse by Name <a href="#toc" class="goToc">⇧</a>
 [A](#A) | [B](#B) | [C](#C) | [D](#D) | [E](#E) | [F](#F) | [G](#G) | [H](#H) | [I](#I) | [J](#J) | [K](#K) | [L](#L) | [M](#M) | [N](#N) | [O](#O) | [P](#P) | [Q](#Q) | [R](#R) | [S](#S) | [T](#T) | [U](#U) | [V](#V) | [W](#W) | [X](#X) | [Y](#Y) | [Z](#Z) 
@@ -593,6 +594,7 @@
 * <a id='sexyre-tio-o0dw'></a>**[SexyReputation](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SexyReputation-1.0.41.zip>)** - A fancy LDB reputation display, show faction reputation and reputation change history
 * <a id='shaoff-ssi-z5ps'></a>**[ShaOfFearAssist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShaOfFearAssist-1.25.zip>)** - Assistance to the dance during Dread Spray
 * <a id='shadow-itf-upky'></a>**[ShadowedUnitFrames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShadowedUnitFrames-v4.0.1.zip>)** - Now with 300% more shadows than the leading competitors
+* <a id='shieldmaid'></a>**[Shield Maid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShieldMaid.zip>)** - A tracker for Shield Block and Shield Barrier.
 * <a id='shieldsup'></a>**[ShieldsUp](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShieldsUp-5.4.8.186.zip>)** - Text-based shaman shield monitor.
 * <a id='silver-on-9dfp'></a>**[SilverDragon](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SilverDragon-mysticaldragon-r214.zip>)** - Remember where rares were
 * <a id='simple-el-u74g'></a>**[SimpleILevel](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SimpleILevel-3.2.13.zip>)** - Adds the Average iLevel (AiL) to the tooltip of other players
