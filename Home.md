@@ -445,6 +445,7 @@
 
 ### <a name="e"></a>E <a href="#toc" class="goToc">⇧</a>
 
+* <a id='ealign-ted-lyho'></a>**[eAlignUpdated](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/eAlignUpdated.zip>)** - A simple alignment grid.
 * <a id='elephant'></a>**[Elephant](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/Elephant-3.3.7.zip>)** - A friendly companion that remembers the chat.
 * <a id='elkbuf-s-ezxo'></a>**[ElkBuffBars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ElkBuffBars-r176.zip>)** - EBB adds groups of bars to your screen showing you which (de)buffs currently affect your toon or some other units.
 * <a id='engbags'></a>**[engbags](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EngBags-5.1.zip>)** - AutoSorting Bags
@@ -454,7 +455,6 @@
 * <a id='exrt'></a>**[ExRT](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExRT2567.zip>)** - Exorsus Raid Tools
 * <a id='extrabar'></a>**[ExtraBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExtraBar_v0.7.16.zip>)** - Adds an extra moveable bar of buttons to the interface without changing the existing bars
 * <a id='extracd'></a>**[ExtraCD](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExtraCD-1.2.3.zip>)** - Internal CDs of Talent, Item and Enchant
-* <a id='ealign-ted-lyho'></a>**[eAlignUpdated](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/eAlignUpdated.zip>)** - A simple alignment grid.
 
 ### <a name="f"></a>F <a href="#toc" class="goToc">⇧</a>
 
