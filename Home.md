@@ -466,20 +466,20 @@
 
 ### <a name="g"></a>G <a href="#toc" class="goToc">⇧</a>
 
-* <a id='gtfo'></a>**[GTFO](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GTFO-4.34.1.zip>)** - GTFO, you're dying!
-* <a id='gather-2-tio6'></a>**[GatherMate2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherMate2-1.27-2-gdbe6778.zip>)** - Collects Herbs, Mines, Gas Clouds, Archaeology, Treasure and Fishing locations and adds them to the worldmap and minimap
 * <a id='gatherer'></a>**[Gatherer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gatherer-4.4.1.zip>)** - Gatherer is an addon that allows you to remember your gathering locations and view them on either or all of your main map, your minimap, or in an onscreen display HUD. It also allows you to share your finds with your guild, raid or your friends.
+* <a id='gather-2-tio6'></a>**[GatherMate2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherMate2-1.27-2-gdbe6778.zip>)** - Collects Herbs, Mines, Gas Clouds, Archaeology, Treasure and Fishing locations and adds them to the worldmap and minimap
 * <a id='gemhelper'></a>**[GemHelper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GemHelper-5.4.2.zip>)** - Search, filter and craft gems in the game!
 * <a id='genie'></a>**[Genie](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Genie-4.3.zip>)** - Genie helps you organize your bags, bank and/or guildbank
 * <a id='gladia-oss-pw0m'></a>**[GladiatorlosSA](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GladiatorlosSA-2.0.5b.zip>)** - PVP Spell Sound Alert
 * <a id='gladius'></a>**[Gladius](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gladius_3.3.6.zip>)** - Arena enemy unit frames.
 * <a id='global-rel-c1q1'></a>**[GlobalIgnoreList](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GlobalIgnoreList_6.0.4.zip>)** - Maintain an ignore list across all characters and optionally servers
-* <a id='gnomis-dor-cpk2'></a>**[GnomishVendorShrinker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GnomishVendorShrinker-6.0.0.16-Beta.zip>)** - Compact scrolling vendor frame
 * <a id='gnomis-vaniron'></a>**[GnomishVendorShrinker (backport- Vaniron)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GnomishVendorShrinker-5.0.1.15-backport-%5Bvaniron%5D.zip>)** - compact scrolling vendor frame (includes PvP currency)
+* <a id='gnomis-dor-cpk2'></a>**[GnomishVendorShrinker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GnomishVendorShrinker-6.0.0.16-Beta.zip>)** - Compact scrolling vendor frame
 * <a id='gnosis'></a>**[Gnosis](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gnosis-r97.zip>)** - Highly configurable castbar and single timer addon.
 * <a id='grail'></a>**[Grail](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Grail-065.zip>)** - Knows about quests
 * <a id='grid2'></a>**[Grid2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Grid2-r720.zip>)** - A modular, lightweight and screen-estate saving grid of party/raid unit frames
 * <a id='grypho-mov-ncyl'></a>**[GryphonsRemover](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GryphonsRemover-v5.4-r13.zip>)** - Simply removes the Gryphons from your Buttonbar
+* <a id='gtfo'></a>**[GTFO](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GTFO-4.34.1.zip>)** - GTFO, you're dying!
 
 ### <a name="h"></a>H <a href="#toc" class="goToc">⇧</a>
 
