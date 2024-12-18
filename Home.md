@@ -605,17 +605,19 @@
 * <a id='rsa'></a>**[RSA](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RSA-wod-r248.zip>)** - Easy Spell Announcements! Amongst other things.
 
 ### <a name="s"></a>S <a href="#toc" class="goToc">⇧</a>
+
 * <a id='safequeue'></a>**[SafeQueue](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SafeQueue-%5BJordon%5D-v2.3.zip>)** - Removes the Leave Queue button for arenas and battlegrounds.
 * <a id='sarena'></a>**[sArena](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/sArena-%5BStako%5D-1.1.1.zip>)** - Improved arena frames.
 * <a id='savedi-nce-bzno'></a>**[SavedInstances](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SavedInstances-5.8.2.zip>)** - Tracks raid/instance/worldboss lockouts for all your characters, daily/weekly quests, currencies, trade cooldowns, and more!
 * <a id='saysapped'></a>**[SaySapped](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SaySapped131001.zip>)** - Says "Sapped" to alert those around you whenever a rogue saps you. Great for Arenas, Battlegrounds and World PvP!
 * <a id='scrap'></a>**[Scrap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Scrap_12.13.zip>)** - Sells all your junk at the merchant.
 * <a id='scrap-cleaner'></a>**[Scrap Cleaner](https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Scrap_Cleaner_9.zip)** - Deletes your cheapest Scrap when your bags get full, keeping them ready for more loot.
+* <a id='sct'></a>**[sct](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/sct-v6.65.zip>)** - Adds Scrolling Combat Text above your character
 * <a id='selljunk'></a>**[SellJunk](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SellJunk-3.0.10.zip>)** - Sells all junk in your inventory at once.
 * <a id='sexymap'></a>**[SexyMap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SexyMap-v2.4.15.zip>)** - Spice up your minimap with some sexy options.
 * <a id='sexyre-tio-o0dw'></a>**[SexyReputation](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SexyReputation-1.0.41.zip>)** - A fancy LDB reputation display, show faction reputation and reputation change history
-* <a id='shaoff-ssi-z5ps'></a>**[ShaOfFearAssist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShaOfFearAssist-1.25.zip>)** - Assistance to the dance during Dread Spray
 * <a id='shadow-itf-upky'></a>**[ShadowedUnitFrames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShadowedUnitFrames-v4.0.1.zip>)** - Now with 300% more shadows than the leading competitors
+* <a id='shaoff-ssi-z5ps'></a>**[ShaOfFearAssist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShaOfFearAssist-1.25.zip>)** - Assistance to the dance during Dread Spray
 * <a id='shieldmaid'></a>**[Shield Maid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShieldMaid.zip>)** - A tracker for Shield Block and Shield Barrier.
 * <a id='shieldsup'></a>**[ShieldsUp](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShieldsUp-5.4.8.186.zip>)** - Text-based shaman shield monitor.
 * <a id='silver-on-9dfp'></a>**[SilverDragon](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SilverDragon-mysticaldragon-r214.zip>)** - Remember where rares were
@@ -626,12 +628,11 @@
 * <a id='smartres2'></a>**[SmartRes2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SmartRes2-Release_2.7.4.zip>)** - Co-ordinated targetless Party and Raid wipe recovery. Evolved
 * <a id='snowfa-rso-3p53'></a>**[SnowfallCursor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SnowfallCursor_1.0.zip>)** - Highlights the cursor when it is moving
 * <a id='sorha-questlog'></a>**[SorhaQuestLog](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SorhaQuestLog-r106.zip>)** - allows the display of quests and achievements on the screen in a configurable way
+* <a id='spew'></a>**[Spew](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/spew-3.0.3.5-Release.zip>)** - Spews out lua
 * <a id='spy'></a>**[Spy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Spy-3.1.6-release.zip>)** - Detects and alerts you to the presence of nearby enemy players.
 * <a id='stratafix'></a>**[StrataFix](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/StrataFix-3.4.2.zip>)** - Fixes strata bugs in UI windows
 * <a id='sunnart'></a>**[SunnArt](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SunnArt-3.68.zip>)** - Allows you to modify the size of the rendered 3D area of the screen with textured bars in the non-rendered areas
 * <a id='sushisort'></a>**[SushiSort](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SushiSort-v5.2.0.0.zip>)** - Bag ans Bank Sorting Addon. Access the menu with "/ss"
-* <a id='sct'></a>**[sct](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/sct-v6.65.zip>)** - Adds Scrolling Combat Text above your character
-* <a id='spew'></a>**[Spew](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/spew-3.0.3.5-Release.zip>)** - Spews out lua
 
 ### <a name="t"></a>T <a href="#toc" class="goToc">⇧</a>
 
