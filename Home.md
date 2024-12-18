@@ -636,7 +636,6 @@
 
 ### <a name="t"></a>T <a href="#toc" class="goToc">⇧</a>
 
-* <a id='trades-mas-ke78'></a>**[TradeSkillMaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TSM.MoP-v2.8.zip>)** - an addon designed to help both casual gold makers as well as experienced goblins streamline their gold-making processes. TSM's features include everything from improving the native crafting and auctioning experiences to helping you gather needed materials and sniping that low-hanging auction house fruit!
 * <a id='tellmewhen'></a>**[TellMeWhen](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TellMeWhen-7.0.2.zip>)** - Provides visual, auditory, and textual notifications about cooldowns, buffs, and pretty much every other element of combat.
 * <a id='tidyplates'></a>**[TidyPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_6_13_4.zip>)** - enhances World of Warcraft's nameplates.
 * <a id='tidypl-cle-9w1p'></a>**[TidyPlates_CleanPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_CleanPlates_v1.9g.zip>)** - Requires Tidy Plates! Clean Plates theme by Syronius.
@@ -644,11 +643,12 @@
 * <a id='tinytip'></a>**[TinyTip](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TinyTip-r274.zip>)** - changes the look of your GameTooltip
 * <a id='tinytipoptions'></a>**[TinyTip Options](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TinyTipOptions-r50005.1.zip>)** - options for TinyTip
 * <a id='tiptac'></a>**[TipTac](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TipTac14.05.24.zip>)** - Highly Customizable Tooltip Enhancement Addon
-* <a id='titan'></a>**[Titan](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TitanPanel-5.2.3.50400.zip>)** - Adds a display bar on the top and/or bottom of the screen. Allows users to show and control information/launcher plugins.
 * <a id='titanfull'></a>**[Titan (full)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TitanPanel-5.2.3.50400-MOP-full.zip>)** - (All plugins!) Adds a display bar on the top and/or bottom of the screen. Allows users to show and control information/launcher plugins.
+* <a id='titan'></a>**[Titan](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TitanPanel-5.2.3.50400.zip>)** - Adds a display bar on the top and/or bottom of the screen. Allows users to show and control information/launcher plugins.
 * <a id='tomtom'></a>**[TomTom](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TomTom-v50400-1.0.0.zip>)** - Acts as your portable navigation assistant
 * <a id='topfit'></a>**[TopFit](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TopFit-5.3v1.zip>)** - Gear Optimization made easy
 * <a id='totemt-s-y9qi'></a>**[TotemTimers](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TotemTimers-11.0.18.zip>)** - Show timers for totems and shaman spells (duration, cooldown).
+* <a id='trades-mas-ke78'></a>**[TradeSkillMaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TSM.MoP-v2.8.zip>)** - an addon designed to help both casual gold makers as well as experienced goblins streamline their gold-making processes. TSM's features include everything from improving the native crafting and auctioning experiences to helping you gather needed materials and sniping that low-hanging auction house fruit!
 * <a id='trinke-u-7lbv'></a>**[TrinketMenu](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TrinketMenu 5.0.2.zip>)** - AddOn to manage trinkets.
 * <a id='turnin'></a>**[Turn In](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TurnIn-2.1.4.zip>)** - Automates the selection of quest and gossip options.
 
