@@ -391,6 +391,7 @@
 
 ### <a name="b"></a>B <a href="#toc" class="goToc">⇧</a>
 
+* <a id='buggrabber'></a>**[!BugGrabber](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/_BugGrabber-r203-release.zip>)** - Grabs bugs for the bug sack.
 * <a id='baggins'></a>**[Baggins](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Baggins-r465.zip>)** - Inventory Management with virtual bags divided into sections.
 * <a id='bagnon'></a>**[Bagnon](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bagnon_5.4.15.zip>)** - Single window displays for your inventory and bank
 * <a id='bpt'></a>**[Balance Power Tracker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BalancePowerTracker_v1.3.5_.zip>)** - Tracker for Eclipse energy and energy predictions.
@@ -406,7 +407,6 @@
 * <a id='blizzmove'></a>**[BlizzMove](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BlizzMove-v1.3.2.zip>)** - Move those blizzard windows
 * <a id='bloodh-2-2e0h'></a>**[Bloodhound2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/bloodhound2-r21.zip>)** - An herb and ore gathering add-on with a focus on ease-of-use.
 * <a id='broker-eve-qdgy'></a>**[Broker_Everything](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Broker_Everything_v5.4.3.final2.zip>)** - Broker plugins for: zone text, durability, calendar, tracking, bags, xp, dualspec, gold, clock, curency, location, fps, latency, memory usage, nameplates, guild and friends. You know, the bare essentials.
-* <a id='buggrabber'></a>**[!BugGrabber](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/_BugGrabber-r203-release.zip>)** - Grabs bugs for the bug sack.
 * <a id='bugsack'></a>**[BugSack](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BugSack-r278-release.zip>)** - Toss those bugs inna sack.
 * <a id='buttonbin'></a>**[ButtonBin](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/ButtonBin-r86.zip>)** - A bin for all your LibDataBroker buttons
 * <a id='button-e-cghx'></a>**[ButtonForge](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/ButtonForge_v0.9.32.zip>)** - Add as many or few extra Action Bars and Buttons to your user interface to complement the standard (or other) Action Bars
