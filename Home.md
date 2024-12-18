@@ -414,7 +414,6 @@
 
 ### <a name="c"></a>C <a href="#toc" class="goToc">⇧</a>
 
-* <a id='ct-core'></a>**[CT_Mod](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CTMod-2014-05-16-v5.4.7.0.zip>)** - General nifty features for CTMod.
 * <a id='capping'></a>**[Capping](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Capping-5.4.003.zip>)** - Battleground timers and other goodies.
 * <a id='carbonite'></a>**[Carbonite (5106)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Carbonite-5106.zip>)** - a google style map replacement for world of World of Warcraft.
 * <a id='carbonite'></a>**[Carbonite BETA (542a)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CarboniteBETA-542a1.zip>)** - a google style map replacement for world of World of Warcraft.
@@ -425,8 +424,9 @@
 * <a id='colortools'></a>**[ColorTools](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/ColorTools-[Magss].zip>)** - Tools (for colors).
 * <a id='com-poi-red'></a>**[ComboPointsRedux](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/ComboPointsRedux-2.2.19.zip>)** - Numerical and graphical display of Combo Points and similar buffs/debuffs. Also tracks Holy Power and Soul Shards.
 * <a id='compac-d-pt0i'></a>**[CompactRaid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CompactRaid_3.83.zip>)** - an addon that simply answers "Yes" to your question, it greatly improves the Blizzard's default raid frame UI to make it become compatitive with, if not better than, any other third-party raid frame UI.
-* <a id='coolline'></a>**[CoolLine](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CoolLine-5.4.001.zip>)** - Shows cooldowns on a single bar.
 * <a id='cooldo-unt-gehb'></a>**[CooldownCount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CooldownCount-v5.2.zip>)** - Display Cooldown Count of Spell Icon and Item
+* <a id='coolline'></a>**[CoolLine](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CoolLine-5.4.001.zip>)** - Shows cooldowns on a single bar.
+* <a id='ct-core'></a>**[CT_Mod](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CTMod-2014-05-16-v5.4.7.0.zip>)** - General nifty features for CTMod.
 * <a id='cursor-bar-0z4o'></a>**[CursorCastbar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CursorCastbar_2.5b.zip>)** - adds circular cast bar(s) to your mouse cursor.
 * <a id='cursor'></a>**[_Cursor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/_Cursor-5.4.8.4.zip>)** - Adds custom effects to your cursor.
 
