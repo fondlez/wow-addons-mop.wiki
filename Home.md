@@ -490,12 +490,12 @@
 
 ### <a name="i"></a>I <a href="#toc" class="goToc">⇧</a>
 
+* <a id='inspectfix'></a>**[!InspectFix](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/_InspectFix-4.4.2.zip>)** - Fixes some bugs that arise in the Blizzard UI while inspecting characters
 * <a id='icehud'></a>**[IceHUD](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/IceHUD-r20140428233844.zip>)** - Another HUD addon
+* <a id='idtip'></a>**[idTip](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/idTip-6.1.3.zip>)** - Adds IDs to the ingame tooltips.
+* <a id='ilvlr'></a>**[iLvLr](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/iLvLr-2.1.102.zip>)** - Tool to help gearing a character
 * <a id='immature'></a>**[Immature](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/Immature-[Jx+fondlez]-v1.0.1.zip>)** - This AddOn is a work-around solution to the persistent mature chat filter bug.
 * <a id='itemle-isp-vapm'></a>**[ItemLevelDisplay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/ItemLevelDisplay-1.3.2.zip>)** - Useful automation routines
-* <a id='inspectfix'></a>**[!InspectFix](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/_InspectFix-4.4.2.zip>)** - Fixes some bugs that arise in the Blizzard UI while inspecting characters
-* <a id='ilvlr'></a>**[iLvLr](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/iLvLr-2.1.102.zip>)** - Tool to help gearing a character
-* <a id='idtip'></a>**[idTip](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/idTip-6.1.3.zip>)** - Adds IDs to the ingame tooltips.
 
 ### <a name="j"></a>J <a href="#toc" class="goToc">⇧</a>
 * <a id='jshb'></a>**[JSHB 4 - Formerly JS' Hunter Bar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/j/JSHB-v4.31.zip>)** - Configurable Hunter bar addon.
