@@ -8,7 +8,9 @@
 ## <a name="browse-by-category"></a>Browse by Category <a href="#toc" class="goToc">⇧</a>
 
 ### <a name="achievements"></a>Achievements <a href="#toc" class="goToc">⇧</a>
+* [Achievements Reminder](#ach-rem)
 * [Overachiever](#overac-er-mesh)
+* [Tabard Addict](#tab-add)
 
 ### <a name="action-bars"></a>Action Bars <a href="#toc" class="goToc">⇧</a>
 * [AutoBar](#autobar)
@@ -368,6 +370,7 @@
 ### <a name="a"></a>A <a href="#toc" class="goToc">⇧</a>
 
 * <a id='acheron'></a>**[Acheron](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Acheron-r105.zip)** - death reports.
+* <a id='ach-rem'></a>**[Achievements Reminder](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AchievementsReminder5.421.zip)** - Shows list of achieves that are avaible in a zone and tactics for them
 * <a id='ackis'></a>**[Ackis Recipe List](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AckisRecipeList-3.0.5.zip)** - scan your trade skills and provide information on how to obtain recipes.
 * <a id='addon-control-panel'></a>**[Addon Control Panel](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ACP-3.4.9.zip)** - ACP allows you to manage your addons in-game.
 * <a id='adibags'></a>**[AdiBags](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AdiBags-v1.6.16-1-g0670368.zip)** - Adirelle's bag addon.
@@ -656,6 +659,7 @@
 
 ### <a name="t"></a>T <a href="#toc" class="goToc">⇧</a>
 
+* <a id='tab-add'></a>**[Tabard Addict](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TabardAddict-2.21.zip>)** - Shows which tabards you have equipped on your way to meeting the various tabard collection achievements.
 * <a id='tellmewhen'></a>**[TellMeWhen](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TellMeWhen-7.0.2.zip>)** - Provides visual, auditory, and textual notifications about cooldowns, buffs, and pretty much every other element of combat.
 * <a id='tidyplates'></a>**[TidyPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_6_13_4.zip>)** - enhances World of Warcraft's nameplates.
 * <a id='tidypl-cle-9w1p'></a>**[TidyPlates_CleanPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_CleanPlates_v1.9g.zip>)** - Requires Tidy Plates! Clean Plates theme by Syronius.
