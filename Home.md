@@ -133,10 +133,12 @@
 ### <a name="companions"></a>Companions <a href="#toc" class="goToc">⇧</a>
 * [Battle Pet BreedID](#bat-pet-bre)
 * [BattlePetCount](#bat-pet-cou)
+* [CollectMe](#collectme)
 * [PetJournal Enhanced](#petjournal)
 * [PetTracker](#pettracker)
 * [PetTracker Carbonite](#pet-tra-car)
 * [Rematch](#rematch)
+* [Yay Mounts](#yaymounts)
 
 ### <a name="cursor"></a>Cursor <a href="#toc" class="goToc">⇧</a>
 * [_Cursor](#cursor)
@@ -150,7 +152,6 @@
 ### <a name="data-export"></a>Data Export <a href="#toc" class="goToc">⇧</a>
 * [Altoholic](#altoholic)
 * [Analyst](#analyst)
-* [CollectMe](#collectme)
 * [FriendsShare](#friendsshare)
 * [Multishot](#multishot)
 
@@ -324,7 +325,6 @@
 * [Minimalist](#minimalist)
 * [Titan](#titan)
 * [Titan (full)](#titanfull)
-* [Yay Mounts](#yaymounts)
 
 ### <a name="class"></a>*Class* <a href="#toc" class="goToc">⇧</a>
 
