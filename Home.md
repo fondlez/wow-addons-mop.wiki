@@ -284,6 +284,8 @@
 * [WowPro](#wowpro)
 
 ### <a name="roleplay-rp"></a>Roleplay (RP) <a href="#toc" class="goToc">⇧</a>
+* [TotalRP](#totalrp)
+
 ### <a name="talents-and-reforging"></a>Talents and Reforging <a href="#toc" class="goToc">⇧</a>
 * [ReforgeLite](#reforg-e-0rlj)
 
@@ -651,6 +653,7 @@
 * <a id='titan'></a>**[Titan](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TitanPanel-5.2.3.50400.zip>)** - Adds a display bar on the top and/or bottom of the screen. Allows users to show and control information/launcher plugins.
 * <a id='tomtom'></a>**[TomTom](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TomTom-v50400-1.0.0.zip>)** - Acts as your portable navigation assistant
 * <a id='topfit'></a>**[TopFit](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TopFit-5.3v1.zip>)** - Gear Optimization made easy
+* <a id='totalrp'></a>**[TotalRP](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/totalRP3_build_5.zip>)** - aims to be the best way to customize, describe and drive your role-play interactions
 * <a id='totemt-s-y9qi'></a>**[TotemTimers](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TotemTimers-11.0.18.zip>)** - Show timers for totems and shaman spells (duration, cooldown).
 * <a id='trades-mas-ke78'></a>**[TradeSkillMaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TSM.MoP-v2.8.zip>)** - an addon designed to help both casual gold makers as well as experienced goblins streamline their gold-making processes. TSM's features include everything from improving the native crafting and auctioning experiences to helping you gather needed materials and sniping that low-hanging auction house fruit!
 * <a id='trinke-u-7lbv'></a>**[TrinketMenu](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TrinketMenu 5.0.2.zip>)** - AddOn to manage trinkets.
