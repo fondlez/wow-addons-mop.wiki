@@ -97,14 +97,6 @@
 * [Prat-3.0](#prat-3-0)
 * [WIM](#wim)
 
-### <a name="companions"></a>Companions <a href="#toc" class="goToc">⇧</a>
-* [Battle Pet BreedID](#bat-pet-bre)
-* [BattlePetCount](#bat-pet-cou)
-* [PetJournal Enhanced](#petjournal)
-* [PetTracker](#pettracker)
-* [PetTracker Carbonite](#pet-tra-car)
-* [Rematch](#rematch)
-
 ### <a name="combat"></a>Combat <a href="#toc" class="goToc">⇧</a>
 * [Acheron](#acheron)
 * [Combo Points Redux](#com-poi-red)
@@ -135,6 +127,14 @@
 * [RightClickModifier](#rightc-mod-4prh)
 * [SmartRes2](#smartres2)
 * [sct](#sct)
+
+### <a name="companions"></a>Companions <a href="#toc" class="goToc">⇧</a>
+* [Battle Pet BreedID](#bat-pet-bre)
+* [BattlePetCount](#bat-pet-cou)
+* [PetJournal Enhanced](#petjournal)
+* [PetTracker](#pettracker)
+* [PetTracker Carbonite](#pet-tra-car)
+* [Rematch](#rematch)
 
 ### <a name="cursor"></a>Cursor <a href="#toc" class="goToc">⇧</a>
 * [_Cursor](#cursor)
