@@ -97,6 +97,8 @@
 * [Prat-3.0](#prat-3-0)
 * [WIM](#wim)
 
+### <a name="companions"></a>Companions <a href="#toc" class="goToc">⇧</a>
+
 ### <a name="combat"></a>Combat <a href="#toc" class="goToc">⇧</a>
 * [Acheron](#acheron)
 * [Combo Points Redux](#com-poi-red)
