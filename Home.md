@@ -285,6 +285,7 @@
 
 ### <a name="roleplay-rp"></a>Roleplay (RP) <a href="#toc" class="goToc">⇧</a>
 * [TotalRP](#totalrp)
+* [Misspelled](#misspelled)
 
 ### <a name="talents-and-reforging"></a>Talents and Reforging <a href="#toc" class="goToc">⇧</a>
 * [ReforgeLite](#reforg-e-0rlj)
@@ -538,6 +539,7 @@
 * <a id='mikscr-ngb-pdpb'></a>**[MikScrollingBattleText](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MikScrollingBattleText-5.7.131.zip>)** - Scrolls battle information around the character model.
 * <a id='minimalist'></a>**[Minimalist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Minimalist-r125.zip>)** - A Collection of Automations and Interface Tweaks.
 * <a id='mbf'></a>**[Minimap Button Frame](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MinimapButtonFrame_3_1_10c.zip>)** - Collects the minimap buttons and puts them into a moveable frame.
+* <a id='misspelled'></a>**[Misspelled](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Misspelled-r68.zip>)** - Watches your chat, flagging missplled words, and offering correctly spelled suggestions.
 * <a id='mistra-blo-q4bo'></a>**[MistrasDiabloOrbs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MistrasDiabloOrbs.zip>)** - Fully customizable Diablo Orbs, for WoW!
 * <a id='mogit-full'></a>**[MogIt (all modules)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt-full-%5BAelobin%2BLombra%5D-3.3.2.zip>)** - Transmogrification Assistant. Modules: Accessories, Boutique, Cloth, Highlighter, Leather, Mail, OneHanded, Other, Plate, Ranged, TwoHanded, Wardrobe, WowHead.
 * <a id='mogit'></a>**[MogIt](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt-3.3.2.zip>)** - Transmogrification Assistant. Modules: Accessories, Cloth, Leather, Mail, OneHanded, Other, Plate, Ranged, TwoHanded.
