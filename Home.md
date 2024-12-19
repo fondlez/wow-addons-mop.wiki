@@ -593,7 +593,7 @@
 * <a id='pet-tra-car'></a>**[PetTracker Carbonite](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetTracker_Carbonite_5.4.1.zip>)** - Requires PetTracker and Carbonite! Displays PetTracker data on Carbonite.
 * <a id='phoeni-le-eb1b'></a>**[PhoenixStyle](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PhoenixStyle5.431.zip>)** - famous WoW addon that tracks many fails, and other useful and interesting information on boss fights and has some interesting thing for raid leaders
 * <a id='pitbull4'></a>**[PitBull4](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PitBull4-v4.0.0-beta51.zip>)** - Dog-themed unit frames. Woof. Arf. Yip.
-* <a id='platebuffs'></a>**[PlateBuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PlateBuffs-r228.zip>)** - Show buffs on nameplates. FanUpd by Alea
+* <a id='platebuffs'></a>**[PlateBuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PlateBuffs-r228.zip>)** - Show buffs and debuffs on nameplates. Should work with most nameplates, including default Wow nameplates. FanUpd by Alea. 
 * <a id='poisoner'></a>**[Poisoner](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Poisoner-5.4_rev510.zip>)** - Poison application helper for rogues. 
 * <a id='postal'></a>**[Postal](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Postal-v3.5.2.zip>)** - Postal: Enhanced Mailbox support
 * <a id='prat-3-0'></a>**[Prat-3.0](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Prat-3.0-r935.zip>)** - A framework for chat ehancement modules.
