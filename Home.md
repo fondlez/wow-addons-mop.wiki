@@ -98,6 +98,12 @@
 * [WIM](#wim)
 
 ### <a name="companions"></a>Companions <a href="#toc" class="goToc">⇧</a>
+* [Battle Pet BreedID](#bat-pet-bre)
+* [BattlePetCount](#bat-pet-cou)
+* [PetJournal Enhanced](#petjournal)
+* [PetTracker](#pettracker)
+* [PetTracker Carbonite](#pet-tra-car)
+* [Rematch](#rematch)
 
 ### <a name="combat"></a>Combat <a href="#toc" class="goToc">⇧</a>
 * [Acheron](#acheron)
@@ -405,6 +411,8 @@
 * <a id='bankstack'></a>**[BankStack](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BankStack-v35.zip>)** - From bags we came, to bank we return
 * <a id='bartender4'></a>**[Bartender4](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bartender4-4.5.13.2-10-g430843a.zip>)** - Simple and Advanced combined - Bartender4 ActionBar AddOn
 * <a id='basicc-ods-989a'></a>**[BasicChatMods](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BasicChatMods-v7.47.zip>)** - Basic Chat Mods!
+* <a id='bat-pet-bre'></a>**[Battle Pet BreedID](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlePetBreedID_v1.1.1b.zip>)** - Battle Pet BreedID displays the BreedID of pets in your journal, in battle, in chat links, and in AH tooltips.
+* <a id='bat-pet-cou'></a>**[BattlePetCount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlePetCount-1.7.4.zip>)** - Indicate how many and what quality battle pets you have. 
 * <a id='bazooka'></a>**[Bazooka](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bazooka-r261.zip>)** - Data Broker Display similar to FuBar
 * <a id='betterexp'></a>**[BetterEXP](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BetterEXP.zip>)** - Advanced EXP bar - Was Maintained by Ture of Sister's of Elune, Updated for Cataclysm and MoP by Joelan of Terokkar
 * <a id='bigdebuffs'></a>**[BigDebuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BigDebuffs-v1.2.zip>)** - Increases the debuff size of crowd control effects on the Blizzard raid frames
@@ -577,6 +585,9 @@
 * <a id='pallypower'></a>**[PallyPower](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PallyPower%203.2.20.2.zip>)** - Raid/Party Paladin buffs.
 * <a id='passloot'></a>**[PassLoot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PassLoot-r141.zip>)** - Auto roll greed, need, pass or manually roll on items.
 * <a id='pawn'></a>**[Pawn](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Pawn-1.8.11.zip>)** - Pawn calculates scores for items that let you easily see which one is better for you.
+* <a id='petjournal'></a>**[PetJournal Enhanced](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetJournalEnhanced_2.9.10.zip>)** - Displays the rarity of the enemies pets in their tooltip. 
+* <a id='pettracker'></a>**[PetTracker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetTracker_5.4.26.zip>)** - Tracking pets in and out of combat since 2012.
+* <a id='pet-tra-car'></a>**[PetTracker Carbonite](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetTracker_Carbonite_5.4.1.zip>)** - Requires PetTracker and Carbonite! Displays PetTracker data on Carbonite.
 * <a id='phoeni-le-eb1b'></a>**[PhoenixStyle](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PhoenixStyle5.431.zip>)** - famous WoW addon that tracks many fails, and other useful and interesting information on boss fights and has some interesting thing for raid leaders
 * <a id='pitbull4'></a>**[PitBull4](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PitBull4-v4.0.0-beta51.zip>)** - Dog-themed unit frames. Woof. Arf. Yip.
 * <a id='platebuffs'></a>**[PlateBuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PlateBuffs-r228.zip>)** - Show buffs on nameplates. FanUpd by Alea
@@ -607,6 +618,7 @@
 * <a id='recap'></a>**[Recap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Recap_4dot773.zip>)** - Displays the damage and healing of all participants in combat
 * <a id='recount'></a>**[Recount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Recount-2014-09-06-r1269.zip>)** - Records Damage and Healing for Graph Based Display.
 * <a id='reforg-e-0rlj'></a>**[ReforgeLite](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/ReforgeLite-v1.38.zip>)** - Calculates optimal reforging for given weights/caps.
+* <a id='rematch'></a>**[Rematch](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Rematch_3_0_14_MoP.zip>)** - An addon for managing battle pet teams and pets.
 * <a id='rightclick'></a>**[RightClick](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RightClick-1.0.0-fondlez.zip>)** - Disables right click to attack enemy units
 * <a id='rightc-mod-4prh'></a>**[RightClickModifier](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RightClickModifier.zip>)** - allows you to modify the behavior of right clicking in game. You can enable or disable right click targeting, as well as double click targeting, in and out of combat. You can also set a value for the time between double clicks. This behavior affects units and objects.
 * <a id='routes'></a>**[Routes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Routes-v1.4.2-8-g4b93fad.zip>)** - Routes on your worldmap and minimap!
