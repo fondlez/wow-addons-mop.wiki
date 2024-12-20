@@ -78,7 +78,6 @@
 * [SimpleRaidTargetIcons](#simple-tar-h7qf)
 
 ### <a name="buffs-and-debuffs"></a>Buffs and Debuffs <a href="#toc" class="goToc">⇧</a>
-* [BigDebuffs](#bigdebuffs)
 * [ElkBuffBars](#elkbuf-s-ezxo)
 * [Raven](#raven)
 * [SmartBuff](#smartbuff)
@@ -265,6 +264,8 @@
 
 ### <a name="pvp"></a>PvP <a href="#toc" class="goToc">⇧</a>
 * [Afflicted](#afflicted)
+* [BigDebuffs (ManneN1 backport)](#big-man)
+* [BigDebuffs 1.2](#bigdebuffs)
 * [Capping](#capping)
 * [GladiatorlosSA](#gladia-oss-pw0m)
 * [Gladius](#gladius)
@@ -418,7 +419,8 @@
 * <a id='bat-pet-cou'></a>**[BattlePetCount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlePetCount-1.7.4.zip>)** - Indicate how many and what quality battle pets you have. 
 * <a id='bazooka'></a>**[Bazooka](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bazooka-r261.zip>)** - Data Broker Display similar to FuBar
 * <a id='betterexp'></a>**[BetterEXP](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BetterEXP.zip>)** - Advanced EXP bar - Was Maintained by Ture of Sister's of Elune, Updated for Cataclysm and MoP by Joelan of Terokkar
-* <a id='bigdebuffs'></a>**[BigDebuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BigDebuffs-v1.2.zip>)** - Increases the debuff size of crowd control effects on the Blizzard raid frames
+* <a id='big-man'></a>**[BigDebuffs (ManneN1 backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BigDebuffs-MoP-main.zip>)** - Increases the debuff size of crowd control effects on the Blizzard raid frames
+* <a id='bigdebuffs'></a>**[BigDebuffs 1.2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BigDebuffs-v1.2.zip>)** - Increases the debuff size of crowd control effects on the Blizzard raid frames
 * <a id='bigwigs'></a>**[BigWigs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bigwigs-r12023-release-tauriwigs.zip>)** - Modular, lightweight, non-intrusive approach to boss encounter warnings.
 * <a id='bindpad'></a>**[BindPad](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BindPad_2.6.8.zip>)** - BindPad - Keybinding UI for Items, Spells and Macroes. Drag anything into BindPad's slot and click it to bind a key.
 * <a id='blizzmove'></a>**[BlizzMove](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BlizzMove-v1.3.2.zip>)** - Move those blizzard windows
