@@ -524,7 +524,7 @@
 
 * <a id='kgpanels'></a>**[kgPanels](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/kgPanels-1.18.zip>)** - Create panels for customizing your UI, sucessor to eePanels
 * <a id='kht'></a>**[Kharthus's Hunter Timers](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/KharthussHunterTimers-3.6.10.zip>)** - Hunter ability timers.
-* <a id='kibsit-vel-dsbw'></a>**[KibsItemLevel](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/KibsItemLevel_5.4.8.zip>)** - enhances Character and Inspection panes
+* <a id='kibsit-vel-dsbw'></a>**[KibsItemLevel](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/KibsItemLevel_5.4.8.zip>)** - enhances Character and Inspection panes by adding item level next to each item, gems, relics, and enchants, or placeholders if missing, average item level.
 * <a id='killshot'></a>**[Killshot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/Killshot-v6.00.zip>)** - Killingblow notification for Raid, Party, Guild, BG and Arena.
 * <a id='kkonfersk'></a>**[KKonferSK](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/KKonferSK-r544.zip>)** - Suicide Kings loot distribution system.
 * <a id='kui-nam-6u34'></a>**[Kui_Nameplates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/Kui_Nameplates-242.zip>)** - Prettier, lightweight, configurable nameplates.
