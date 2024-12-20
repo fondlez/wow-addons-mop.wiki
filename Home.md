@@ -365,6 +365,29 @@
 #### <a name="warrior"></a>Warrior <a href="#toc" class="goToc">⇧</a>
 * [Shield Maid](#shieldmaid)
 
+## Other repositories:
+
+* vaniron - https://github.com/vaniron?tab=repositories&q=MoP
+
+## Other addons:
+
+* Ability Team Tracker(ATT): https://github.com/SushiWoW/MoP-ATT
+* All The Things: https://github.com/Maczuga/AllTheThings-MoP
+* BigDebuffs: https://github.com/ManneN1/BigDebuffs-MoP
+* Details: https://github.com/SushiWoW/MoP-Details
+* ElvUI - https://github.com/ElvUI-MoP/ElvUI-5.4.8
+* Immersion: https://github.com/SushiWoW/MoP-Immersion
+* Masque Skins: https://github.com/SFX-WoW/Masque/wiki/Skin-List
+* OmniBar: https://github.com/ManneN1/OmniBar-MoP
+* Simulation Craft addon: https://github.com/kennipj/SimulationCraft-Addon-5.4.8
+* Skada for MoP Revisited: https://github.com/bkader/Skada-MoP/
+* WeakAuras2: https://github.com/Maczuga/WeakAuras2-MoP
+
+## Other resources:
+
+* Shared weakauras (WAs) and ElvUI profiles: https://wa.stormforge.gg/
+* Simulation Craft app: https://github.com/kennipj/simulationcraft-MoP/releases
+
 ## <a name="browse-by-name"></a>Browse by Name <a href="#toc" class="goToc">⇧</a>
 [A](#A) | [B](#B) | [C](#C) | [D](#D) | [E](#E) | [F](#F) | [G](#G) | [H](#H) | [I](#I) | [J](#J) | [K](#K) | [L](#L) | [M](#M) | [N](#N) | [O](#O) | [P](#P) | [Q](#Q) | [R](#R) | [S](#S) | [T](#T) | [U](#U) | [V](#V) | [W](#W) | [X](#X) | [Y](#Y) | [Z](#Z) 
 
