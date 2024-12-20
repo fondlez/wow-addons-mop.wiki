@@ -365,12 +365,10 @@
 #### <a name="warrior"></a>Warrior <a href="#toc" class="goToc">⇧</a>
 * [Shield Maid](#shieldmaid)
 
-## Other repositories:
-
+## Other Repositories
 * vaniron - https://github.com/vaniron?tab=repositories&q=MoP
 
-## Other addons:
-
+## Other Addons
 * Ability Team Tracker(ATT): https://github.com/SushiWoW/MoP-ATT
 * All The Things: https://github.com/Maczuga/AllTheThings-MoP
 * BigDebuffs: https://github.com/ManneN1/BigDebuffs-MoP
@@ -383,8 +381,7 @@
 * Skada for MoP Revisited: https://github.com/bkader/Skada-MoP/
 * WeakAuras2: https://github.com/Maczuga/WeakAuras2-MoP
 
-## Other resources:
-
+## Other Resources
 * Shared weakauras (WAs) and ElvUI profiles: https://wa.stormforge.gg/
 * Simulation Craft app: https://github.com/kennipj/simulationcraft-MoP/releases
 
