@@ -83,7 +83,7 @@
 * [SmartBuff](#smartbuff)
 * [TellMeWhen](#tellmewhen)
 * [WeakAuras 2.0.8](#weakauras)
-* [WeakAuras Maczuga (get this version)](#weakauras)
+* [WeakAuras Maczuga](#weakauras) - **Get This Version!**
 * [ZOMGBuffs](#zomgbuffs)
 
 ### <a name="chat-and-communications"></a>Chat and Communications <a href="#toc" class="goToc">⇧</a>
@@ -219,7 +219,7 @@
 * [Atlas_WrathoftheLichKing](#atlas-wra-0d9i)
 * [Atlas](#atlas)
 * [ButtonBin](#buttonbin)
-* [Carbonite (5106)](#carbonite)
+* [Carbonite (5106)](#carbonite) - **Get This Version!**
 * [Carbonite BETA (542a)](#carbonite)
 * [Chinchilla](#chinchilla)
 * [HandyNotes](#handynotes)
@@ -454,7 +454,7 @@
 ### <a name="c"></a>C <a href="#toc" class="goToc">⇧</a>
 
 * <a id='capping'></a>**[Capping](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Capping-5.4.003.zip>)** - Battleground timers and other goodies.
-* <a id='carbonite'></a>**[Carbonite (5106)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Carbonite-5106.zip>)** - a google style map replacement for world of World of Warcraft.
+* <a id='carbonite'></a>**[Carbonite (5106)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Carbonite-5106.zip>)** - **Get This Version!** a google style map replacement for world of World of Warcraft.
 * <a id='carbonite'></a>**[Carbonite BETA (542a)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CarboniteBETA-542a1.zip>)** - a google style map replacement for world of World of Warcraft.
 * <a id='chatter'></a>**[Chatter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Chatter-1.4.4-7-g8355e08.zip>)** - Lightweight Chat Improvements
 * <a id='chinchilla'></a>**[Chinchilla](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Chinchilla-v2.6.3.zip>)** - Minimap addon of awesomeness. *chewing sound*. It'll nibble your hay pellets.
@@ -709,7 +709,7 @@
 
 ### <a name="w"></a>W <a href="#toc" class="goToc">⇧</a>
 
-* <a id='weakauras'></a>**[WeakAuras Maczuga (**Get This Version!**)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-MoP-1.2.14.zip>)** - A powerful, comprehensive utility for displaying graphics and information based on buffs, debuffs, and other triggers.
+* <a id='weakauras'></a>**[WeakAuras Maczuga](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-MoP-1.2.14.zip>)** -**Get This Version!** A powerful, comprehensive utility for displaying graphics and information based on buffs, debuffs, and other triggers.
 * <a id='weakauras'></a>**[WeakAuras 2.0.8](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-2.0.8.zip>)** - A powerful, comprehensive utilty for displaying graphics and information based on buffs, debuffs, and other triggers.
 * <a id='wholly'></a>**[Wholly](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/Wholly-046.zip>)** - Shows quest database and map pins
 * <a id='wim'></a>**[WIM](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WIM-3.6.18.zip>)** - Give whispers an instant messenger feel.
