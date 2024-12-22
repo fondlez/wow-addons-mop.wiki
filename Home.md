@@ -37,6 +37,7 @@
 * [TradeSkillMaster](#trades-mas-ke78)
 
 ### <a name="audio-and-video"></a>Audio and Video <a href="#toc" class="goToc">⇧</a>
+* [AudioX II](#audioxii)
 * [EpicMusicPlayer](#epicmu-lay-u5xf)
 
 ### <a name="bags-and-inventory"></a>Bags and Inventory <a href="#toc" class="goToc">⇧</a>
@@ -423,6 +424,7 @@
 * <a id='auctio-r-ho75'></a>**[Auctionator](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Auctionator_v0315.zip>)** - A lightweight addon that makes it easy and fast to buy, sell and manage auctions
 * <a id='auraframes'></a>**[AuraFrames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AuraFrames-1.3.6-Release.zip>)** - Managing your aura frames
 * <a id='autobar'></a>**[AutoBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoBar-6.0.2.00.zip>)** - Dynamic bars with buttons that automatically add potions, water, food and other items you specify into a button for use. Does not use action slots.
+* <a id='audioxii'></a>**[AudioX II](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AudioX2-5.4.0_1.zip>)** - explore almost every World of Warcraft sound sample (there's over 50,000). It also allows you to exchange samples with other AudioX users via chat hyperlinks.
 * <a id='autovendor'></a>**[AutoVendor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoVendor-v0.23.zip>)** - Automatically sells useless stuff and repairs your gear
 
 ### <a name="b"></a>B <a href="#toc" class="goToc">⇧</a>
