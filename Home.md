@@ -498,7 +498,7 @@
 * <a id='errorm-er-wqgp'></a>**[ErrorMonster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ErrorMonster-r96-release.zip>)** - Redirecter for errors, system messages and information messages.
 * <a id='exrt'></a>**[ExRT](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExRT2567.zip>)** - Exorsus Raid Tools
 * <a id='extrabar'></a>**[ExtraBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExtraBar_v0.7.16.zip>)** - Adds an extra moveable bar of buttons to the interface without changing the existing bars
-* <a id='extracd'></a>**[ExtraCD](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExtraCD-1.2.3.zip>)** - Internal CDs of Talent, Item and Enchant
+* <a id='extracd'></a>**[ExtraCD](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExtraCD-1.2.3.zip>)** - Internal Cooldowns (ICD) of talents, items (especially trinkets) and enchants.
 
 ### <a name="f"></a>F <a href="#toc" class="goToc">⇧</a>
 
