@@ -28,6 +28,7 @@
 * [GryphonsRemover](#grypho-mov-ncyl)
 * [kgPanels](#kgpanels)
 * [Masque](#masque)
+* [Masque Skins](#masque-skins) ${\textsf{\color{green}[external]}}$
 * [MistrasDiabloOrbs](#mistra-blo-q4bo)
 * [SunnArt](#sunnart)
 
@@ -53,7 +54,7 @@
 * [engbags](#engbags)
 * [Genie](#genie)
 * [GnomishVendorShrinker](#gnomis-dor-cpk2)
-* [GnomishVendorShrinker (backport - Vaniron)](#gnomis-vaniron) 
+* [GnomishVendorShrinker (Vaniron backport)](#gnomis-vaniron) 
 * [ReagentRestocker](#reagen-toc-m4d6)
 * [Scrap](#scrap)
 * [Scrap Cleaner](#scrap-cleaner)
@@ -101,6 +102,7 @@
 * [WIM](#wim)
 
 ### <a name="combat"></a>Combat <a href="#toc" class="goToc">⇧</a>
+* [Ability Team Tracker](#ATT) ${\textsf{\color{green}[external]}}$
 * [Acheron](#acheron)
 * [Combo Points Redux](#com-poi-red)
 * [CooldownCount](#cooldo-unt-gehb)
@@ -121,6 +123,7 @@
 * [NugComboBar](#nugcom-r-zkjy)
 * [NugRunning](#nugrunning)
 * [Omen](#omen)
+* [OmniBar](#omnibar) ${\textsf{\color{green}[external]}}$
 * [OmniCC](#omnicc)
 * [Ovale](#ovale)
 * [Quartz](#quartz)
@@ -162,6 +165,7 @@
 * [Recap](#recap)
 * [Recount](#recount)
 * [Skada](#skada)
+* [Skada (bkader backport)](#skada-bkader) ${\textsf{\color{green}[external]}}$
 
 ### <a name="development-tools"></a>Development Tools <a href="#toc" class="goToc">⇧</a>
 * [BugSack](#bugsack)
@@ -169,6 +173,7 @@
 * [Spew](#spew)
 
 ### <a name="gear"></a>Gear <a href="#toc" class="goToc">⇧</a>
+* [All The Things](#all-the-things) ${\textsf{\color{green}[external]}}$
 * [Fizzle](#fizzle)
 * [iLvLr](#ilvlr)
 * [!InspectFix](#inspectfix)
@@ -288,6 +293,7 @@
 * [BetterEXP](#betterexp)
 * [Factionizer](#factio-r-74y4)
 * [Grail](#grail)
+* [Immersion](#immersion) ${\textsf{\color{green}[external]}}$
 * [LightHeaded](#lightheaded)
 * [QuestAnnouncer4](#questa-nce-hxcz)
 * [QuestCompletist](#questc-eti-msgk)
@@ -313,6 +319,7 @@
 
 ### <a name="unit-frames"></a>Unit Frames <a href="#toc" class="goToc">⇧</a>
 * [CompactRaid](#compac-d-pt0i)
+* [ElvUI](#elvui) ${\textsf{\color{green}[external]}}$ - whole user interface
 * [Grid2](#grid2)
 * [oUF](#ouf)
 * [oUF_Lanerra](#ouf-lan-vrre)
@@ -375,16 +382,16 @@
 * vaniron - https://github.com/vaniron?tab=repositories&q=MoP
 
 ## Other Addons <a href="#toc" class="goToc">⇧</a>
-* Ability Team Tracker(ATT): https://github.com/SushiWoW/MoP-ATT
-* All The Things: https://github.com/Maczuga/AllTheThings-MoP
+* <a id='ATT'></a>Ability Team Tracker(ATT): https://github.com/SushiWoW/MoP-ATT
+* <a id='all-the-things'></a>All The Things: https://github.com/Maczuga/AllTheThings-MoP
 * BigDebuffs: https://github.com/ManneN1/BigDebuffs-MoP
 * Details: https://github.com/SushiWoW/MoP-Details
-* ElvUI - https://github.com/ElvUI-MoP/ElvUI-5.4.8
-* Immersion: https://github.com/SushiWoW/MoP-Immersion
-* Masque Skins: https://github.com/SFX-WoW/Masque/wiki/Skin-List
-* OmniBar: https://github.com/ManneN1/OmniBar-MoP
+* <a id='elvui'></a>ElvUI - https://github.com/ElvUI-MoP/ElvUI-5.4.8
+* <a id='immersion'></a>Immersion: https://github.com/SushiWoW/MoP-Immersion
+* <a id='masque-skins'></a>Masque Skins: https://github.com/SFX-WoW/Masque/wiki/Skin-List
+* <a id='omnibar'></a>OmniBar: https://github.com/ManneN1/OmniBar-MoP
 * Simulation Craft addon: https://github.com/kennipj/SimulationCraft-Addon-5.4.8
-* Skada for MoP Revisited: https://github.com/bkader/Skada-MoP/
+* <a id='skada-bkader'></a>Skada for MoP Revisited: https://github.com/bkader/Skada-MoP/
 * WeakAuras2: https://github.com/Maczuga/WeakAuras2-MoP
 
 ## Other Resources <a href="#toc" class="goToc">⇧</a>
@@ -520,7 +527,7 @@
 * <a id='gladia-oss-pw0m'></a>**[GladiatorlosSA](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GladiatorlosSA-2.0.5b.zip>)** - PVP Spell Sound Alert
 * <a id='gladius'></a>**[Gladius](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gladius_3.3.6.zip>)** - Arena enemy unit frames.
 * <a id='global-rel-c1q1'></a>**[GlobalIgnoreList](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GlobalIgnoreList_6.0.4.zip>)** - Maintain an ignore list across all characters and optionally servers
-* <a id='gnomis-vaniron'></a>**[GnomishVendorShrinker (backport- Vaniron)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GnomishVendorShrinker-5.0.1.15-backport-%5Bvaniron%5D.zip>)** - compact scrolling vendor frame (includes PvP currency)
+* <a id='gnomis-vaniron'></a>**[GnomishVendorShrinker (Vaniron backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GnomishVendorShrinker-5.0.1.15-backport-%5Bvaniron%5D.zip>)** - compact scrolling vendor frame (includes PvP currency)
 * <a id='gnomis-dor-cpk2'></a>**[GnomishVendorShrinker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GnomishVendorShrinker-6.0.0.16-Beta.zip>)** - Compact scrolling vendor frame
 * <a id='gnosis'></a>**[Gnosis](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gnosis-r97.zip>)** - Highly configurable castbar and single timer addon.
 * <a id='grail'></a>**[Grail](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Grail-065.zip>)** - Knows about quests
