@@ -179,14 +179,14 @@
 * [!InspectFix](#inspectfix)
 * [ItemLevelDisplay](#itemle-isp-vapm)
 * [KibsItemLevel](#kibsit-vel-dsbw)
+* [MogIt](#mogit)
+* [MogIt (all modules)](#mogit-full)
+* [oGear](#ogear)
 * [Pawn](#pawn)
 * [RatingBuster](#rating-er-4cde)
 * [SimpleILevel](#simple-el-u74g)
 * [TopFit](#topfit)
 * [TrinketMenu](#trinke-u-7lbv)
-* [MogIt](#mogit)
-* [MogIt (all modules)](#mogit-full)
-* [oGear](#ogear)
 
 ### <a name="guild"></a>Guild <a href="#toc" class="goToc">⇧</a>
 * [NoGuild](#noguild)
@@ -326,6 +326,7 @@
 * [oUF_P3lim](#ouf-p3lim)
 * [PitBull4](#pitbull4)
 * [ShadowedUnitFrames](#shadow-itf-upky)
+* [SpartanUI](#spartanui) - whole user interface
 * [UnitFramesImproved](#unitfr-imp-ne3z)
 * [XPerl](#xperl)
 
@@ -690,6 +691,7 @@
 * <a id='smartres2'></a>**[SmartRes2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SmartRes2-Release_2.7.4.zip>)** - Co-ordinated targetless Party and Raid wipe recovery. Evolved
 * <a id='snowfa-rso-3p53'></a>**[SnowfallCursor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SnowfallCursor_1.0.zip>)** - Highlights the cursor when it is moving
 * <a id='sorha-questlog'></a>**[SorhaQuestLog](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SorhaQuestLog-r106.zip>)** - allows the display of quests and achievements on the screen in a configurable way
+* <a id='spartanui'></a>**[SpartanUI](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpartanUI-3.2.1.zip>)** - User Interface combining elegant artwork with well designed features.
 * <a id='spellflash'></a>**[SpellFlash](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpellFlash-6.10.zip>)** - makes suggestions of what spell you may want to cast next by flashing on top of the spell buttons.
 * <a id='spew'></a>**[Spew](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/spew-3.0.3.5-Release.zip>)** - Spews out lua
 * <a id='spy'></a>**[Spy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Spy-3.1.6-release.zip>)** - Detects and alerts you to the presence of nearby enemy players.
