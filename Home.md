@@ -79,6 +79,7 @@
 * [SimpleRaidTargetIcons](#simple-tar-h7qf)
 
 ### <a name="buffs-and-debuffs"></a>Buffs and Debuffs <a href="#toc" class="goToc">⇧</a>
+* [AuraFrames](#auraframes)
 * [ElkBuffBars](#elkbuf-s-ezxo)
 * [Raven](#raven)
 * [SmartBuff](#smartbuff)
@@ -311,7 +312,6 @@
 * [TipTac](#tiptac)
 
 ### <a name="unit-frames"></a>Unit Frames <a href="#toc" class="goToc">⇧</a>
-* [AuraFrames](#auraframes)
 * [CompactRaid](#compac-d-pt0i)
 * [Grid2](#grid2)
 * [oUF](#ouf)
