@@ -342,6 +342,7 @@
 * [DroodFocus](#droodfocus)
 
 #### <a name="hunter"></a>Hunter <a href="#toc" class="goToc">⇧</a>
+* [FloTotemBar](#flototembar)
 * [JSHB 4 - Formerly JS' Hunter Bar](#jshb)
 * [Kharthus's Hunter Timers](#kht)
 
@@ -507,6 +508,7 @@
 * <a id='farmhud'></a>**[FarmHud](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FarmHud-6.0-Release3.zip>)** - Turns your minimap into a hud for gathering resources!
 * <a id='fishin-dy-6tzy'></a>**[FishingBuddy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FishingBuddy-v1.4c.zip>)** - Help with fishing related tasks -- clothing, fish information, etc.
 * <a id='fizzle'></a>**[Fizzle](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/Fizzle-50400-1.zip>)** - Show item durability and quality in the character frame.
+* <a id='flototembar'></a>**[FloTotemBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FloTotemBar-5.4.32.zip>)** - Add some bars for casting of totems/traps, with timers showing the remaining life time of the objects.
 * <a id='friendsshare'></a>**[FriendsShare Resurrection](https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FriendsShare-25.zip)** - an addOn that lets you keep the same friends list across characters, on a per server basis.
 
 ### <a name="g"></a>G <a href="#toc" class="goToc">⇧</a>
