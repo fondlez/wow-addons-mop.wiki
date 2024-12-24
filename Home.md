@@ -33,8 +33,8 @@
 * [SunnArt](#sunnart)
 
 ### <a name="auction-and-economy"></a>Auction and Economy <a href="#toc" class="goToc">⇧</a>
-* [Auctionator](#auctio-r-ho75)
 * [Auc-Advanced](#auc-adv-jwag)
+* [Auctionator](#auctio-r-ho75)
 * [TradeSkillMaster](#trades-mas-ke78)
 
 ### <a name="audio-and-video"></a>Audio and Video <a href="#toc" class="goToc">⇧</a>
@@ -45,8 +45,8 @@
 * [AdiBags](#adibags)
 * [ArkInventory](#ark)
 * [AutoVendor](#autovendor)
-* [Bagnon](#bagnon)
 * [Baggins](#baggins)
+* [Bagnon](#bagnon)
 * [BankItems](#bankitems)
 * [BankStack](#bankstack)
 * [BuyEmAll](#buyemall)
@@ -55,12 +55,12 @@
 * [Genie](#genie)
 * [GnomishVendorShrinker](#gnomis-dor-cpk2)
 * [GnomishVendorShrinker (Vaniron backport)](#gnomis-vaniron) 
+* [idTip](#idtip)
 * [ReagentRestocker](#reagen-toc-m4d6)
 * [Scrap](#scrap)
 * [Scrap Cleaner](#scrap-cleaner)
 * [SellJunk](#selljunk)
 * [SushiSort](#sushisort)
-* [idTip](#idtip)
 
 ### <a name="boss-encounters-and-raids"></a>Boss Encounters and Raids <a href="#toc" class="goToc">⇧</a>
 * [Ailo](#ailo)
@@ -107,10 +107,10 @@
 * [Combo Points Redux](#com-poi-red)
 * [CooldownCount](#cooldo-unt-gehb)
 * [CoolLine](#coolline)
+* [Dandruff xCT+](#xct-)
 * [DeathNote](#deathnote)
 * [Decursive](#decursive)
 * [Doom_CooldownPulse](#doom-coo-2ddv)
-* [Dandruff xCT+](#xct-)
 * [ErrorFilter](#errorf-r-sbqn)
 * [ErrorMonster](#errorm-er-wqgp)
 * [ExtraCD](#extracd)
@@ -130,9 +130,9 @@
 * [RangeDisplay](#ranged-ay-gd2z)
 * [RightClick](#rightclick)
 * [RightClickModifier](#rightc-mod-4prh)
+* [sct](#sct)
 * [SmartRes2](#smartres2)
 * [SpellFlash](#spellflash)
-* [sct](#sct)
 * [Target Charms](#targetcharms)
 
 ### <a name="companions"></a>Companions <a href="#toc" class="goToc">⇧</a>
@@ -213,9 +213,7 @@
 * [Postal](#postal)
 
 ### <a name="map-and-minimap"></a>Map and Minimap <a href="#toc" class="goToc">⇧</a>
-* [AtlasLoot](#atlasloot)
-* [AtlasMajorCities Enhanced](#atlascities)
-* [AtlasQuest](#atlasquest)
+* [Atlas](#atlas)
 * [Atlas Battlegrounds](#atlasbattlegrounds)
 * [Atlas Burning Crusade](#atlasbc)
 * [Atlas_Cataclysm](#atlas-cat-pkk6)
@@ -226,7 +224,9 @@
 * [Atlas_Transportation](#atlas-tra-nids)
 * [Atlas_WorldEvents](#atlas-wor-fxn0)
 * [Atlas_WrathoftheLichKing](#atlas-wra-0d9i)
-* [Atlas](#atlas)
+* [AtlasLoot](#atlasloot)
+* [AtlasMajorCities Enhanced](#atlascities)
+* [AtlasQuest](#atlasquest)
 * [ButtonBin](#buttonbin)
 * [Carbonite (5106)](#carbonite) - **Get This Version!**
 * [Carbonite BETA (542a)](#carbonite)
@@ -306,8 +306,8 @@
 * [WowPro](#wowpro)
 
 ### <a name="roleplay-rp"></a>Roleplay (RP) <a href="#toc" class="goToc">⇧</a>
-* [TotalRP](#totalrp)
 * [Misspelled](#misspelled)
+* [TotalRP](#totalrp)
 
 ### <a name="talents-and-reforging"></a>Talents and Reforging <a href="#toc" class="goToc">⇧</a>
 * [ReforgeLite](#reforg-e-0rlj)
@@ -422,9 +422,6 @@
 * <a id='atlas'></a>**[Atlas](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_v1.26.02.zip>)** - Instance Map Browser
 * <a id='atlasbattlegrounds'></a>**[Atlas Battlegrounds](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_Battlegrounds_v1.26.00.zip)** - battleground maps.
 * <a id='atlasbc'></a>**[Atlas Burning Crusade](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_BurningCrusade_v1.26.00.zip)** - Burning Crusade dungeon maps.
-* <a id='atlasloot'></a>**[AtlasLoot](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AtlasLoot-v7.07.03.zip)** - shows the possible loot from the bosses.
-* <a id='atlascities'></a>**[AtlasMajorCities Enhanced](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AtlasMajorCitiesEnhanced-v1.02-5.4.0.zip)** - major cities NPC browser.
-* <a id='atlasquest'></a>**[AtlasQuest](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AtlasQuest4.8.8_20140225.zip)** - shows the Quests for dungeons and battlegrounds.
 * <a id='atlas-cat-pkk6'></a>**[Atlas_Cataclysm](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_Cataclysm_v1.26.00.zip>)** - Cataclysm Dungeon Maps
 * <a id='atlas-cla-0wxf'></a>**[Atlas_ClassicWoW](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_ClassicWoW_v1.26.00.zip>)** - Classic WoW Dungeon Maps
 * <a id='atlas-dun-afym'></a>**[Atlas_DungeonLocs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_DungeonLocs_v1.26.00.zip>)** - Dungeon Locations
@@ -433,6 +430,9 @@
 * <a id='atlas-tra-nids'></a>**[Atlas_Transportation](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_Transportation_v1.26.04.zip>)** - Transportation Maps
 * <a id='atlas-wor-fxn0'></a>**[Atlas_WorldEvents](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_WorldEvents-v3.07.zip>)** - An Atlas Plugin that displays world events maps.
 * <a id='atlas-wra-0d9i'></a>**[Atlas_WrathoftheLichKing](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_WrathoftheLichKing_v1.26.00.zip>)** - Wrath of the Lich King Dungeon Maps
+* <a id='atlasloot'></a>**[AtlasLoot](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AtlasLoot-v7.07.03.zip)** - shows the possible loot from the bosses.
+* <a id='atlascities'></a>**[AtlasMajorCities Enhanced](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AtlasMajorCitiesEnhanced-v1.02-5.4.0.zip)** - major cities NPC browser.
+* <a id='atlasquest'></a>**[AtlasQuest](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AtlasQuest4.8.8_20140225.zip)** - shows the Quests for dungeons and battlegrounds.
 * <a id='auc-adv-jwag'></a>**[Auc-Advanced](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Auctioneer-Suite-5.19.5445-2013-09-10-(QuiescentQuoll).zip>)** - Auctioneer assists players to track item values; whether buying or selling. You must enable at least one statistics extension (like Auc:Stats:Simple) to begin. Combines with other modules to form the powerful, fully configurable Auctioneer Suite.
 * <a id='auctio-r-ho75'></a>**[Auctionator](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Auctionator_v0315.zip>)** - A lightweight addon that makes it easy and fast to buy, sell and manage auctions
 * <a id='audioxii'></a>**[AudioX II](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AudioX2-5.4.0_1.zip>)** - explore almost every World of Warcraft sound sample (there's over 50,000). It also allows you to exchange samples with other AudioX users via chat hyperlinks.
