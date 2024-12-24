@@ -36,7 +36,7 @@
     - [Roleplay (RP)](#roleplay-rp)
     - [Talents and Reforging](#talents-and-reforging)
     - [Tooltip](#tooltip)
-    - [Transmogrification](#transmogrification)
+    - [Transmogrification](#transmog)
     - [Unit Frames](#unit-frames)
     - [Quality of Life (QoL)](#quality-of-life-qol)
     - [*Class* ⇧](#class-)
