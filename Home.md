@@ -173,14 +173,11 @@
 * [Spew](#spew)
 
 ### <a name="gear"></a>Gear <a href="#toc" class="goToc">⇧</a>
-* [All The Things](#all-the-things) ${\textsf{\color{green}[external]}}$
 * [Fizzle](#fizzle)
 * [iLvLr](#ilvlr)
 * [!InspectFix](#inspectfix)
 * [ItemLevelDisplay](#itemle-isp-vapm)
 * [KibsItemLevel](#kibsit-vel-dsbw)
-* [MogIt](#mogit)
-* [MogIt (all modules)](#mogit-full)
 * [oGear](#ogear)
 * [Pawn](#pawn)
 * [RatingBuster](#rating-er-4cde)
@@ -316,6 +313,11 @@
 * [TinyTip](#tinytip)
 * [TinyTip Options](#tinytipoptions)
 * [TipTac](#tiptac)
+
+### <a name="transmog"></a>Transmogrification <a href="#toc" class="goToc">⇧</a>
+* [All The Things](#all-the-things) ${\textsf{\color{green}[external]}}$
+* [MogIt](#mogit)
+* [MogIt (all modules)](#mogit-full)
 
 ### <a name="unit-frames"></a>Unit Frames <a href="#toc" class="goToc">⇧</a>
 * [CompactRaid](#compac-d-pt0i)
