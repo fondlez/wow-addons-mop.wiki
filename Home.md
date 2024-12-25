@@ -141,6 +141,7 @@
 * [Battle Pet BreedID](#bat-pet-bre)
 * [BattlePetCount](#bat-pet-cou)
 * [CollectMe](#collectme)
+* [GoGoMount](#gogomount)
 * [PetJournal Enhanced](#petjournal)
 * [PetTracker](#pettracker)
 * [PetTracker Carbonite](#pet-tra-car)
@@ -544,6 +545,7 @@
 * <a id='gnomis-vaniron'></a>**[GnomishVendorShrinker (Vaniron backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GnomishVendorShrinker-5.0.1.15-backport-%5Bvaniron%5D.zip>)** - compact scrolling vendor frame (includes PvP currency)
 * <a id='gnomis-dor-cpk2'></a>**[GnomishVendorShrinker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GnomishVendorShrinker-6.0.0.16-Beta.zip>)** - Compact scrolling vendor frame
 * <a id='gnosis'></a>**[Gnosis](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gnosis-r97.zip>)** - Highly configurable castbar and single timer addon.
+* <a id='gogomount'></a>**[GoGoMount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GoGoMount-5.4.15.zip>)** - One-key solution for mounting/dismounting, supports spells, shapeshifting
 * <a id='grail'></a>**[Grail](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Grail-065.zip>)** - Knows about quests
 * <a id='grid2'></a>**[Grid2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Grid2-r720.zip>)** - A modular, lightweight and screen-estate saving grid of party/raid unit frames
 * <a id='grypho-mov-ncyl'></a>**[GryphonsRemover](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GryphonsRemover-v5.4-r13.zip>)** - Simply removes the Gryphons from your Buttonbar
