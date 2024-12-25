@@ -144,6 +144,7 @@
 * [PetJournal Enhanced](#petjournal)
 * [PetTracker](#pettracker)
 * [PetTracker Carbonite](#pet-tra-car)
+* [Rarity](#rarity)
 * [Rematch](#rematch)
 * [Yay Mounts](#yaymounts)
 
@@ -670,6 +671,7 @@
 * <a id='rare-coord'></a>**[RareCoordinator](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RareCoordinator-v5.4.8-1.zip>)** - Syncs the rare mob kill timers on the Timeless Isle across the realm
 * <a id='rare-scan'></a>**[RareScanner](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RareScanner_RC1.0.zip>)** - group of tools to help you track rare NPCs, treasures and events while you play. 
 * <a id='raresp-ver-z6tq'></a>**[RareSpawnOverlay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RareSpawnOverlay5.2.zip>)** - World Map Overlay for rare NPC's
+* <a id='rarity'></a>**[Rarity](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Rarity-r250-release.zip>)** - Tracks rare drops, including companions and mounts
 * <a id='rating-er-4cde'></a>**[RatingBuster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RatingBuster-r398.zip>)** - Item stat breakdown, analysis and comparison
 * <a id='raven'></a>**[Raven](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Raven-r317.zip>)** - Monitors spells, provides timers, cooldowns, action bar highlights, helpful notifications
 * <a id='rclootcouncil'></a>**[RCLootCouncil](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RCLootCouncil.zip>)** - Interface for running a Loot Council.
