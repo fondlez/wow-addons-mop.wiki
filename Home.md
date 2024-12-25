@@ -276,6 +276,7 @@
 
 ### <a name="pvp"></a>PvP <a href="#toc" class="goToc">⇧</a>
 * [Afflicted](#afflicted)
+* [BattlegroundTargets](#bat-tar)
 * [BigDebuffs (ManneN1 backport)](#big-man)
 * [BigDebuffs 1.2](#bigdebuffs)
 * [Capping](#capping)
@@ -460,6 +461,7 @@
 * <a id='basicc-ods-989a'></a>**[BasicChatMods](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BasicChatMods-v7.47.zip>)** - Basic Chat Mods!
 * <a id='bat-pet-bre'></a>**[Battle Pet BreedID](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlePetBreedID_v1.1.1b.zip>)** - Battle Pet BreedID displays the BreedID of pets in your journal, in battle, in chat links, and in AH tooltips.
 * <a id='bat-pet-cou'></a>**[BattlePetCount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlePetCount-1.7.4.zip>)** - Indicate how many and what quality battle pets you have. 
+* <a id='bat-tar'></a>**[BattlegroundTargets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlegroundTargets-r218.zip>)** - Shows all battleground enemies. A simple 'Enemy Unit Frame' for battlegrounds.
 * <a id='bazooka'></a>**[Bazooka](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bazooka-r261.zip>)** - Data Broker Display similar to FuBar
 * <a id='betterexp'></a>**[BetterEXP](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BetterEXP.zip>)** - Advanced EXP bar - Was Maintained by Ture of Sister's of Elune, Updated for Cataclysm and MoP by Joelan of Terokkar
 * <a id='big-man'></a>**[BigDebuffs (ManneN1 backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BigDebuffs-MoP-main.zip>)** - Increases the debuff size of crowd control effects on the Blizzard raid frames
