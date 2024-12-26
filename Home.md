@@ -196,6 +196,7 @@
 
 ### <a name="healer"></a>Healer <a href="#toc" class="goToc">⇧</a>
 * [Clique](#clique)
+* [Grid2](#grid2)
 * [HealBot](#healbot)
 * [Healium](#healium)
 * [VuhDo](#vuhdo)
@@ -331,7 +332,6 @@
 ### <a name="unit-frames"></a>Unit Frames <a href="#toc" class="goToc">⇧</a>
 * [CompactRaid](#compac-d-pt0i)
 * [ElvUI](#elvui) ${\textsf{\color{green}[external]}}$ - whole user interface
-* [Grid2](#grid2)
 * [oUF](#ouf)
 * [oUF_Lanerra](#ouf-lan-vrre)
 * [oUF_P3lim](#ouf-p3lim)
