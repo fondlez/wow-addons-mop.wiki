@@ -354,41 +354,53 @@
 ### <a name="class"></a>*Class* <a href="#toc" class="goToc">⇧</a>
 
 #### <a name="deathknight"></a>Death Knight <a href="#toc" class="goToc">⇧</a> 
+* [Bitten's SpellFlash: DK](#bit-spe-dk)
 * [Magic Runes](#magicrunes)
 
 #### <a name="druid"></a>Druid <a href="#toc" class="goToc">⇧</a> 
+* [Bitten's SpellFlash: Druid](#bit-spe-dru)
 * [Balance Power Tracker](#bpt)
 * [DroodFocus](#droodfocus)
 
 #### <a name="hunter"></a>Hunter <a href="#toc" class="goToc">⇧</a>
+* [Bitten's SpellFlash: Hunter](#bit-spe-hun)
 * [FloTotemBar](#flototembar)
 * [JSHB 4 - Formerly JS' Hunter Bar](#jshb)
 * [Kharthus's Hunter Timers](#kht)
 
 #### <a name="mage"></a>Mage <a href="#toc" class="goToc">⇧</a> 
+* [Bitten's SpellFlash: Mage](#bit-spe-mag)
 * [Mage Nuggets](#magenuggets)
 
 #### <a name="monk"></a>Monk <a href="#toc" class="goToc">⇧</a> 
+* [Bitten's SpellFlash: Monk](#bit-spe-mon)
 * [Monk Timers](#monktimers)
 
 #### <a name="paladin"></a>Paladin <a href="#toc" class="goToc">⇧</a>
+* [Bitten's SpellFlash: Pally](#bit-spe-pal)
 * [PallyPower](#pallypower)
 
 #### <a name="priest"></a>Priest <a href="#toc" class="goToc">⇧</a>
+* [Bitten's SpellFlash: Atonement](#bit-spe-ato)
+* [Bitten's SpellFlash: Priest](#bit-spe-pri)
 * [NugRunning](#nugrunning)
 
 #### <a name="rogue"></a>Rogue <a href="#toc" class="goToc">⇧</a>
+* [Bitten's SpellFlash: Rogue](#bit-spe-rog)
 * [Poisoner](#poisoner)
 
 #### <a name="shaman"></a>Shaman <a href="#toc" class="goToc">⇧</a>
+* [Bitten's SpellFlash: Shaman](#bit-spe-sha)
 * [Hekili Priority Helper](#hekili)
 * [ShieldsUp](#shieldsup)
 * [TotemTimers](#totemt-s-y9qi)
 
 #### <a name="warlock"></a>Warlock <a href="#toc" class="goToc">⇧</a>
 * [AffDots](#affdots)
+* [Bitten's SpellFlash: Warlock](#bit-spe-wlk)
 
 #### <a name="warrior"></a>Warrior <a href="#toc" class="goToc">⇧</a>
+* [Bitten's SpellFlash: Warrior](#bit-spe-war)
 * [Shield Maid](#shieldmaid)
 
 ## Other Repositories <a href="#toc" class="goToc">⇧</a>
@@ -473,6 +485,18 @@
 * <a id='bigdebuffs'></a>**[BigDebuffs 1.2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BigDebuffs-v1.2.zip>)** - Increases the debuff size of crowd control effects on the Blizzard raid frames
 * <a id='bigwigs'></a>**[BigWigs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bigwigs-r12023-release-tauriwigs.zip>)** - Modular, lightweight, non-intrusive approach to boss encounter warnings.
 * <a id='bindpad'></a>**[BindPad](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BindPad_2.6.8.zip>)** - BindPad - Keybinding UI for Items, Spells and Macroes. Drag anything into BindPad's slot and click it to bind a key.
+* <a id='bit-spe-ato'></a>**[Bitten's SpellFlash: Atonement](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Atonement-50400.1.6.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash an atonement healer's rotation.
+* <a id='bit-spe-dk'></a>**[Bitten's SpellFlash: DK](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_DK-50400.4.0.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash 1) a maximum dps rotation or 2) a maximum survivability tanking rotation.
+* <a id='bit-spe-dru'></a>**[Bitten's SpellFlash: Druid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Druid-50400.2.5.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash 1) a maximum dps rotation, or 2) a maximum survivability tanking rotation.
+* <a id='bit-spe-hun'></a>**[Bitten's SpellFlash: Hunter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Hunter-50400.2.2.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash a maximum dps rotation.
+* <a id='bit-spe-mag'></a>**[Bitten's SpellFlash: Mage](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Mage-50400.2.5.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash a maximum dps rotation.
+* <a id='bit-spe-mon'></a>**[Bitten's SpellFlash: Monk](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Monk-50400.1.6.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash 1) a maximum dps rotation, 2) a maximum survivability tanking rotation, or 3) more informative healing proc highlighting.
+* <a id='bit-spe-pal'></a>**[Bitten's SpellFlash: Pally](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Pally-50400.2.3.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash 1) a maximum dps rotation, 2) a maximum survivability tanking rotation, or 3) more informative healing proc highlighting.
+* <a id='bit-spe-pri'></a>**[Bitten's SpellFlash: Priest](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Priest-50400.2.3.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash 1) a maximum dps rotation, or 2) more informative healing proc highlights.
+* <a id='bit-spe-rog'></a>**[Bitten's SpellFlash: Rogue](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Rogue-50400.1.6.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash a maximum dps rotation.
+* <a id='bit-spe-sha'></a>**[Bitten's SpellFlash: Shaman](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Shaman-50400.1.2.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash 1) a maximum dps rotation, or 2) more informative healing proc highlights.
+* <a id='bit-spe-wlk'></a>**[Bitten's SpellFlash: Warlock](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Warlock-50400.1.5.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash a maximum dps rotation.
+* <a id='bit-spe-war'></a>**[Bitten's SpellFlash: Warrior](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Warrior-50400.2.3.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash 1) a maximum dps rotation, or 2) a maximum survivability tanking rotation.
 * <a id='blizzmove'></a>**[BlizzMove](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BlizzMove-v1.3.2.zip>)** - Move those blizzard windows
 * <a id='bloodh-2-2e0h'></a>**[Bloodhound2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/bloodhound2-r21.zip>)** - An herb and ore gathering add-on with a focus on ease-of-use.
 * <a id='broker-eve-qdgy'></a>**[Broker_Everything](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Broker_Everything_v5.4.3.final2.zip>)** - Broker plugins for: zone text, durability, calendar, tracking, bags, xp, dualspec, gold, clock, curency, location, fps, latency, memory usage, nameplates, guild and friends. You know, the bare essentials.
@@ -714,7 +738,7 @@
 * <a id='snowfa-rso-3p53'></a>**[SnowfallCursor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SnowfallCursor_1.0.zip>)** - Highlights the cursor when it is moving
 * <a id='sorha-questlog'></a>**[SorhaQuestLog](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SorhaQuestLog-r106.zip>)** - allows the display of quests and achievements on the screen in a configurable way
 * <a id='spartanui'></a>**[SpartanUI](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpartanUI-3.2.1.zip>)** - User Interface combining elegant artwork with well designed features.
-* <a id='spellflash'></a>**[SpellFlash](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpellFlash-6.10.zip>)** - makes suggestions of what spell you may want to cast next by flashing on top of the spell buttons.
+* <a id='spellflash'></a>**[SpellFlash](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpellFlash-6.10.zip>)** - makes suggestions of what spell you may want to cast next by flashing on top of the spell buttons. A type of rotation or action priority helper.
 * <a id='spew'></a>**[Spew](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/spew-3.0.3.5-Release.zip>)** - Spews out lua
 * <a id='spy'></a>**[Spy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Spy-3.1.6-release.zip>)** - Detects and alerts you to the presence of nearby enemy players.
 * <a id='stratafix'></a>**[StrataFix](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/StrataFix-3.4.2.zip>)** - Fixes strata bugs in UI windows
