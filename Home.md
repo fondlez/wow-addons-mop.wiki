@@ -299,6 +299,16 @@
 * [SaySapped](#saysapped)
 * [Spy](#spy)
 
+### <a name="quality-of-life-qol"></a>Quality of Life (QoL) <a href="#toc" class="goToc">⇧</a>
+* [Bazooka](#bazooka)
+* [Broker_Everything](#broker-eve-qdgy)
+* [CT_Mod](#ct-core)
+* [eAlignUpdated](#ealign-ted-lyho)
+* [Leatrix_Plus](#leatri-plu-5rdh)
+* [Minimalist](#minimalist)
+* [Titan](#titan)
+* [Titan (full)](#titanfull)
+
 ### <a name="quests-and-leveling"></a>Quests and Leveling <a href="#toc" class="goToc">⇧</a>
 * [BetterEXP](#betterexp)
 * [Factionizer](#factio-r-74y4)
@@ -343,16 +353,6 @@
 * [SpartanUI](#spartanui) - whole user interface
 * [UnitFramesImproved](#unitfr-imp-ne3z)
 * [XPerl](#xperl)
-
-### <a name="quality-of-life-qol"></a>Quality of Life (QoL) <a href="#toc" class="goToc">⇧</a>
-* [Bazooka](#bazooka)
-* [Broker_Everything](#broker-eve-qdgy)
-* [CT_Mod](#ct-core)
-* [eAlignUpdated](#ealign-ted-lyho)
-* [Leatrix_Plus](#leatri-plu-5rdh)
-* [Minimalist](#minimalist)
-* [Titan](#titan)
-* [Titan (full)](#titanfull)
 
 ### <a name="class"></a>*Class* <a href="#toc" class="goToc">⇧</a>
 
