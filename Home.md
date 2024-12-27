@@ -140,6 +140,7 @@
 * [sct](#sct)
 * [SpellFlash](#spellflash)
 * [Target Charms](#targetcharms)
+* [TrinketMenu](#trinke-u-7lbv)
 
 ### <a name="companions"></a>Companions <a href="#toc" class="goToc">⇧</a>
 * [Battle Pet BreedID](#bat-pet-bre)
@@ -198,7 +199,6 @@
 * [RatingBuster](#rating-er-4cde)
 * [SimpleILevel](#simple-el-u74g)
 * [TopFit](#topfit)
-* [TrinketMenu](#trinke-u-7lbv)
 
 ### <a name="guild"></a>Guild <a href="#toc" class="goToc">⇧</a>
 * [NoGuild](#noguild)
