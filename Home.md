@@ -212,6 +212,7 @@
 * [SafeQueue](#safequeue)
 
 ### <a name="loot"></a>Loot <a href="#toc" class="goToc">⇧</a>
+* [EPGP Lootmaster](#epgp-loot)
 * [Raid Roll](#raidroll)
 * [RCLootCouncil](#rclootcouncil)
 * [XLoot](#xloot)
@@ -555,6 +556,7 @@
 * <a id='elephant'></a>**[Elephant](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/Elephant-3.3.7.zip>)** - A friendly companion that remembers the chat.
 * <a id='elkbuf-s-ezxo'></a>**[ElkBuffBars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ElkBuffBars-r176.zip>)** - EBB adds groups of bars to your screen showing you which (de)buffs currently affect your toon or some other units.
 * <a id='engbags'></a>**[engbags](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EngBags-5.1.zip>)** - AutoSorting Bags
+* <a id='epgp-loot'></a>**[EPGP Lootmaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/epgp_lootmaster-0.6.52.zip>)** - Full loot distributing system for EPGP.
 * <a id='epicmu-lay-u5xf'></a>**[EpicMusicPlayer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EpicMusicPlayer-r66-plus-PlaylistManager.zip>)** - Mp3Player
 * <a id='errorf-r-sbqn'></a>**[ErrorFilter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ErrorFilter-v2.10.zip>)** - Filters the errors dislayed in the UIErrorsFrame.
 * <a id='errorm-er-wqgp'></a>**[ErrorMonster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ErrorMonster-r96-release.zip>)** - Redirecter for errors, system messages and information messages.
