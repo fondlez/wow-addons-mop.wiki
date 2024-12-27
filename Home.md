@@ -83,6 +83,7 @@
 ### <a name="buffs-and-debuffs"></a>Buffs and Debuffs <a href="#toc" class="goToc">⇧</a>
 * [AuraFrames](#auraframes)
 * [ElkBuffBars](#elkbuf-s-ezxo)
+* [NeedToKnow](#needtoknow)
 * [PhanxBuffs](#phanxbuffs)
 * [Raven](#raven)
 * [SmartBuff](#smartbuff)
@@ -643,6 +644,7 @@
 ### <a name="n"></a>N <a href="#toc" class="goToc">⇧</a>
 
 * <a id='namepl-ool-b7vs'></a>**[NameplateCooldowns](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/n/NameplateCooldowns-50400.17.zip>)** - Shows the cooldowns of an enemy player above their nameplates
+* <a id='needtoknow'></a>**[NeedToKnow](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/n/NeedToKnow_4_0_17.zip>)** - Track specific buffs, debuffs, and cooldowns with bars that always appear in the same place in the same color. NeedToKnow is great for short buffs and debuffs you use a lot. For example, a rogue could show bars for Slice and Dice, Rupture, and Garrote.
 * <a id='noguild'></a>**[NoGuild](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/n/NoGuild-f838fcb79d3b7eabb91180332a2045ffdab7717d.zip>)** - Block guild advertisements in whispers and public chat channels.
 * <a id='npcscan'></a>**[_NPCScan](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/n/_NPCScan-5.4.8.6.zip>)** - Scans NPCs around you for rare ones.
 * <a id='npcsca-ove-fwxw'></a>**[_NPCScan.Overlay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/n/_NPCScan.Overlay-5.4.8.5.zip>)** - Adds mob patrol paths to your map.
