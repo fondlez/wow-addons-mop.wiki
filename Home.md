@@ -283,6 +283,7 @@
 * [Minimal Archeology](#min-arch)
 * [Professions Leveling Guide](#plg)
 * [ProfessionsVault](#profes-sva-gjao)
+* [Skillet](#skillet)
 
 ### <a name="pvp"></a>PvP <a href="#toc" class="goToc">⇧</a>
 * [Afflicted](#afflicted)
@@ -743,6 +744,7 @@
 * <a id='simple-el-u74g'></a>**[SimpleILevel](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SimpleILevel-3.2.13.zip>)** - Adds the Average iLevel (AiL) to the tooltip of other players
 * <a id='simple-tar-h7qf'></a>**[SimpleRaidTargetIcons](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SimpleRaidTargetIcons-1.21-50400.zip>)** - Displays a widget on modifier + left click or double click on a unit to let a player assign Raid Target Icons.
 * <a id='skada'></a>**[Skada](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skada-r569.zip>)** - Modular damage meter.
+* <a id='skillet'></a>**[Skillet](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skillet-2.58.zip>)** -  A replacement tradeskill window
 * <a id='smartbuff'></a>**[SmartBuff](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SmartBuff_v54b.zip>)** - Cast the most important buffs on you or party/raid members/pets. Use /sbm  for options menu.
 * <a id='smartres2'></a>**[SmartRes2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SmartRes2-Release_2.7.4.zip>)** - Co-ordinated targetless Party and Raid wipe recovery. Evolved
 * <a id='snowfa-rso-3p53'></a>**[SnowfallCursor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SnowfallCursor_1.0.zip>)** - Highlights the cursor when it is moving
