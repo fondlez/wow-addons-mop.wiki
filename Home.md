@@ -54,6 +54,7 @@
 * [BuyEmAll](#buyemall)
 * [DropTheCheapestThing](#dropth-ape-u7xu)
 * [engbags](#engbags)
+* [Extended Vendor UI](#ext-ven-ui)
 * [Genie](#genie)
 * [GnomishVendorShrinker](#gnomis-dor-cpk2)
 * [GnomishVendorShrinker (Vaniron backport)](#gnomis-vaniron) 
@@ -556,6 +557,7 @@
 * <a id='epicmu-lay-u5xf'></a>**[EpicMusicPlayer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EpicMusicPlayer-r66-plus-PlaylistManager.zip>)** - Mp3Player
 * <a id='errorf-r-sbqn'></a>**[ErrorFilter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ErrorFilter-v2.10.zip>)** - Filters the errors dislayed in the UIErrorsFrame.
 * <a id='errorm-er-wqgp'></a>**[ErrorMonster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ErrorMonster-r96-release.zip>)** - Redirecter for errors, system messages and information messages.
+* <a id='ext-ven-ui'></a>**[Extended Vendor UI](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExtVendor_1-5-4.zip>)** - Extends the merchant interface for easier browsing.
 * <a id='exrt'></a>**[ExRT](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExRT2567.zip>)** - Exorsus Raid Tools
 * <a id='extrabar'></a>**[ExtraBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExtraBar_v0.7.16.zip>)** - Adds an extra moveable bar of buttons to the interface without changing the existing bars
 * <a id='extracd'></a>**[ExtraCD](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExtraCD-1.2.3.zip>)** - Internal Cooldowns (ICD) of talents, items (especially trinkets) and enchants.
