@@ -212,6 +212,7 @@
 * [SafeQueue](#safequeue)
 
 ### <a name="loot"></a>Loot <a href="#toc" class="goToc">⇧</a>
+* [Raid Roll](#raidroll)
 * [RCLootCouncil](#rclootcouncil)
 * [XLoot](#xloot)
 
@@ -711,6 +712,7 @@
 * <a id='raidac-eme-94by'></a>**[RaidAchievement](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RaidAchievement5.425.zip>)** - Group and raid achievements tracker
 * <a id='raidbu-atu-bap4'></a>**[RaidBuffStatus](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RaidBuffStatus-5.9.2.zip>)** - Reports on a configurable dashboard or to group chat on consumables, buffs, AFK, mana and many many others but in an intelligent automagic way. RBS is the last nail in the coffin of all slacking level max-level raiders
 * <a id='ranged-ay-gd2z'></a>**[RangeDisplay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RangeDisplay-r359.zip>)** - Estimated range display. Type /rangedisplay for config
+* <a id='raidroll'></a>**[Raid Roll](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RaidRoll_4.7.12.zip>)** - An addon that can be used to perform Raid Rolls
 * <a id='rare-coord'></a>**[RareCoordinator](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RareCoordinator-v5.4.8-1.zip>)** - Syncs the rare mob kill timers on the Timeless Isle across the realm
 * <a id='rare-scan'></a>**[RareScanner](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RareScanner_RC1.0.zip>)** - group of tools to help you track rare NPCs, treasures and events while you play. 
 * <a id='raresp-ver-z6tq'></a>**[RareSpawnOverlay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RareSpawnOverlay5.2.zip>)** - World Map Overlay for rare NPC's
