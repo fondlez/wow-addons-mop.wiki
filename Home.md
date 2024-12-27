@@ -34,6 +34,7 @@
 
 ### <a name="auction-and-economy"></a>Auction and Economy <a href="#toc" class="goToc">⇧</a>
 * [Auc-Advanced](#auc-adv-jwag)
+* [AuctionMaster](#auc-mas)
 * [Auctionator](#auctio-r-ho75)
 * [TradeSkillMaster](#trades-mas-ke78)
 
@@ -460,6 +461,7 @@
 * <a id='atlascities'></a>**[AtlasMajorCities Enhanced](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AtlasMajorCitiesEnhanced-v1.02-5.4.0.zip)** - major cities NPC browser.
 * <a id='atlasquest'></a>**[AtlasQuest](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AtlasQuest4.8.8_20140225.zip)** - shows the Quests for dungeons and battlegrounds.
 * <a id='auc-adv-jwag'></a>**[Auc-Advanced](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Auctioneer-Suite-5.19.5445-2013-09-10-(QuiescentQuoll).zip>)** - Auctioneer assists players to track item values; whether buying or selling. You must enable at least one statistics extension (like Auc:Stats:Simple) to begin. Combines with other modules to form the powerful, fully configurable Auctioneer Suite.
+* <a id='auc-mas'></a>**[AuctionMaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AuctionMaster-5.7.2.zip>)** - Create your own auctions easily, while seeing the auctions of your competitors. Search for cheap items and save your searches.
 * <a id='auctio-r-ho75'></a>**[Auctionator](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Auctionator_v0315.zip>)** - A lightweight addon that makes it easy and fast to buy, sell and manage auctions
 * <a id='audioxii'></a>**[AudioX II](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AudioX2-5.4.0_1.zip>)** - explore almost every World of Warcraft sound sample (there's over 50,000). It also allows you to exchange samples with other AudioX users via chat hyperlinks.
 * <a id='auraframes'></a>**[AuraFrames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AuraFrames-1.3.6-Release.zip>)** - Managing your aura frames
