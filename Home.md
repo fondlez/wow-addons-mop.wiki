@@ -158,7 +158,9 @@
 * [SnowfallCursor](#snowfa-rso-3p53)
 
 ### <a name="damage-meters"></a>Damage Meters <a href="#toc" class="goToc">⇧</a>
-* [Details](#details)
+* [Details (r236)](#details)
+* [Details (backport)](#details-backport) - **Try This Version!**
+* [Details (SushiWoW backport)](#details-sushiwow) ${\textsf{\color{green}[external]}}$
 * [Recap](#recap)
 * [Recount](#recount)
 * [Skada](#skada)
@@ -420,7 +422,7 @@
 * <a id='ATT'></a>Ability Team Tracker(ATT): https://github.com/SushiWoW/MoP-ATT
 * <a id='all-the-things'></a>All The Things: https://github.com/Maczuga/AllTheThings-MoP
 * BigDebuffs: https://github.com/ManneN1/BigDebuffs-MoP
-* Details: https://github.com/SushiWoW/MoP-Details
+* <a id='details-sushiwow'></a>Details: https://github.com/SushiWoW/MoP-Details
 * <a id='elvui'></a>ElvUI - https://github.com/ElvUI-MoP/ElvUI-5.4.8
 * <a id='immersion'></a>Immersion: https://github.com/SushiWoW/MoP-Immersion
 * <a id='masque-skins'></a>Masque Skins: https://github.com/SFX-WoW/Masque/wiki/Skin-List
@@ -542,7 +544,8 @@
 * <a id='xct-'></a>**[Dandruff xCT+](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/dandruff-xCT_3.7.1_5.4.8_.zip>)** - An Add-On that enhances and out-performs the default Floating Combat Text!
 * <a id='deathnote'></a>**[DeathNote](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DeathNote-v1.8b.zip>)** - Death analysis tool
 * <a id='decursive'></a>**[Decursive](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Decursive-2.7.3.2.zip>)** - Afflictions display and cleaning for solo, group and raid with advanced filtering and priority system.
-* <a id='details'></a>**[Details](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Details_Backported_5.4.8.zip>)** - Essential tool to impress that chick in your raid.
+* <a id='details'></a>**[Details (r236)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Details-r236.zip>)** - Essential tool to impress that chick in your raid. Original version v1.29.3 r236 (2014-10-11) when Retail was Mists of Pandaria 5.4.8.
+* <a id='details-backport'></a>**[Details (backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Details_Backported_5.4.8.zip>)** - Essential tool to impress that chick in your raid. Backport from Details 8.3.0.7269.140 (2020-02-10) when Retail was Battle for Azeroth 8.3.0.
 * <a id='dominos'></a>**[Dominos](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Dominos_5.4.12.zip>)** - A main actionbar replacement
 * <a id='doom-coo-2ddv'></a>**[Doom_CooldownPulse](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Doom_CooldownPulse-MoP.zip>)** - Flash an ability's icon in the middle of the screen when it comes off cooldown.
 * <a id='dreads-vr-j8sy'></a>**[DreadSprayVR](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DreadSprayVR-r5.zip>)** - VR HUD for Dread Spray sequences in the Sha of Fear encounter
