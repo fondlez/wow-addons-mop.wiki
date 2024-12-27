@@ -172,6 +172,7 @@
 * [Altoholic](#altoholic)
 * [Analyst](#analyst)
 * [Armory](#armory)
+* [Census Plus](#censusplus)
 * [FriendsShare](#friendsshare)
 * [Multishot](#multishot)
 * [Myslot](#myslot)
@@ -517,6 +518,7 @@
 * <a id='capping'></a>**[Capping](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Capping-5.4.003.zip>)** - Battleground timers and other goodies.
 * <a id='carbonite'></a>**[Carbonite (5106)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Carbonite-5106.zip>)** - **Get This Version!** a google style map replacement for world of World of Warcraft.
 * <a id='carbonite'></a>**[Carbonite BETA (542a)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CarboniteBETA-542a1.zip>)** - a google style map replacement for world of World of Warcraft.
+* <a id='censusplus'></a>**[Census Plus](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CensusPlus-V6.1.2.A-Toc_50400.zip>)** -  Collects and displays census information.
 * <a id='chatter'></a>**[Chatter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Chatter-1.4.4-7-g8355e08.zip>)** - Lightweight Chat Improvements
 * <a id='chinchilla'></a>**[Chinchilla](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Chinchilla-v2.6.3.zip>)** - Minimap addon of awesomeness. *chewing sound*. It'll nibble your hay pellets.
 * <a id='clique'></a>**[Clique](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Clique-v50400-1.0.0.zip>)** - Simply powerful click-casting interface
