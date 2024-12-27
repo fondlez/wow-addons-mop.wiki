@@ -13,6 +13,7 @@
 * [Tabard Addict](#tab-add)
 
 ### <a name="action-bars"></a>Action Bars <a href="#toc" class="goToc">⇧</a>
+* [Action Bar Saver](#abs)
 * [AutoBar](#autobar)
 * [Bartender4](#bartender4)
 * [BindPad](#bindpad)
@@ -20,6 +21,7 @@
 * [Dominos](#dominos)
 * [ExtraBar](#extrabar)
 * [OPie](#opie)
+* [Simple Action Sets](#sas)
 
 ### <a name="addons-management"></a>Addons Management <a href="#toc" class="goToc">⇧</a>
 * [Addon Control Panel](#addon-control-panel)
@@ -444,6 +446,7 @@
 * <a id='acheron'></a>**[Acheron](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Acheron-r105.zip)** - death reports.
 * <a id='ach-rem'></a>**[Achievements Reminder](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AchievementsReminder5.421.zip)** - Shows list of achieves that are avaible in a zone and tactics for them
 * <a id='ackis'></a>**[Ackis Recipe List](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AckisRecipeList-3.0.5.zip)** - scan your trade skills and provide information on how to obtain recipes.
+* <a id='abs'></a>**[Action Bar Saver](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ActionBarSaver-v2.3.2.zip)** - allows you to setup different profiles for your action bars. Mainly this is for hybrid classes that want to be able to respec without spending 10-20 minutes setting their action bars up. All you do is type `/abs save <name>` and it'll save the location of all your spells, macros and items.
 * <a id='addon-control-panel'></a>**[Addon Control Panel](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ACP-3.4.9.zip)** - ACP allows you to manage your addons in-game.
 * <a id='adibags'></a>**[AdiBags](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AdiBags-v1.6.16-1-g0670368.zip)** - Adirelle's bag addon.
 * <a id='atsw'></a>**[Advanced Trade Skill Window](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AdvancedTradeSkillWindow-v0.10.4.zip)** - an improved window for your tradeskills.
@@ -751,6 +754,7 @@
 * <a id='shaoff-ssi-z5ps'></a>**[ShaOfFearAssist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShaOfFearAssist-1.25.zip>)** - Assistance to the dance during Dread Spray
 * <a id='shieldmaid'></a>**[Shield Maid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShieldMaid.zip>)** - A tracker for Shield Block and Shield Barrier.
 * <a id='shieldsup'></a>**[ShieldsUp](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShieldsUp-5.4.8.186.zip>)** - Text-based shaman shield monitor.
+* <a id='sas'></a>**[Simple Action Sets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SimpleActionSets.zip>)** - Allows all existing actions to be saved to a set which can be changed to later.
 * <a id='silver-on-9dfp'></a>**[SilverDragon](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SilverDragon-mysticaldragon-r214.zip>)** - Remember where rares were
 * <a id='simple-el-u74g'></a>**[SimpleILevel](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SimpleILevel-3.2.13.zip>)** - Adds the Average iLevel (AiL) to the tooltip of other players
 * <a id='simple-tar-h7qf'></a>**[SimpleRaidTargetIcons](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SimpleRaidTargetIcons-1.21-50400.zip>)** - Displays a widget on modifier + left click or double click on a unit to let a player assign Raid Target Icons.
