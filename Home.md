@@ -135,7 +135,6 @@
 * [RightClick](#rightclick)
 * [RightClickModifier](#rightc-mod-4prh)
 * [sct](#sct)
-* [SmartRes2](#smartres2)
 * [SpellFlash](#spellflash)
 * [Target Charms](#targetcharms)
 
@@ -204,6 +203,7 @@
 * [Grid2](#grid2)
 * [HealBot](#healbot)
 * [Healium](#healium)
+* [SmartRes2](#smartres2)
 * [VuhDo](#vuhdo)
 
 ### <a name="looking-for-group"></a>Looking for Group <a href="#toc" class="goToc">⇧</a>
