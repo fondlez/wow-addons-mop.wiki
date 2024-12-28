@@ -219,6 +219,7 @@
 
 ### <a name="loot"></a>Loot <a href="#toc" class="goToc">⇧</a>
 * [EPGP Lootmaster](#epgp-loot)
+* [HotLoot](#hotloot)
 * [Raid Roll](#raidroll)
 * [RCLootCouncil](#rclootcouncil)
 * [XLoot](#xloot)
@@ -623,6 +624,7 @@
 * <a id='healer-ve--zo72'></a>**[Healers-Have-To-Die](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Healers-Have-To-Die-2.3-NamePlateHooker-fix.zip>)** - Spot those bloody healers instantly and help them accomplish their destiny! (PVP and PVE)
 * <a id='healium'></a>**[Healium](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Healium-v_2.1.13.zip>)** - A healing user-interface addon that provides up to 15 customizable buttons next to each party or raid members name. Based on FB Healbox.
 * <a id='hekili'></a>**[Hekili Priority Helper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Hekili-r77.zip>)** - ability priority helper addon that recommends several steps into the future. It uses a SimulationCraft-like action priority list (APL) to recommend the next ability to use. Only currently supports: Elemental and Enhancement Shaman.
+* <a id='hotloot'></a>**[HotLoot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HotLoot-2.2.2.zip>)** - autoloot filter designed to streamline the looting process. This AddOn will allow you to automatically loot various items related to professions and quests. 
 
 ### <a name="i"></a>I <a href="#toc" class="goToc">⇧</a>
 
