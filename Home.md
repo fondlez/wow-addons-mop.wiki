@@ -404,6 +404,7 @@
 #### <a name="rogue"></a>Rogue <a href="#toc" class="goToc">⇧</a>
 * [Bitten's SpellFlash: Rogue](#bit-spe-rog)
 * [Poisoner](#poisoner)
+* [Slice Admiral](#slice-adm)
 
 #### <a name="shaman"></a>Shaman <a href="#toc" class="goToc">⇧</a>
 * [Bitten's SpellFlash: Shaman](#bit-spe-sha)
@@ -766,6 +767,7 @@
 * <a id='simple-tar-h7qf'></a>**[SimpleRaidTargetIcons](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SimpleRaidTargetIcons-1.21-50400.zip>)** - Displays a widget on modifier + left click or double click on a unit to let a player assign Raid Target Icons.
 * <a id='skada'></a>**[Skada](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skada-r569.zip>)** - Modular damage meter.
 * <a id='skillet'></a>**[Skillet](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skillet-2.58.zip>)** -  A replacement tradeskill window
+* <a id='slice-adm'></a>**[Slice Admiral](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SliceAdmiral-haghala-1.0.14C-14-ga56d951.zip>)** - Info-center for maximizing Rogue DPS.
 * <a id='smartbuff'></a>**[SmartBuff](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SmartBuff_v54b.zip>)** - Cast the most important buffs on you or party/raid members/pets. Use /sbm  for options menu.
 * <a id='smartres2'></a>**[SmartRes2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SmartRes2-Release_2.7.4.zip>)** - Co-ordinated targetless Party and Raid wipe recovery. Evolved
 * <a id='snowfa-rso-3p53'></a>**[SnowfallCursor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SnowfallCursor_1.0.zip>)** - Highlights the cursor when it is moving
