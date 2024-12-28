@@ -377,6 +377,7 @@
 #### <a name="druid"></a>Druid <a href="#toc" class="goToc">⇧</a> 
 * [Bitten's SpellFlash: Druid](#bit-spe-dru)
 * [Balance Power Tracker](#bpt)
+* [Claw](#claw)
 * [DroodFocus](#droodfocus)
 
 #### <a name="hunter"></a>Hunter <a href="#toc" class="goToc">⇧</a>
@@ -537,6 +538,7 @@
 * <a id='censusplus'></a>**[Census Plus](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CensusPlus-V6.1.2.A-Toc_50400.zip>)** -  Collects and displays census information.
 * <a id='chatter'></a>**[Chatter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Chatter-1.4.4-7-g8355e08.zip>)** - Lightweight Chat Improvements
 * <a id='chinchilla'></a>**[Chinchilla](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Chinchilla-v2.6.3.zip>)** - Minimap addon of awesomeness. *chewing sound*. It'll nibble your hay pellets.
+* <a id='claw'></a>**[Claw](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Claw_v5.4.8-1.zip>)** - addon for cat and bear druids that simplifies gameplay and maximizes DPS by doing all the decision making for you
 * <a id='clique'></a>**[Clique](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Clique-v50400-1.0.0.zip>)** - Simply powerful click-casting interface
 * <a id='collectme'></a>**[CollectMe](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CollectMe-v2.4.13.zip>)** - Displays a list of mounts, companions and titles which the character is missing and allows to summon companions and mounts
 * <a id='colortools'></a>**[ColorTools](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/ColorTools-[Magss].zip>)** - Tools (for colors).
