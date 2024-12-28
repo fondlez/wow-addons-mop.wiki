@@ -405,6 +405,7 @@
 #### <a name="priest"></a>Priest <a href="#toc" class="goToc">⇧</a>
 * [Bitten's SpellFlash: Atonement](#bit-spe-ato)
 * [Bitten's SpellFlash: Priest](#bit-spe-pri)
+* [Halo Pro](#halopro)
 * [NugRunning](#nugrunning)
 
 #### <a name="rogue"></a>Rogue <a href="#toc" class="goToc">⇧</a>
@@ -616,6 +617,7 @@
 
 ### <a name="h"></a>H <a href="#toc" class="goToc">⇧</a>
 
+* <a id='halopro'></a>**[HaloPro](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HaloPro_-_v2.6.0.zip>)** - Range indicator to ensure you are maxing the potential of Halo, like a Pro!
 * <a id='handynotes'></a>**[HandyNotes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HandyNotes-1.2.1.zip>)** - Handy notes for your maps
 * <a id='healbot'></a>**[HealBot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HealBot_5.4.8.4.ALL.zip>)** - Adds a panel with skinable bars for healing, decursive, buffing, ressing, range checking and aggro tracking
 * <a id='healer-ve--zo72'></a>**[Healers-Have-To-Die](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Healers-Have-To-Die-2.3-NamePlateHooker-fix.zip>)** - Spot those bloody healers instantly and help them accomplish their destiny! (PVP and PVE)
