@@ -327,6 +327,7 @@
 * [Grail](#grail)
 * [Immersion](#immersion) ${\textsf{\color{green}[external]}}$
 * [LightHeaded](#lightheaded)
+* [Loremaster](#loremaster)
 * [QuestAnnouncer4](#questa-nce-hxcz)
 * [QuestCompletist](#questc-eti-msgk)
 * [QuestGuru](#questguru)
@@ -637,6 +638,7 @@
 * <a id='lfradvanced'></a>**[LFR Advanced](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LFRAdvanced-r20141009234536.zip>)** - Adds intormation tooltips into LFR browser
 * <a id='lightheaded'></a>**[LightHeaded](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LightHeaded-364.zip>)** - Allows you to view WoWHead comments for quests in-game
 * <a id='littlewigs'></a>**[LittleWigs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bigwigs-r12023-release-tauriwigs.zip>)** - Boss warnings for 5-man dungeons & scenarios. Depends on addon BigWigs (linked)
+* <a id='loremaster'></a>**[Loremaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Loremaster-002.zip>)** - Identifies quests for the Loremaster achievements that haven't yet been completed and helps you find them
 * <a id='loseco-l-onmj'></a>**[LoseControl](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LoseControl-5.41.zip>)** - Displays the duration of CC effects on your character
 * <a id='ludwig'></a>**[Ludwig](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Ludwig_6.0.0.zip>)** - Item Database
 
