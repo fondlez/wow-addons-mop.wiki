@@ -111,6 +111,7 @@
 ### <a name="combat"></a>Combat <a href="#toc" class="goToc">⇧</a>
 * [Ability Team Tracker](#ATT) ${\textsf{\color{green}[external]}}$
 * [Acheron](#acheron)
+* [clcInfo](#clcinfo)
 * [Combo Points Redux](#com-poi-red)
 * [CooldownCount](#cooldo-unt-gehb)
 * [CoolLine](#coolline)
@@ -373,6 +374,7 @@
 
 #### <a name="deathknight"></a>Death Knight <a href="#toc" class="goToc">⇧</a> 
 * [Bitten's SpellFlash: DK](#bit-spe-dk)
+* [CLC DK](#clcdk)
 * [Magic Runes](#magicrunes)
 
 #### <a name="druid"></a>Druid <a href="#toc" class="goToc">⇧</a> 
@@ -398,6 +400,7 @@
 #### <a name="paladin"></a>Paladin <a href="#toc" class="goToc">⇧</a>
 * [Bitten's SpellFlash: Pally](#bit-spe-pal)
 * [PallyPower](#pallypower)
+* [Retribution FCFS helper (clcret)](#clcret)
 
 #### <a name="priest"></a>Priest <a href="#toc" class="goToc">⇧</a>
 * [Bitten's SpellFlash: Atonement](#bit-spe-ato)
@@ -540,6 +543,8 @@
 * <a id='chatter'></a>**[Chatter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Chatter-1.4.4-7-g8355e08.zip>)** - Lightweight Chat Improvements
 * <a id='chinchilla'></a>**[Chinchilla](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Chinchilla-v2.6.3.zip>)** - Minimap addon of awesomeness. *chewing sound*. It'll nibble your hay pellets.
 * <a id='claw'></a>**[Claw](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Claw_v5.4.8-1.zip>)** - addon for cat and bear druids that simplifies gameplay and maximizes DPS by doing all the decision making for you
+* <a id='clcinfo'></a>**[clcInfo](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/clcInfo-v.1.5.40.003.zip>)** - help the user easily track various cooldowns/auras/procs. It supports multiple talent builds and should switch easy between them. Also allows class specific modules that implement rotations (like clcret) or other features class specific.
+* <a id='clcdk'></a>**[CLC DK](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CLC_DK.zip>)** - put all the necessary Death Knight information together in an easy to see display.
 * <a id='clique'></a>**[Clique](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Clique-v50400-1.0.0.zip>)** - Simply powerful click-casting interface
 * <a id='collectme'></a>**[CollectMe](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CollectMe-v2.4.13.zip>)** - Displays a list of mounts, companions and titles which the character is missing and allows to summon companions and mounts
 * <a id='colortools'></a>**[ColorTools](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/ColorTools-[Magss].zip>)** - Tools (for colors).
@@ -746,6 +751,7 @@
 * <a id='recount'></a>**[Recount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Recount-2014-09-06-r1269.zip>)** - Records Damage and Healing for Graph Based Display.
 * <a id='reforg-e-0rlj'></a>**[ReforgeLite](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/ReforgeLite-v1.38.zip>)** - Calculates optimal reforging for given weights/caps.
 * <a id='rematch'></a>**[Rematch](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Rematch_3_0_14_MoP.zip>)** - An addon for managing battle pet teams and pets.
+* <a id='clcret'></a>**[Retribution FCFS helper (clcret)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CLCRet-v.1.5.40.002.zip>)** - Retribution paladin "rotation" helper.
 * <a id='rightclick'></a>**[RightClick](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RightClick-1.0.0-fondlez.zip>)** - Disables right click to attack enemy units
 * <a id='rightc-mod-4prh'></a>**[RightClickModifier](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RightClickModifier.zip>)** - allows you to modify the behavior of right clicking in game. You can enable or disable right click targeting, as well as double click targeting, in and out of combat. You can also set a value for the time between double clicks. This behavior affects units and objects.
 * <a id='routes'></a>**[Routes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Routes-v1.4.2-8-g4b93fad.zip>)** - Routes on your worldmap and minimap!
