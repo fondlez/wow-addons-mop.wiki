@@ -112,6 +112,7 @@
 ### <a name="combat"></a>Combat <a href="#toc" class="goToc">⇧</a>
 * [Ability Team Tracker](#ATT) ${\textsf{\color{green}[external]}}$
 * [Acheron](#acheron)
+* [Announce Interrupts](#annou-int)
 * [clcInfo](#clcinfo)
 * [Combo Points Redux](#com-poi-red)
 * [CooldownCount](#cooldo-unt-gehb)
@@ -144,6 +145,7 @@
 * [SpellFlash](#spellflash)
 * [Target Charms](#targetcharms)
 * [TrinketMenu](#trinke-u-7lbv)
+* [Vex Power](#vexpower)
 
 ### <a name="companions"></a>Companions <a href="#toc" class="goToc">⇧</a>
 * [Battle Pet BreedID](#bat-pet-bre)
@@ -471,6 +473,7 @@
 * <a id='aloft'></a>**[Aloft](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Aloft-5.2.8-2574.zip)** - customize and enhance nameplates.
 * <a id='altoholic'></a>**[Altoholic](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Altoholic-5.4.001-r139.zip)** - provides information about your alts.
 * <a id='analyst'></a>**[Analyst](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Analyst-1.2.1.zip)** - collects, analyzes and presents information about the in-game economy.
+* <a id='annou-int'></a>**[Announce Interrupts](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AnnounceInterrupts-v1.4.zip)** -  announces in chat when you interrupt a spell. It is lightweight and fully configurable.
 * <a id='angry-assignments'></a>**[Angry Assignments](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AngryAssignments-v1.4.zip)** - store and share assignments for different raid bosses.
 * <a id='archy'></a>**[Archy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Archy-1.8.45.zip>)** - Archaeology Assistant.
 * <a id='ark'></a>**[ArkInventory](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ArkInventory-3.03.36.zip)** - bag addon showing items from all characters.
@@ -828,6 +831,7 @@
 
 ### <a name="v"></a>V <a href="#toc" class="goToc">⇧</a>
 
+* <a id='vexpower'></a>**[Vex Power](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/v/vexpower-r152.zip>)** - shows every powertype as an energybar. It also shows ComboPoints or similar important and trackable class/spec specific alternative-power and buffs.
 * <a id='vuhdo'></a>**[VuhDo](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/v/VuhDo_3.53.zip>)** - Raid Frames providing click-heal functionality, buff and debuff control, main tank management and much more
 
 ### <a name="w"></a>W <a href="#toc" class="goToc">⇧</a>
