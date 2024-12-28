@@ -118,6 +118,7 @@
 * [DeathNote](#deathnote)
 * [Decursive](#decursive)
 * [Doom_CooldownPulse](#doom-coo-2ddv)
+* [Ellipsis](#ellipsis)
 * [ErrorFilter](#errorf-r-sbqn)
 * [ErrorMonster](#errorm-er-wqgp)
 * [ExtraCD](#extracd)
@@ -416,6 +417,7 @@
 #### <a name="warlock"></a>Warlock <a href="#toc" class="goToc">⇧</a>
 * [AffDots](#affdots)
 * [Bitten's SpellFlash: Warlock](#bit-spe-wlk)
+* [Ellipsis](#ellipsis)
 
 #### <a name="warrior"></a>Warrior <a href="#toc" class="goToc">⇧</a>
 * [Bitten's SpellFlash: Warrior](#bit-spe-war)
@@ -566,6 +568,7 @@
 * <a id='ealign-ted-lyho'></a>**[eAlignUpdated](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/eAlignUpdated.zip>)** - A simple alignment grid.
 * <a id='elephant'></a>**[Elephant](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/Elephant-3.3.7.zip>)** - A friendly companion that remembers the chat.
 * <a id='elkbuf-s-ezxo'></a>**[ElkBuffBars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ElkBuffBars-r176.zip>)** - EBB adds groups of bars to your screen showing you which (de)buffs currently affect your toon or some other units.
+* <a id='ellipsis'></a>**[Ellipsis](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/Ellipsis_v3.0.5.zip>)** - A full-featured, multi-target Aura (DoTs and HoTs) timer and Cooldown tracker.
 * <a id='engbags'></a>**[engbags](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EngBags-5.1.zip>)** - AutoSorting Bags
 * <a id='epgp-loot'></a>**[EPGP Lootmaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/epgp_lootmaster-0.6.52.zip>)** - Full loot distributing system for EPGP.
 * <a id='epicmu-lay-u5xf'></a>**[EpicMusicPlayer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EpicMusicPlayer-r66-plus-PlaylistManager.zip>)** - Mp3Player
