@@ -93,8 +93,8 @@
 * [Raven](#raven)
 * [SmartBuff](#smartbuff)
 * [TellMeWhen](#tellmewhen)
+* [WeakAuras (Maczuga backport)](#weakau-mac) - **Get This Version!**
 * [WeakAuras 2.0.8](#weakauras)
-* [WeakAuras Maczuga](#weakau-mac) - **Get This Version!**
 * [ZOMGBuffs](#zomgbuffs)
 
 ### <a name="chat-and-communications"></a>Chat and Communications <a href="#toc" class="goToc">⇧</a>
@@ -429,6 +429,7 @@
 * [AffDots](#affdots)
 * [Bitten's SpellFlash: Warlock](#bit-spe-wlk)
 * [Ellipsis](#ellipsis)
+* [WarlockReminder](#warloc-rem)
 
 #### <a name="warrior"></a>Warrior <a href="#toc" class="goToc">⇧</a>
 * [Bitten's SpellFlash: Warrior](#bit-spe-war)
@@ -836,7 +837,8 @@
 
 ### <a name="w"></a>W <a href="#toc" class="goToc">⇧</a>
 
-* <a id='weakau-mac'></a>**[WeakAuras Maczuga](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-MoP-1.2.14.zip>)** - **Get This Version!** A powerful, comprehensive utility for displaying graphics and information based on buffs, debuffs, and other triggers.
+* <a id='warloc-rem'></a>**[Warlock Reminder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WarlockReminder-r20141016145931.zip>)** - Helpful reminders for Warlocks
+* <a id='weakau-mac'></a>**[WeakAuras (Maczuga backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-MoP-1.2.14.zip>)** - **Get This Version!** A powerful, comprehensive utility for displaying graphics and information based on buffs, debuffs, and other triggers.
 * <a id='weakauras'></a>**[WeakAuras 2.0.8](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-2.0.8.zip>)** - A powerful, comprehensive utilty for displaying graphics and information based on buffs, debuffs, and other triggers.
 * <a id='wholly'></a>**[Wholly](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/Wholly-046.zip>)** - Shows quest database and map pins
 * <a id='wim'></a>**[WIM](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WIM-3.6.18.zip>)** - Give whispers an instant messenger feel.
