@@ -322,6 +322,7 @@
 
 ### <a name="quests-and-leveling"></a>Quests and Leveling <a href="#toc" class="goToc">⇧</a>
 * [BetterEXP](#betterexp)
+* [Dugi Questing Essential](#dugi)
 * [Factionizer](#factio-r-74y4)
 * [Grail](#grail)
 * [Immersion](#immersion) ${\textsf{\color{green}[external]}}$
@@ -554,6 +555,7 @@
 * <a id='dreads-vr-j8sy'></a>**[DreadSprayVR](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DreadSprayVR-r5.zip>)** - VR HUD for Dread Spray sequences in the Sha of Fear encounter
 * <a id='droodfocus'></a>**[DroodFocus](https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DroodFocus_5.2.3.zip)** - Buffs / Debuffs tracker, energy monitor, combo points, and more... for druid feral/guardian
 * <a id='dropth-ape-u7xu'></a>**[DropTheCheapestThing](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DropTheCheapestThing-v3.6.5.zip>)** - Drop the cheapest thing you're carrying
+* <a id='dugi'></a>**[Dugi Questing Essential](https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DugisGuideViewerZ_2.740.zip)** - All-In-One addon for anything to do with questing & leveling.
 * <a id='dxe'></a>**[DXE](https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DXE-v635-69-g3cd6560.zip)** - Deus Vox Encounters (DXE) is a boss mod inspired by RDX
 
 ### <a name="e"></a>E <a href="#toc" class="goToc">⇧</a>
