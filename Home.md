@@ -799,7 +799,7 @@
 * <a id='simple-tar-h7qf'></a>**[SimpleRaidTargetIcons](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SimpleRaidTargetIcons-1.21-50400.zip>)** - Displays a widget on modifier + left click or double click on a unit to let a player assign Raid Target Icons.
 * <a id='skada'></a>**[Skada](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skada-r569.zip>)** - Modular damage meter.
 * <a id='skinner'></a>**[Skinner](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skinner-b5.18414.7.zip>)** - changes the look of the default UI by reskinning.
-* <a id='skillet'></a>**[Skillet](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skillet-2.58.zip>)** -  A replacement tradeskill window
+* <a id='skillet'></a>**[Skillet](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skillet-2.45.zip>)** -  A replacement tradeskill window
 * <a id='slice-adm'></a>**[Slice Admiral](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SliceAdmiral-haghala-1.0.14C-14-ga56d951.zip>)** - Info-center for maximizing Rogue DPS.
 * <a id='smartbuff'></a>**[SmartBuff](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SmartBuff_v54b.zip>)** - Cast the most important buffs on you or party/raid members/pets. Use /sbm  for options menu.
 * <a id='smartres2'></a>**[SmartRes2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SmartRes2-Release_2.7.4.zip>)** - Co-ordinated targetless Party and Raid wipe recovery. Evolved
