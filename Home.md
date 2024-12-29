@@ -602,7 +602,7 @@
 ### <a name="f"></a>F <a href="#toc" class="goToc">⇧</a>
 
 * <a id='factio-r-74y4'></a>**[Factionizer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/Factionizer_5.04.00.7.2_14.5.6.zip>)** - Tells you what you can do to improve your factions
-* <a id='farmhud'></a>**[FarmHud](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FarmHud-6.0-Release3.zip>)** - Turns your minimap into a hud for gathering resources!
+* <a id='farmhud'></a>**[FarmHud](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FarmHud-5.0-Release1.zip>)** - Turns your minimap into a hud for gathering resources!
 * <a id='fishin-dy-6tzy'></a>**[FishingBuddy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FishingBuddy-v1.4c.zip>)** - Help with fishing related tasks -- clothing, fish information, etc.
 * <a id='fizzle'></a>**[Fizzle](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/Fizzle-50400-1.zip>)** - Show item durability and quality in the character frame.
 * <a id='flototembar'></a>**[FloTotemBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FloTotemBar-5.4.32.zip>)** - Add some bars for casting of totems/traps, with timers showing the remaining life time of the objects.
