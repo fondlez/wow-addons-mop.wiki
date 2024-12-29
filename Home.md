@@ -295,6 +295,7 @@
 * [Gatherer](#gatherer)
 * [GatherMate2](#gather-2-tio6)
 * [GatherMate2 Data](#gather-dat)
+* [GatherNow](#gathernow)
 * [GemHelper](#gemhelper)
 * [Minimal Archeology](#min-arch)
 * [Molinari](#molinari)
@@ -610,6 +611,7 @@
 * <a id='gatherer'></a>**[Gatherer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gatherer-4.4.1.zip>)** - Gatherer is an addon that allows you to remember your gathering locations and view them on either or all of your main map, your minimap, or in an onscreen display HUD. It also allows you to share your finds with your guild, raid or your friends.
 * <a id='gather-2-tio6'></a>**[GatherMate2](<https://github.com/fondlez/wow-addons-mop/blob/main/addons/g/GatherMate2-1.27.zip>)** - Collects Herbs, Mines, Gas Clouds, Archaeology, Treasure and Fishing locations and adds them to the worldmap and minimap
 * <a id='gather-dat'></a>**[GatherMate2 Data](<https://github.com/fondlez/wow-addons-mop/blob/main/addons/g/GatherMate2_Data-v23.2.zip>)** - Requires GatherMate2! Database for gathering locations
+* <a id='gathernow'></a>**[GatherNow](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherNow-r60.zip>)** - Give logical progression of Mining, Herbalism & Skinning
 * <a id='gemhelper'></a>**[GemHelper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GemHelper-5.4.2.zip>)** - Search, filter and craft gems in the game!
 * <a id='genie'></a>**[Genie](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Genie-4.3.zip>)** - Genie helps you organize your bags, bank and/or guildbank
 * <a id='gladia-oss-pw0m'></a>**[GladiatorlosSA](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GladiatorlosSA-2.0.5b.zip>)** - PVP Spell Sound Alert
