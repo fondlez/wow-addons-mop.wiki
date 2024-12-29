@@ -378,6 +378,7 @@
 * [PitBull4](#pitbull4)
 * [ShadowedUnitFrames](#shadow-itf-upky)
 * [SpartanUI](#spartanui) - whole user interface
+* [Stuf Unit Frames](#stuf)
 * [UnitFramesImproved](#unitfr-imp-ne3z)
 * [XPerl](#xperl)
 
@@ -813,6 +814,7 @@
 * <a id='spew'></a>**[Spew](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/spew-3.0.3.5-Release.zip>)** - Spews out lua
 * <a id='spy'></a>**[Spy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Spy-3.1.6-release.zip>)** - Detects and alerts you to the presence of nearby enemy players.
 * <a id='stratafix'></a>**[StrataFix](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/StrataFix-3.4.2.zip>)** - Fixes strata bugs in UI windows
+* <a id='stuf'></a>**[Stuf Unit Frames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Stuf-5.4.002a.zip>)** - replacement to StellarUF. Stuf has the same initial layout and feel of StellarUF, but Stuf is highly customizable.
 * <a id='sunnart'></a>**[SunnArt](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SunnArt-3.68.zip>)** - Allows you to modify the size of the rendered 3D area of the screen with textured bars in the non-rendered areas
 * <a id='sushisort'></a>**[SushiSort](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SushiSort-v5.2.0.0.zip>)** - Bag ans Bank Sorting Addon. Access the menu with "/ss"
 
