@@ -480,7 +480,7 @@
 * <a id='analyst'></a>**[Analyst](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Analyst-1.2.1.zip)** - collects, analyzes and presents information about the in-game economy.
 * <a id='annou-int'></a>**[Announce Interrupts](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AnnounceInterrupts-v1.4.zip)** -  announces in chat when you interrupt a spell. It is lightweight and fully configurable.
 * <a id='angry-assignments'></a>**[Angry Assignments](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AngryAssignments-v1.4.zip)** - store and share assignments for different raid bosses.
-* <a id='archy'></a>**[Archy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Archy-1.8.45.zip>)** - Archaeology Assistant.
+* <a id='archy'></a>**[Archy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Archy-1.8.43.zip>)** - Archaeology Assistant.
 * <a id='ark'></a>**[ArkInventory](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ArkInventory-3.03.36.zip)** - bag addon showing items from all characters.
 * <a id='armory'></a>**[Armory](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Armory-v11.2.1.zip)** - Provides an overview of equipment, stats, inventory, professions, quests, spells and more for all your characters
 * <a id='askmrrobot'></a>**[AskMrRobot](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AskMrRobot-v1.2.16.0.zip)** - Exports/Imports data to/from askmrrobot.com.
