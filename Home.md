@@ -728,7 +728,7 @@
 
 * <a id='pallypower'></a>**[PallyPower](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PallyPower%203.2.20.2.zip>)** - Raid/Party Paladin buffs.
 * <a id='parrot'></a>**[Parrot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Parrot-v1.11.4.zip>)** - Floating Combat Text of awesomeness.
-* <a id='passloot'></a>**[PassLoot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PassLoot-r141.zip>)** - Auto roll greed, need, pass or manually roll on items.
+* <a id='passloot'></a>**[PassLoot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PassLoot-r139.zip>)** - Auto roll greed, need, pass or manually roll on items.
 * <a id='pawn'></a>**[Pawn](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Pawn-1.8.11.zip>)** - Pawn calculates scores for items that let you easily see which one is better for you.
 * <a id='petjournal'></a>**[PetJournal Enhanced](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetJournalEnhanced_2.9.10.zip>)** - Displays the rarity of the enemies pets in their tooltip. 
 * <a id='pettracker'></a>**[PetTracker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetTracker_5.4.26.zip>)** - Tracking pets in and out of combat since 2012.
