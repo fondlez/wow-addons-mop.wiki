@@ -787,7 +787,7 @@
 * <a id='sct'></a>**[sct](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/sct-v6.65.zip>)** - Adds Scrolling Combat Text above your character
 * <a id='selljunk'></a>**[SellJunk](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SellJunk-3.0.10.zip>)** - Sells all junk in your inventory at once.
 * <a id='sexymap'></a>**[SexyMap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SexyMap-v2.4.15.zip>)** - Spice up your minimap with some sexy options.
-* <a id='sexyre-tio-o0dw'></a>**[SexyReputation](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SexyReputation-1.0.41.zip>)** - A fancy LDB reputation display, show faction reputation and reputation change history
+* <a id='sexyre-tio-o0dw'></a>**[SexyReputation](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SexyReputation-1.0.29.zip>)** - A fancy LDB reputation display, show faction reputation and reputation change history
 * <a id='shadow-itf-upky'></a>**[ShadowedUnitFrames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShadowedUnitFrames-v4.0.1.zip>)** - Now with 300% more shadows than the leading competitors
 * <a id='shamanfriend'></a>**[Shaman Friend](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShamanFriend-r76.zip>)** - Windfury Counter and Helper for Elemental Shields, Weapon Enchants, Purge, Grounding Totem, Lightning Overload etc. 
 * <a id='shaoff-ssi-z5ps'></a>**[ShaOfFearAssist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShaOfFearAssist-1.25.zip>)** - Assistance to the dance during Dread Spray
