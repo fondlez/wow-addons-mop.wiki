@@ -587,7 +587,7 @@
 
 * <a id='ealign-ted-lyho'></a>**[eAlignUpdated](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/eAlignUpdated.zip>)** - A simple alignment grid.
 * <a id='elephant'></a>**[Elephant](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/Elephant-3.3.7.zip>)** - A friendly companion that remembers the chat.
-* <a id='elkbuf-s-ezxo'></a>**[ElkBuffBars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ElkBuffBars-r176.zip>)** - EBB adds groups of bars to your screen showing you which (de)buffs currently affect your toon or some other units.
+* <a id='elkbuf-s-ezxo'></a>**[ElkBuffBars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ElkBuffBars-r172.zip>)** - EBB adds groups of bars to your screen showing you which (de)buffs currently affect your toon or some other units.
 * <a id='ellipsis'></a>**[Ellipsis](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/Ellipsis_v3.0.5.zip>)** - A full-featured, multi-target Aura (DoTs and HoTs) timer and Cooldown tracker.
 * <a id='engbags'></a>**[engbags](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EngBags-5.1.zip>)** - AutoSorting Bags
 * <a id='epgp-loot'></a>**[EPGP Lootmaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/epgp_lootmaster-0.6.52.zip>)** - Full loot distributing system for EPGP.
