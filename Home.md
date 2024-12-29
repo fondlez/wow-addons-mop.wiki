@@ -514,7 +514,7 @@
 * <a id='bagsync'></a>**[Bagsync](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BagSync-v7.6.zip>)** - tracks the items on your characters and displays the information in collective tooltips.
 * <a id='bpt'></a>**[Balance Power Tracker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BalancePowerTracker_v1.3.5_.zip>)** - Tracker for Eclipse energy and energy predictions.
 * <a id='bankitems'></a>**[BankItems](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BankItems-v50400.zip>)** - View bank, inventory, mail, equipped and guild bank contents from any character anywhere!
-* <a id='bankstack'></a>**[BankStack](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BankStack-v35.zip>)** - From bags we came, to bank we return
+* <a id='bankstack'></a>**[BankStack](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BankStack-v33.zip>)** - From bags we came, to bank we return
 * <a id='bartender4'></a>**[Bartender4](<https://github.com/fondlez/wow-addons-mop/blob/main/addons/b/Bartender4-4.5.13.2.zip>)** - Simple and Advanced combined - Bartender4 ActionBar AddOn
 * <a id='basicc-ods-989a'></a>**[BasicChatMods](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BasicChatMods-v7.47.zip>)** - Basic Chat Mods!
 * <a id='bat-pet-bre'></a>**[Battle Pet BreedID](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlePetBreedID_v1.1.1b.zip>)** - Battle Pet BreedID displays the BreedID of pets in your journal, in battle, in chat links, and in AH tooltips.
