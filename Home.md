@@ -621,7 +621,7 @@
 * <a id='global-rel-c1q1'></a>**[GlobalIgnoreList](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GlobalIgnoreList_6.0.4.zip>)** - Maintain an ignore list across all characters and optionally servers
 * <a id='gnomis-vaniron'></a>**[GnomishVendorShrinker (Vaniron backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GnomishVendorShrinker-5.0.1.15-backport-%5Bvaniron%5D.zip>)** - compact scrolling vendor frame (includes PvP currency)
 * <a id='gnomis-dor-cpk2'></a>**[GnomishVendorShrinker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GnomishVendorShrinker-6.0.0.16-Beta.zip>)** - Compact scrolling vendor frame
-* <a id='gnosis'></a>**[Gnosis](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gnosis-r97.zip>)** - Highly configurable castbar and single timer addon.
+* <a id='gnosis'></a>**[Gnosis](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gnosis-v4.20.zip>)** - Highly configurable castbar and single timer addon.
 * <a id='gogomount'></a>**[GoGoMount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GoGoMount-5.4.15.zip>)** - One-key solution for mounting/dismounting, supports spells, shapeshifting
 * <a id='grail'></a>**[Grail](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Grail-065.zip>)** - Knows about quests
 * <a id='greenwall'></a>**[Greenwall](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GreenWall-v1.4.1.zip>)** - allows multiple guilds to share a common guild chat and officer chat. It is designed to be a turn-key system that requires your guild members to do nothing more than install the add-on to participate.
