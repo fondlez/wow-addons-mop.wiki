@@ -684,7 +684,7 @@
 * <a id='mapster'></a>**[Mapster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Mapster_5.4.8.zip>)** - Simple Map Mod
 * <a id='masque'></a>**[Masque](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Masque-5.4.396.zip>)** - A dynamic button skinning add-on.
 * <a id='mature-uag-is0v'></a>**[MatureLanguageFilterOFF](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/maturelanguagefilteroff-4.3.0.7-mop.zip>)** - Turn the filter off and KEEP it off because it keeps getting turned on, even in-game sometimes.
-* <a id='mikscr-ngb-pdpb'></a>**[MikScrollingBattleText](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MikScrollingBattleText-5.7.131.zip>)** - Scrolls battle information around the character model.
+* <a id='mikscr-ngb-pdpb'></a>**[MikScrollingBattleText](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MikScrollingBattleText-5.7.131.zip>)** - Scrolls battle information around the character model. **[BUG]** contains a font saving bug, if you change fonts. Alternative addons: Parrot, sct, xCT+.
 * <a id='min-arch'></a>**[Minimal Archaeology](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MinimalArchaeology-v5.4.0.zip>)** - Archaeology UI replacement, Archaeology History and more... 
 * <a id='minimalist'></a>**[Minimalist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Minimalist-r125.zip>)** - A Collection of Automations and Interface Tweaks.
 * <a id='mbf'></a>**[Minimap Button Frame](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MinimapButtonFrame_3_1_10c.zip>)** - Collects the minimap buttons and puts them into a moveable frame.
