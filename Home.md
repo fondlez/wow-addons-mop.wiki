@@ -677,7 +677,7 @@
 
 * <a id='macrot-it-3xwd'></a>**[MacroToolkit](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MacroToolkit-v5.4.0.4.zip>)** - Enhanced macro frame with additional tools
 * <a id='magenuggets'></a>**[Mage Nuggets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MageNuggets-3.42.zip>)** - Mage Nuggets is a mage utility with many useful nuggets to make the lives of mages easier.
-* <a id='magicrunes'></a>**[Magic Runes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MagicRunes-r97.zip>)** - Deathknight Rune Display.
+* <a id='magicrunes'></a>**[Magic Runes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MagicRunes-1.0.195.zip>)** - Deathknight Rune Display.
 * <a id='magicm-r-17ev'></a>**[MagicMarker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MagicMarker-1.0.193.zip>)** - Automated smart raid marking to speed up trash clearing in instance runs
 * <a id='mailminder'></a>**[MailMinder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MailMinder-5.2.0-1.0-1-ge953615.zip>)** - Records mail when visiting the mailbox to make keeping track of mail and expiration dates easy.
 * <a id='mapofscars'></a>**[MapOfScars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MapOfScars-1.2.zip>)** - SkyCompass
