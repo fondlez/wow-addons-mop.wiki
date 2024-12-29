@@ -465,7 +465,7 @@
 ### <a name="a"></a>A <a href="#toc" class="goToc">⇧</a>
 
 * <a id='acc-clas'></a>**[Accountant Classic](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Accountant_Classic-v2.5.20.zip)** - basic tool to track your monetary incoming and outgoings within WoW. It logs per-session and running totals of how much money you have spent and earned from vendors / loot / quests etc...
-* <a id='acheron'></a>**[Acheron](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Acheron-r105.zip)** - death reports.
+* <a id='acheron'></a>**[Acheron](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Acheron-v2.0.1.zip)** - death reports.
 * <a id='ach-rem'></a>**[Achievements Reminder](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AchievementsReminder5.421.zip)** - Shows list of achieves that are avaible in a zone and tactics for them
 * <a id='ackis'></a>**[Ackis Recipe List](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AckisRecipeList-3.0.5.zip)** - scan your trade skills and provide information on how to obtain recipes.
 * <a id='abs'></a>**[Action Bar Saver](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ActionBarSaver-v2.3.2.zip)** - allows you to setup different profiles for your action bars. Mainly this is for hybrid classes that want to be able to respec without spending 10-20 minutes setting their action bars up. All you do is type `/abs save <name>` and it'll save the location of all your spells, macros and items.
