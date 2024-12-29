@@ -842,7 +842,7 @@
 
 ### <a name="v"></a>V <a href="#toc" class="goToc">⇧</a>
 
-* <a id='vexpower'></a>**[Vex Power](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/v/vexpower-r152.zip>)** - shows every powertype as an energybar. It also shows ComboPoints or similar important and trackable class/spec specific alternative-power and buffs.
+* <a id='vexpower'></a>**[Vex Power](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/v/vexpower-v1.12.7.zip>)** - shows every powertype as an energybar. It also shows ComboPoints or similar important and trackable class/spec specific alternative-power and buffs.
 * <a id='vuhdo'></a>**[VuhDo](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/v/VuhDo_3.53.zip>)** - Raid Frames providing click-heal functionality, buff and debuff control, main tank management and much more
 
 ### <a name="w"></a>W <a href="#toc" class="goToc">⇧</a>
