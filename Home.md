@@ -379,6 +379,7 @@
 * [ShadowedUnitFrames](#shadow-itf-upky)
 * [SpartanUI](#spartanui) - whole user interface
 * [Stuf Unit Frames](#stuf)
+* [Target Class Icon](#target-cla-ico)
 * [UnitFramesImproved](#unitfr-imp-ne3z)
 * [XPerl](#xperl)
 
@@ -822,6 +823,7 @@
 
 * <a id='tab-add'></a>**[Tabard Addict](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TabardAddict-2.21.zip>)** - Shows which tabards you have equipped on your way to meeting the various tabard collection achievements.
 * <a id='targetcharms'></a>**[Target Charms](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TargetCharms.zip>)** - places a floating frame for easy and quick access to assigning charms/raid icons to targets.
+* <a id='target-cla-ico'></a>**[Target Class Icon](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TargetClassIcon-5.4-1.1.zip>)** - Adds class, spec, creature type and faction info to the target frame.
 * <a id='tellmewhen'></a>**[TellMeWhen](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TellMeWhen-7.0.2.zip>)** - Provides visual, auditory, and textual notifications about cooldowns, buffs, and pretty much every other element of combat.
 * <a id='tidyplates'></a>**[TidyPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_6_13_4.zip>)** - enhances World of Warcraft's nameplates.
 * <a id='tidypl-cle-9w1p'></a>**[TidyPlates_CleanPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_CleanPlates_v1.9g.zip>)** - Requires Tidy Plates! Clean Plates theme by Syronius.
