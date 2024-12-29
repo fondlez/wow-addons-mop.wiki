@@ -726,7 +726,7 @@
 * <a id='ouf-lan-vrre'></a>**[oUF_Lanerra](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oUF_Lanerra-1.5.4.zip>)** - oUF layout by Lanerra
 * <a id='ouf-p3lim'></a>**[oUF_P3lim](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oUF_P3lim-50400.20-Release.zip>)** - Minimalistic layout
 * <a id='outfitter'></a>**[Outfitter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Outfitter_5.9.1.zip>)** - Clothing and weapon management and automated equipment changes.
-* <a id='ovale'></a>**[Ovale](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Ovale-5.4.3.zip>)** - Show the icon of the next spell to cast
+* <a id='ovale'></a>**[Ovale](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Ovale-5.4.34.zip>)** - Show the icon of the next spell to cast
 * <a id='overac-er-mesh'></a>**[Overachiever](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Overachiever-v0.73.zip>)** - Tools and tweaks to make the lives of players seeking Achievements a little bit easier.
 
 ### <a name="p"></a>P <a href="#toc" class="goToc">⇧</a>
