@@ -735,7 +735,7 @@
 * <a id='pet-tra-car'></a>**[PetTracker Carbonite](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetTracker_Carbonite_5.4.1.zip>)** - Requires PetTracker and Carbonite! Displays PetTracker data on Carbonite.
 * <a id='phanxbuffs'></a>**[PhanxBuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PhanxBuffs-5.4.8.161.zip>)** - Basic replacement for the player buff and debuff frames.
 * <a id='phoeni-le-eb1b'></a>**[PhoenixStyle](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PhoenixStyle5.431.zip>)** - famous WoW addon that tracks many fails, and other useful and interesting information on boss fights and has some interesting thing for raid leaders
-* <a id='pitbull4'></a>**[PitBull4](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PitBull4-v4.0.0-beta51.zip>)** - Dog-themed unit frames. Woof. Arf. Yip.
+* <a id='pitbull4'></a>**[PitBull4](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PitBull4-v4.0.0-beta48.zip>)** - Dog-themed unit frames. Woof. Arf. Yip.
 * <a id='platebuffs'></a>**[PlateBuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PlateBuffs-r228.zip>)** - Show buffs and debuffs on nameplates. Should work with most nameplates, including default Wow nameplates. FanUpd by Alea. 
 * <a id='pnameplates'></a>**[pNameplates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/pNameplates-v3.1.4.zip>)** - Lightweight Nameplate addon 
 * <a id='poisoner'></a>**[Poisoner](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Poisoner-5.4_rev510.zip>)** - Poison application helper for rogues. 
