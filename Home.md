@@ -61,6 +61,7 @@
 * [Bagsync](#bagsync)
 * [BankItems](#bankitems)
 * [BankStack](#bankstack)
+* [Baud Manifest](#baud-man)
 * [BuyEmAll](#buyemall)
 * [DropTheCheapestThing](#dropth-ape-u7xu)
 * [engbags](#engbags)
@@ -530,6 +531,7 @@
 * <a id='bat-pet-bre'></a>**[Battle Pet BreedID](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlePetBreedID_v1.1.1b.zip>)** - Battle Pet BreedID displays the BreedID of pets in your journal, in battle, in chat links, and in AH tooltips.
 * <a id='bat-pet-cou'></a>**[BattlePetCount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlePetCount-1.7.4.zip>)** - Indicate how many and what quality battle pets you have. 
 * <a id='bat-tar'></a>**[BattlegroundTargets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlegroundTargets-r218.zip>)** - Shows all battleground enemies. A simple 'Enemy Unit Frame' for battlegrounds.
+* <a id='baud-man'></a>**[Baud Manifest](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BaudManifest-1.8.6.zip>)** - browse your inventory as a list, instead of the standard bag layout. Categories can be created to organize the list, allowing you to place items as well as other categories within them. You can also view manifests of other characters
 * <a id='bazooka'></a>**[Bazooka](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bazooka-r261.zip>)** - Data Broker Display similar to FuBar
 * <a id='betterexp'></a>**[BetterEXP](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BetterEXP.zip>)** - Advanced EXP bar - Was Maintained by Ture of Sister's of Elune, Updated for Cataclysm and MoP by Joelan of Terokkar
 * <a id='big-man'></a>**[BigDebuffs (ManneN1 backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BigDebuffs-MoP-main.zip>)** - Increases the debuff size of crowd control effects on the Blizzard raid frames
