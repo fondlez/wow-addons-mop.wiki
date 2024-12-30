@@ -33,6 +33,11 @@
 * [Masque](#masque)
 * [Masque Skins](#masque-skins) ${\textsf{\color{green}[external]}}$
 * [MistrasDiabloOrbs](#mistra-blo-q4bo)
+* [SharedMedia](#sharedmedia)
+* [SharedMedia Additional Fonts](#shared-fon)
+* [SharedMedia Additional Sounds](#shared-sou)
+* [SharedMedia No Asian Fonts](#shared-noa-fon)
+* [SharedMedia ClassicalFonts](#shared-cla-fon)
 * [Skinner](#skinner)
 * [SunnArt](#sunnart)
 
@@ -796,6 +801,11 @@
 * <a id='shadow-itf-upky'></a>**[ShadowedUnitFrames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShadowedUnitFrames-v4.0.1.zip>)** - Now with 300% more shadows than the leading competitors
 * <a id='shamanfriend'></a>**[Shaman Friend](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShamanFriend-r75.zip>)** - Windfury Counter and Helper for Elemental Shields, Weapon Enchants, Purge, Grounding Totem, Lightning Overload etc. 
 * <a id='shaoff-ssi-z5ps'></a>**[ShaOfFearAssist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShaOfFearAssist-1.25.zip>)** - Assistance to the dance during Dread Spray
+* <a id='sharedmedia'></a>**[SharedMedia](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SharedMedia-r184.zip>)** - Inserts media(fonts, bars, borders, etc) into LibSharedMedia's storage. They can then be selected by any addon that supports the LibSharedMedia library, a lot of them do.
+* <a id='shared-fon'></a>**[SharedMedia Additional Fonts](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SharedMediaAdditionalFonts-1.0.16.zip>)** - Inserts 26 additional fonts into LibSharedMedia's storage.
+* <a id='shared-sou'></a>**[SharedMedia Additional Sounds](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SharedMediaAdditionalSounds-r7.zip>)** - Registers 26 additional sounds into LibSharedMedia's storage.
+* <a id='shared-noa-fon'></a>**[SharedMedia No Asian Fonts](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SharedMediaNoAsianFonts-v5.zip>)** - Removes the Chinese and Korean versions of default game fonts from SharedMedia in Western and Russian game clients.
+* <a id='shared-cla-fon'></a>**[SharedMedia ClassicalFonts](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SharedMedia_ClassicalFonts-Release_1.0.5.zip>)** - Inserts 15 additional fonts into LibSharedMedia's storage.
 * <a id='shieldmaid'></a>**[Shield Maid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShieldMaid.zip>)** - A tracker for Shield Block and Shield Barrier.
 * <a id='shieldsup'></a>**[ShieldsUp](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShieldsUp-5.4.8.186.zip>)** - Text-based shaman shield monitor.
 * <a id='sas'></a>**[Simple Action Sets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SimpleActionSets.zip>)** - Allows all existing actions to be saved to a set which can be changed to later.
