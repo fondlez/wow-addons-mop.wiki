@@ -271,7 +271,6 @@
 * [_NPCScan](#npcscan)
 * [_NPCScan.Overlay](#npcsca-ove-fwxw)
 * [RareCoordinator](#rare-coord)
-* [RareScanner](#rare-scan)
 * [RareSpawnOverlay](#raresp-ver-z6tq)
 * [Routes](#routes)
 * [SexyMap](#sexymap)
@@ -769,7 +768,6 @@
 * <a id='ranged-ay-gd2z'></a>**[RangeDisplay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RangeDisplay-r359.zip>)** - Estimated range display. Type /rangedisplay for config
 * <a id='raidroll'></a>**[Raid Roll](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RaidRoll_4.7.12.zip>)** - An addon that can be used to perform Raid Rolls
 * <a id='rare-coord'></a>**[RareCoordinator](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RareCoordinator-v5.4.8-1.zip>)** - Syncs the rare mob kill timers on the Timeless Isle across the realm
-* <a id='rare-scan'></a>**[RareScanner](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RareScanner_RC1.0.zip>)** - group of tools to help you track rare NPCs, treasures and events while you play. 
 * <a id='raresp-ver-z6tq'></a>**[RareSpawnOverlay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RareSpawnOverlay5.2.zip>)** - World Map Overlay for rare NPC's
 * <a id='rarity'></a>**[Rarity](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Rarity-r250-release.zip>)** - Tracks rare drops, including companions and mounts
 * <a id='rating-er-4cde'></a>**[RatingBuster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RatingBuster-r398.zip>)** - Item stat breakdown, analysis and comparison
