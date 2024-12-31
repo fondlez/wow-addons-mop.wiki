@@ -525,7 +525,7 @@
 * <a id='bpt'></a>**[Balance Power Tracker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BalancePowerTracker_v1.3.5_.zip>)** - Tracker for Eclipse energy and energy predictions.
 * <a id='bankitems'></a>**[BankItems](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BankItems-v50400.zip>)** - View bank, inventory, mail, equipped and guild bank contents from any character anywhere!
 * <a id='bankstack'></a>**[BankStack](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BankStack-v33.zip>)** - From bags we came, to bank we return
-* <a id='bartender4'></a>**[Bartender4](<https://github.com/fondlez/wow-addons-mop/blob/main/addons/b/Bartender4-4.5.13.2.zip>)** - Simple and Advanced combined - Bartender4 ActionBar AddOn
+* <a id='bartender4'></a>**[Bartender4](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bartender4-4.5.13.2.zip>)** - Simple and Advanced combined - Bartender4 ActionBar AddOn
 * <a id='basicc-ods-989a'></a>**[BasicChatMods](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BasicChatMods-v7.47.zip>)** - Basic Chat Mods!
 * <a id='bat-pet-bre'></a>**[Battle Pet BreedID](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlePetBreedID_v1.1.1b.zip>)** - Battle Pet BreedID displays the BreedID of pets in your journal, in battle, in chat links, and in AH tooltips.
 * <a id='bat-pet-cou'></a>**[BattlePetCount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlePetCount-1.7.4.zip>)** - Indicate how many and what quality battle pets you have. 
@@ -621,8 +621,8 @@
 ### <a name="g"></a>G <a href="#toc" class="goToc">⇧</a>
 
 * <a id='gatherer'></a>**[Gatherer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gatherer-4.4.1.zip>)** - Gatherer is an addon that allows you to remember your gathering locations and view them on either or all of your main map, your minimap, or in an onscreen display HUD. It also allows you to share your finds with your guild, raid or your friends.
-* <a id='gather-2-tio6'></a>**[GatherMate2](<https://github.com/fondlez/wow-addons-mop/blob/main/addons/g/GatherMate2-1.27.zip>)** - Collects Herbs, Mines, Gas Clouds, Archaeology, Treasure and Fishing locations and adds them to the worldmap and minimap
-* <a id='gather-dat'></a>**[GatherMate2 Data](<https://github.com/fondlez/wow-addons-mop/blob/main/addons/g/GatherMate2_Data-v23.2.zip>)** - Requires GatherMate2! Database for gathering locations
+* <a id='gather-2-tio6'></a>**[GatherMate2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherMate2-1.27.zip>)** - Collects Herbs, Mines, Gas Clouds, Archaeology, Treasure and Fishing locations and adds them to the worldmap and minimap
+* <a id='gather-dat'></a>**[GatherMate2 Data](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherMate2_Data-v23.2.zip>)** - Requires GatherMate2! Database for gathering locations
 * <a id='gathernow'></a>**[GatherNow](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherNow-r60.zip>)** - Give logical progression of Mining, Herbalism & Skinning
 * <a id='gemhelper'></a>**[GemHelper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GemHelper-5.4.2.zip>)** - Search, filter and craft gems in the game!
 * <a id='genie'></a>**[Genie](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Genie-4.3.zip>)** - Genie helps you organize your bags, bank and/or guildbank
@@ -797,7 +797,7 @@
 * <a id='sct'></a>**[sct](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/sct-v6.65.zip>)** - Adds Scrolling Combat Text above your character
 * <a id='selljunk'></a>**[SellJunk](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SellJunk-3.0.10.zip>)** - Sells all junk in your inventory at once.
 * <a id='sexymap'></a>**[SexyMap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SexyMap-v2.4.15.zip>)** - Spice up your minimap with some sexy options.
-* <a id='sexyre-tio-o0dw'></a>**[SexyReputation](<https://github.com/fondlez/wow-addons-mop/blob/main/addons/s/SexyReputation-r36.zip>)** - A fancy LDB reputation display, show faction reputation and reputation change history
+* <a id='sexyre-tio-o0dw'></a>**[SexyReputation](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SexyReputation-r36.zip>)** - A fancy LDB reputation display, show faction reputation and reputation change history
 * <a id='shadow-itf-upky'></a>**[ShadowedUnitFrames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShadowedUnitFrames-v4.0.1.zip>)** - Now with 300% more shadows than the leading competitors
 * <a id='shamanfriend'></a>**[Shaman Friend](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShamanFriend-r75.zip>)** - Windfury Counter and Helper for Elemental Shields, Weapon Enchants, Purge, Grounding Totem, Lightning Overload etc. 
 * <a id='shaoff-ssi-z5ps'></a>**[ShaOfFearAssist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShaOfFearAssist-1.25.zip>)** - Assistance to the dance during Dread Spray
