@@ -199,6 +199,7 @@
 ### <a name="development-tools"></a>Development Tools <a href="#toc" class="goToc">⇧</a>
 * [BugSack](#bugsack)
 * [!BugGrabber](#buggrabber)
+* [LibSharedMedia-3.0](#lib-shared-med)
 * [Spew](#spew)
 
 ### <a name="gear"></a>Gear <a href="#toc" class="goToc">⇧</a>
@@ -676,6 +677,7 @@
 * <a id='larger-oic-nds9'></a>**[LargerMacroIconSelection](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LargerMacroIconSelection-v1.0.2.zip>)** - Shows you a much bigger macro icon selection frame instead of the standard 5x4 one
 * <a id='leatri-plu-5rdh'></a>**[Leatrix_Plus](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LeatrixPlus_5.4.8.zip>)** - quality of life improvements to enhance the default user interface
 * <a id='lfradvanced'></a>**[LFR Advanced](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LFRAdvanced-r20141009234536.zip>)** - Adds intormation tooltips into LFR browser
+* <a id='lib-shared-med'></a>**[LibSharedMedia-3.0](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LibSharedMedia-3.0-r87.zip>)** - library for shared handling of media data (fonts, sounds, textures, ...) between addons. Usually not required except by addon authors.
 * <a id='lightheaded'></a>**[LightHeaded](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LightHeaded-364.zip>)** - Allows you to view WoWHead comments for quests in-game
 * <a id='littlewigs'></a>**[LittleWigs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bigwigs-r12023-release-tauriwigs.zip>)** - Boss warnings for 5-man dungeons & scenarios. Depends on addon BigWigs (linked)
 * <a id='loremaster'></a>**[Loremaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Loremaster-002.zip>)** - Identifies quests for the Loremaster achievements that haven't yet been completed and helps you find them
