@@ -234,6 +234,7 @@
 * [SafeQueue](#safequeue)
 
 ### <a name="loot"></a>Loot <a href="#toc" class="goToc">⇧</a>
+* [Bonus Roll Preview](#bonus-rol-pre)
 * [EPGP Lootmaster](#epgp-loot)
 * [GrindLoot](#grindloot)
 * [HotLoot](#hotloot)
@@ -554,6 +555,7 @@
 * <a id='bit-spe-war'></a>**[Bitten's SpellFlash: Warrior](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Warrior-50400.2.3.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash 1) a maximum dps rotation, or 2) a maximum survivability tanking rotation.
 * <a id='blizzmove'></a>**[BlizzMove](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BlizzMove-v1.3.2.zip>)** - Move those blizzard windows
 * <a id='bloodh-2-2e0h'></a>**[Bloodhound2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/bloodhound2-r21.zip>)** - An herb and ore gathering add-on with a focus on ease-of-use.
+* <a id='bonus-rol-pre'></a>**[BonusRollPreview](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BonusRollPreview-50400.20-Release-.zip>)** - allows you to see at a glance what the possible yields from a bonus roll would be. When the bonus roll window shows up, press the arrow button to show a quick preview of items. You can also change your spec priority right from the window, see the button in the top left corner.
 * <a id='broker-eve-qdgy'></a>**[Broker_Everything](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Broker_Everything_v5.4.3.final2.zip>)** - Broker plugins for: zone text, durability, calendar, tracking, bags, xp, dualspec, gold, clock, curency, location, fps, latency, memory usage, nameplates, guild and friends. You know, the bare essentials.
 * <a id='bugsack'></a>**[BugSack](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BugSack-r278-release.zip>)** - Toss those bugs inna sack.
 * <a id='buttonbin'></a>**[ButtonBin](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/ButtonBin-r86.zip>)** - A bin for all your LibDataBroker buttons
