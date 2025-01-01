@@ -127,7 +127,6 @@
 * [CoolLine](#coolline)
 * [Dandruff xCT+](#xct-)
 * [DeathNote](#deathnote)
-* [Decursive](#decursive)
 * [Doom_CooldownPulse](#doom-coo-2ddv)
 * [Ellipsis](#ellipsis)
 * [ErrorFilter](#errorf-r-sbqn)
@@ -221,6 +220,7 @@
 
 ### <a name="healer"></a>Healer <a href="#toc" class="goToc">⇧</a>
 * [Clique](#clique)
+* [Decursive](#decursive)
 * [Grid2](#grid2)
 * [HealBot](#healbot)
 * [Healium](#healium)
