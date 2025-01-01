@@ -75,6 +75,7 @@
 * [Scrap Cleaner](#scrap-cleaner)
 * [SellJunk](#selljunk)
 * [SushiSort](#sushisort)
+* [Trashcan](#trashcan)
 
 ### <a name="boss-encounters-and-raids"></a>Boss Encounters and Raids <a href="#toc" class="goToc">⇧</a>
 * [Ailo](#ailo)
@@ -849,6 +850,7 @@
 * <a id='totemt-s-y9qi'></a>**[TotemTimers](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TotemTimers-11.0.18.zip>)** - Show timers for totems and shaman spells (duration, cooldown).
 * <a id='trades-kil-inf'></a>**[TradeSkillInfo](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TradeSkillInfo-r664.zip>)** - gives you all the information that you need about tradeskills, including the ones that your character cannot craft.
 * <a id='trades-mas-ke78'></a>**[TradeSkillMaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TSM.MoP-v2.8.zip>)** - an addon designed to help both casual gold makers as well as experienced goblins streamline their gold-making processes. TSM's features include everything from improving the native crafting and auctioning experiences to helping you gather needed materials and sniping that low-hanging auction house fruit!
+* <a id='trashcan'></a>**[Trashcan](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/Trashcan-5.4.03.zip>)** - Trashcan keeps space free in your inventory by selling low value gray items or destroying them if you do not visit a vendor and are running out of space.
 * <a id='trinke-u-7lbv'></a>**[TrinketMenu](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TrinketMenu 5.0.2.zip>)** - AddOn to manage trinkets.
 * <a id='turnin'></a>**[Turn In](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TurnIn-2.1.4.zip>)** - Automates the selection of quest and gossip options.
 
