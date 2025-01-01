@@ -233,6 +233,7 @@
 
 ### <a name="loot"></a>Loot <a href="#toc" class="goToc">⇧</a>
 * [EPGP Lootmaster](#epgp-loot)
+* [GrindLoot](#grindloot)
 * [HotLoot](#hotloot)
 * [Raid Roll](#raidroll)
 * [RCLootCouncil](#rclootcouncil)
@@ -635,6 +636,7 @@
 * <a id='grail'></a>**[Grail](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Grail-065.zip>)** - Knows about quests
 * <a id='greenwall'></a>**[Greenwall](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GreenWall-v1.4.1.zip>)** - allows multiple guilds to share a common guild chat and officer chat. It is designed to be a turn-key system that requires your guild members to do nothing more than install the add-on to participate.
 * <a id='grid2'></a>**[Grid2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Grid2-r720.zip>)** - A modular, lightweight and screen-estate saving grid of party/raid unit frames
+* <a id='grindloot'></a>**[GrindLoot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GrindLoot-0912.zip>)** - This was intended as a quick way to loot cloth from mobs. It ended up autolooting quest items, money and green (or better) items.
 * <a id='grypho-mov-ncyl'></a>**[GryphonsRemover](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GryphonsRemover-v5.4-r13.zip>)** - Simply removes the Gryphons from your Buttonbar
 * <a id='gtfo'></a>**[GTFO](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GTFO-4.34.1.zip>)** - GTFO, you're dying!
 
