@@ -330,6 +330,7 @@
 * [sArena](#sarena)
 * [SaySapped](#saysapped)
 * [Spy](#spy)
+* [Vanas KoS](#vanas-kos)
 
 ### <a name="quality-of-life-qol"></a>Quality of Life (QoL) <a href="#toc" class="goToc">⇧</a>
 * [Bazooka](#bazooka)
@@ -860,6 +861,7 @@
 
 ### <a name="v"></a>V <a href="#toc" class="goToc">⇧</a>
 
+* <a id='vanas-kos'></a>**[Vanas KoS](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/v/VanasKoS-4.45.zip>)** - Kill-on-Sight notifier, that uses every possibility, to detect nearby KoS targets, and notifies the user in different ways. Additionally it records PvP-Stats in outdoor PvP and shows these in the tooltip (configurable). 
 * <a id='vexpower'></a>**[Vex Power](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/v/vexpower-v1.17.zip>)** - shows every powertype as an energybar. It also shows ComboPoints or similar important and trackable class/spec specific alternative-power and buffs.
 * <a id='vuhdo'></a>**[VuhDo](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/v/VuhDo_3.53.zip>)** - Raid Frames providing click-heal functionality, buff and debuff control, main tank management and much more
 
