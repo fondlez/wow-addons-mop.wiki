@@ -303,6 +303,7 @@
 ### <a name="professions-or-tradeskill"></a>Professions or Tradeskill <a href="#toc" class="goToc">⇧</a>
 * [Ackis Recipe List](#ackis)
 * [Advanced Trade Skill Window](#atsw)
+* [Archaeology Helper](#archae-hel)
 * [Archy](#archy)
 * [Bloodhound2](#bloodh-2-2e0h)
 * [FarmHud](#farmhud)
@@ -497,6 +498,7 @@
 * <a id='analyst'></a>**[Analyst](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Analyst-1.2.1.zip)** - collects, analyzes and presents information about the in-game economy.
 * <a id='annou-int'></a>**[Announce Interrupts](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AnnounceInterrupts-v1.4.zip)** -  announces in chat when you interrupt a spell. It is lightweight and fully configurable.
 * <a id='angry-assignments'></a>**[Angry Assignments](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AngryAssignments-v1.4.zip)** - store and share assignments for different raid bosses.
+* <a id='archae-hel'></a>**[Archaeology Helper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Arh-1.3.0.zip>)** - accelerates your surveying by providing triangulation on a Heads-Up Display (HUD)
 * <a id='archy'></a>**[Archy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Archy-1.8.44.zip>)** - Archaeology Assistant.
 * <a id='ark'></a>**[ArkInventory](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ArkInventory-3.03.36.zip)** - bag addon showing items from all characters.
 * <a id='armory'></a>**[Armory](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Armory-v11.2.1.zip)** - Provides an overview of equipment, stats, inventory, professions, quests, spells and more for all your characters
