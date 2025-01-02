@@ -22,6 +22,9 @@
 * [Dominos](#dominos)
 * [ExtraBar](#extrabar)
 * [OPie](#opie)
+* [Profiles: Action bars](#profil-act-bar)
+* [Profiles: Keyboard binds](#profil-key-bin)
+* [Profiles: Macros](#profil-mac)
 * [Simple Action Sets](#sas)
 
 ### <a name="addons-management"></a>Addons Management <a href="#toc" class="goToc">⇧</a>
@@ -768,6 +771,9 @@
 * <a id='prat-3-0'></a>**[Prat-3.0](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Prat-3.0-r935.zip>)** - A framework for chat ehancement modules.
 * <a id='plg'></a>**[Professions Leveling Guide](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PLG_v5.4.8.1.zip>)** - an in-game, load on demand guide to help you level your professions faster.
 * <a id='profes-sva-gjao'></a>**[ProfessionsVault](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/ProfessionsVault-7.1.9.zip>)** - Simple and super light-weight tracking of profession links for all your alts.
+* <a id='profil-act-bar'></a>**[Profiles: Action bars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/ProfilesActionBars-v1.8.1.50400.zip>)** - Create profiles for action bars
+* <a id='profil-key-bin'></a>**[Profiles: Keyboard binds](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/ProfilesKeyboardbinds-v1.9.3.50400_Beta.zip>)** - Create specialization keybind profiles (e.g. One profile for Restoration, one profile for Balance etc)
+* <a id='profil-mac'></a>**[Profiles: Macros](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/ProfilesMacros-v2.4.1.50400_Beta.zip>)** - Create profiles for macros (DRUID Heal, DRUID heal pvp, DRUID tank, DRUID dps, DRUID tank dps). Get more than the 138 allowed macros!
 
 ### <a name="q"></a>Q <a href="#toc" class="goToc">⇧</a>
 
