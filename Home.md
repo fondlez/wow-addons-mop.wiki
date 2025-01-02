@@ -388,6 +388,7 @@
 ### <a name="unit-frames"></a>Unit Frames <a href="#toc" class="goToc">⇧</a>
 * [CompactRaid](#compac-d-pt0i)
 * [ElvUI](#elvui) ${\textsf{\color{green}[external]}}$ - whole user interface
+* [GhettoFrames](#ghettoframes)
 * [oUF](#ouf)
 * [oUF_Lanerra](#ouf-lan-vrre)
 * [oUF_P3lim](#ouf-p3lim)
@@ -640,6 +641,7 @@
 * <a id='gather-2-tio6'></a>**[GatherMate2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherMate2-1.27.zip>)** - Collects Herbs, Mines, Gas Clouds, Archaeology, Treasure and Fishing locations and adds them to the worldmap and minimap
 * <a id='gather-dat'></a>**[GatherMate2 Data](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherMate2_Data-v23.2.zip>)** - Requires GatherMate2! Database for gathering locations
 * <a id='gathernow'></a>**[GatherNow](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherNow-r60.zip>)** - Give logical progression of Mining, Herbalism & Skinning
+* <a id='ghettoframes'></a>**[GhettoFrames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GhettoFrames-2014-07-18.zip>)** - UnitFrames based on the standard blizzard frames. 
 * <a id='gemhelper'></a>**[GemHelper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GemHelper-5.4.2.zip>)** - Search, filter and craft gems in the game!
 * <a id='genie'></a>**[Genie](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Genie-4.3.zip>)** - Genie helps you organize your bags, bank and/or guildbank
 * <a id='gladia-oss-pw0m'></a>**[GladiatorlosSA](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GladiatorlosSA-2.0.5b.zip>)** - PVP Spell Sound Alert
