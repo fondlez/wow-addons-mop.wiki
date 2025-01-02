@@ -81,6 +81,7 @@
 * [Ailo](#ailo)
 * [Angry Assignments](#angry-assignments)
 * [BigWigs](#bigwigs)
+* [BossesKilled](#bosses-kil)
 * [DreadSprayVR](#dreads-vr-j8sy)
 * [DXE](#dxe)
 * [ExRT](#exrt)
@@ -559,6 +560,7 @@
 * <a id='blizzmove'></a>**[BlizzMove](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BlizzMove-v1.3.2.zip>)** - Move those blizzard windows
 * <a id='bloodh-2-2e0h'></a>**[Bloodhound2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/bloodhound2-r21.zip>)** - An herb and ore gathering add-on with a focus on ease-of-use.
 * <a id='bonus-rol-pre'></a>**[BonusRollPreview](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BonusRollPreview-50400.20-Release-.zip>)** - allows you to see at a glance what the possible yields from a bonus roll would be. When the bonus roll window shows up, press the arrow button to show a quick preview of items. You can also change your spec priority right from the window, see the button in the top left corner.
+* <a id='bosses-kil'></a>**[BossesKilled](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/bosseskilled-v1.3.3.zip>)** - Creates a row of buttons showing you how many bosses you've cleared in each LFR wing, and the buttons light up if you're currently queueing for the corresponding raid.
 * <a id='broker-eve-qdgy'></a>**[Broker_Everything](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Broker_Everything_v5.4.3.final2.zip>)** - Broker plugins for: zone text, durability, calendar, tracking, bags, xp, dualspec, gold, clock, curency, location, fps, latency, memory usage, nameplates, guild and friends. You know, the bare essentials.
 * <a id='bugsack'></a>**[BugSack](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BugSack-r278-release.zip>)** - Toss those bugs inna sack.
 * <a id='buttonbin'></a>**[ButtonBin](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/ButtonBin-r86.zip>)** - A bin for all your LibDataBroker buttons
