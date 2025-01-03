@@ -146,6 +146,7 @@
 * [GTFO](#gtfo)
 * [IceHUD](#icehud)
 * [Killshot](#killshot)
+* [LittleBuddha](#littlebuddha)
 * [MagicMarker](#magicm-r-17ev)
 * [MikScrollingBattleText](#mikscr-ngb-pdpb) - contains font save bug. Alternative addons: Parrot, sct, xCT+
 * [NugComboBar](#nugcom-r-zkjy)
@@ -707,6 +708,7 @@
 * <a id='lfradvanced'></a>**[LFR Advanced](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LFRAdvanced-r20141009234536.zip>)** - Adds intormation tooltips into LFR browser
 * <a id='lib-shared-med'></a>**[LibSharedMedia-3.0](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LibSharedMedia-3.0-r87.zip>)** - library for shared handling of media data (fonts, sounds, textures, ...) between addons. Usually not required except by addon authors.
 * <a id='lightheaded'></a>**[LightHeaded](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LightHeaded-364.zip>)** - Allows you to view WoWHead comments for quests in-game
+* <a id='littlebuddha'></a>**[LittleBuddha](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LittleBuddha1-3-0.zip>)** - chat addon designed to do only one thing and do it well. It manages the flashing of the chat tabs when a new message is received. You can enable/disable tab flashing for a variety of channels. This comes in especially handy if you have multiple chat tabs to separate channels like I do. I have a tab called "Guild" just for guild chat and another called "Whispers" just for whispers and BattleNet chat. With flashing enabled I don't have to constantly check if something is typed. The tab will flash when I receive a message.
 * <a id='littlewigs'></a>**[LittleWigs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bigwigs-r12023-release-tauriwigs.zip>)** - Boss warnings for 5-man dungeons & scenarios. Depends on addon BigWigs (linked)
 * <a id='loremaster'></a>**[Loremaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Loremaster-002.zip>)** - Identifies quests for the Loremaster achievements that haven't yet been completed and helps you find them
 * <a id='loseco-l-onmj'></a>**[LoseControl](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LoseControl-5.41.zip>)** - Displays the duration of CC effects on your character
