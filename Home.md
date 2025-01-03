@@ -291,6 +291,7 @@
 * [TomTom](#tomtom)
 
 ### <a name="miscellaneous"></a>Miscellaneous <a href="#toc" class="goToc">⇧</a>
+* [BlizzBugsSuck](#blizz-bug-suc)
 * [BlizzMove](#blizzmove)
 * [ColorTools](#colortools)
 * [MoveAnything](#movean-ng-7ktq)
@@ -566,6 +567,7 @@
 * <a id='bit-spe-sha'></a>**[Bitten's SpellFlash: Shaman](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Shaman-50400.1.2.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash 1) a maximum dps rotation, or 2) more informative healing proc highlights.
 * <a id='bit-spe-wlk'></a>**[Bitten's SpellFlash: Warlock](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Warlock-50400.1.5.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash a maximum dps rotation.
 * <a id='bit-spe-war'></a>**[Bitten's SpellFlash: Warrior](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Warrior-50400.2.3.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash 1) a maximum dps rotation, or 2) a maximum survivability tanking rotation.
+* <a id='blizz-bug-suc'></a>**[BlizzBugsSuck](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/_BlizzBugsSuck-5.4.2.0.zip>)** - After every patch there are often a variety of bugs that crop up in the WoW UI. Many of them go largely unnoticed by users. AddOn authors have often made small addons to fix these problems. This addon intends to create a single installation for users that include whatever fixes the community can come up with for UI problems. As new issues and workarounds are discovered they will be added. As old issues get fixed they will be removed. Users benefit by having a single addon they can just keep updated to get the fixes. Blizzard benefits by having a single addon to look for our workarounds to their problems and hopefully things get fixed sooner.
 * <a id='blizzmove'></a>**[BlizzMove](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BlizzMove-v1.3.2.zip>)** - Move those blizzard windows
 * <a id='bloodh-2-2e0h'></a>**[Bloodhound2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/bloodhound2-r21.zip>)** - An herb and ore gathering add-on with a focus on ease-of-use.
 * <a id='bonus-rol-pre'></a>**[BonusRollPreview](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BonusRollPreview-50400.20-Release-.zip>)** - allows you to see at a glance what the possible yields from a bonus roll would be. When the bonus roll window shows up, press the arrow button to show a quick preview of items. You can also change your spec priority right from the window, see the button in the top left corner.
