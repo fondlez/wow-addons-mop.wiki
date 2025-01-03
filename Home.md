@@ -122,6 +122,7 @@
 * [Immature](#immature)
 * [MatureLanguageFilterOFF](#mature-uag-is0v)
 * [npc-silencer](#npc-sil-n88g)
+* [PhanxChat](#phanxchat)
 * [Prat-3.0](#prat-3-0)
 * [TradeForwarder](#trade-for)
 * [WIM](#wim)
@@ -766,6 +767,7 @@
 * <a id='pettracker'></a>**[PetTracker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetTracker_5.4.26.zip>)** - Tracking pets in and out of combat since 2012.
 * <a id='pet-tra-car'></a>**[PetTracker Carbonite](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetTracker_Carbonite_5.4.1.zip>)** - Requires PetTracker and Carbonite! Displays PetTracker data on Carbonite.
 * <a id='phanxbuffs'></a>**[PhanxBuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PhanxBuffs-5.4.8.161.zip>)** - Basic replacement for the player buff and debuff frames.
+* <a id='phanxchat'></a>**[PhanxChat](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PhanxChat-5.4.8.244.zip>)** - removes chat frame clutter and adds some functionality.
 * <a id='phoeni-le-eb1b'></a>**[PhoenixStyle](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PhoenixStyle5.431.zip>)** - famous WoW addon that tracks many fails, and other useful and interesting information on boss fights and has some interesting thing for raid leaders
 * <a id='pitbull4'></a>**[PitBull4](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PitBull4-v4.0.0-beta48.zip>)** - Dog-themed unit frames. Woof. Arf. Yip.
 * <a id='platebuffs'></a>**[PlateBuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PlateBuffs-r228.zip>)** - Show buffs and debuffs on nameplates. Should work with most nameplates, including default Wow nameplates. FanUpd by Alea. 
