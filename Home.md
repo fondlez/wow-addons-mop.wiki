@@ -293,6 +293,7 @@
 ### <a name="miscellaneous"></a>Miscellaneous <a href="#toc" class="goToc">⇧</a>
 * [BlizzBugsSuck](#blizz-bug-suc)
 * [BlizzMove](#blizzmove)
+* [CalendarKeyboardFixer](#calend-key-fix)
 * [ColorTools](#colortools)
 * [MoveAnything](#movean-ng-7ktq)
 * [StrataFix](#stratafix)
@@ -580,6 +581,7 @@
 
 ### <a name="c"></a>C <a href="#toc" class="goToc">⇧</a>
 
+* <a id='calend-key-fix'></a>**[CalendarKeyboardFixer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CalendarKeyboardFixer-1.1.4.zip>)** - Bug fix for the Blizzard calendar: prevents unexpected window closure while editing events
 * <a id='capping'></a>**[Capping](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Capping-5.4.003.zip>)** - Battleground timers and other goodies.
 * <a id='carbonite'></a>**[Carbonite (5106)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Carbonite-5106.zip>)** - **Get This Version!** a google style map replacement for world of World of Warcraft.
 * <a id='carbonite'></a>**[Carbonite BETA (542a)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CarboniteBETA-542a1.zip>)** - a google style map replacement for world of World of Warcraft.
