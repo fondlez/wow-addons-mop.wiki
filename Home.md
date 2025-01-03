@@ -338,6 +338,8 @@
 * [Capping](#capping)
 * [GladiatorlosSA](#gladia-oss-pw0m)
 * [Gladius](#gladius)
+* [GladiusEx](#gladius-ex)
+* [GladiusMoP](#gladius-mop)
 * [Healers-Have-To-Die](#healer-ve--zo72)
 * [Juked](#juked)
 * [LoseControl](#loseco-l-onmj)
@@ -656,6 +658,8 @@
 * <a id='genie'></a>**[Genie](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Genie-4.3.zip>)** - Genie helps you organize your bags, bank and/or guildbank
 * <a id='gladia-oss-pw0m'></a>**[GladiatorlosSA](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GladiatorlosSA-2.0.5b.zip>)** - PVP Spell Sound Alert
 * <a id='gladius'></a>**[Gladius](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gladius_3.3.6.zip>)** - Arena enemy unit frames.
+* <a id='gladius-ex'></a>**[GladiusEx](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GladiusEx-v0.33-beta.zip>)** - GladiusEx is an arena unit frames addon based on Gladius.
+* <a id='gladius-mop'></a>**[GladiusMoP](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GladiusMoP541.zip>)** - a Gladius replacement addon
 * <a id='global-rel-c1q1'></a>**[GlobalIgnoreList](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GlobalIgnoreList_6.0.4.zip>)** - Maintain an ignore list across all characters and optionally servers
 * <a id='gnomis-vaniron'></a>**[GnomishVendorShrinker (Vaniron backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GnomishVendorShrinker-5.0.1.15-backport-%5Bvaniron%5D.zip>)** - compact scrolling vendor frame (includes PvP currency)
 * <a id='gnomis-dor-cpk2'></a>**[GnomishVendorShrinker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GnomishVendorShrinker-6.0.0.16-Beta.zip>)** - Compact scrolling vendor frame
