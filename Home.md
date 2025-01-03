@@ -27,6 +27,7 @@
 * [Profiles: Macros](#profil-mac)
 * [Select](#select)
 * [Simple Action Sets](#sas)
+* [tullaRange](#tulla-ran)
 
 ### <a name="addons-management"></a>Addons Management <a href="#toc" class="goToc">⇧</a>
 * [Addon Control Panel](#addon-control-panel)
@@ -876,6 +877,7 @@
 * <a id='trades-mas-ke78'></a>**[TradeSkillMaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TSM.MoP-v2.8.zip>)** - an addon designed to help both casual gold makers as well as experienced goblins streamline their gold-making processes. TSM's features include everything from improving the native crafting and auctioning experiences to helping you gather needed materials and sniping that low-hanging auction house fruit!
 * <a id='trashcan'></a>**[Trashcan](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/Trashcan-5.4.03.zip>)** - Trashcan keeps space free in your inventory by selling low value gray items or destroying them if you do not visit a vendor and are running out of space.
 * <a id='trinke-u-7lbv'></a>**[TrinketMenu](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TrinketMenu 5.0.2.zip>)** - AddOn to manage trinkets.
+* <a id='tulla-ran'></a>**[tullaRange](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/tullaRange_5.4.0.zip>)** - allows the user to make action buttons change color completely under the following conditions: an action is out of range OR user is out of energy/mana/focus/etc. The color is configurable and the addon performs better than older alternative RedRange.
 * <a id='turnin'></a>**[Turn In](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TurnIn-2.1.4.zip>)** - Automates the selection of quest and gossip options.
 
 ### <a name="u"></a>U <a href="#toc" class="goToc">⇧</a>
