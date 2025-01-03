@@ -25,6 +25,7 @@
 * [Profiles: Action bars](#profil-act-bar)
 * [Profiles: Keyboard binds](#profil-key-bin)
 * [Profiles: Macros](#profil-mac)
+* [Select](#select)
 * [Simple Action Sets](#sas)
 
 ### <a name="addons-management"></a>Addons Management <a href="#toc" class="goToc">⇧</a>
@@ -817,6 +818,7 @@
 * <a id='scrap'></a>**[Scrap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Scrap_12.13.zip>)** - Sells all your junk at the merchant.
 * <a id='scrap-cleaner'></a>**[Scrap Cleaner](https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Scrap_Cleaner_9.zip)** - Deletes your cheapest Scrap when your bags get full, keeping them ready for more loot.
 * <a id='sct'></a>**[sct](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/sct-v6.65.zip>)** - Adds Scrolling Combat Text above your character
+* <a id='select'></a>**[Select](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Select_2_3_3_MoP.zip>)** - adds the /select macro command you can use instead of /use or /cast to use an item or spell among a list. Right-clicking your macro from the bars will pop out a menu where you can change the item or spell to use.
 * <a id='selljunk'></a>**[SellJunk](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SellJunk-3.0.10.zip>)** - Sells all junk in your inventory at once.
 * <a id='sexymap'></a>**[SexyMap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SexyMap-v2.4.15.zip>)** - Spice up your minimap with some sexy options.
 * <a id='shadow-itf-upky'></a>**[ShadowedUnitFrames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShadowedUnitFrames-v4.0.1.zip>)** - Now with 300% more shadows than the leading competitors
