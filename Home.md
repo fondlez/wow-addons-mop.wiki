@@ -169,6 +169,7 @@
 * [Battle Pet BreedID](#bat-pet-bre)
 * [BattlePetCount](#bat-pet-cou)
 * [CollectMe](#collectme)
+* [DailyTamerCheck](#daily-tam-che)
 * [GoGoMount](#gogomount)
 * [PetJournal Enhanced](#petjournal)
 * [PetTracker](#pettracker)
@@ -604,6 +605,7 @@
 
 ### <a name="d"></a>D <a href="#toc" class="goToc">⇧</a>
 
+* <a id='daily-tam-che'></a>**[DailyTamerCheck](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DailyTamerCheck.zip>)** - Tracks the completion of daily tamer quests. Type `/dtc` or `/dtcheck` to show the frame.
 * <a id='xct-'></a>**[Dandruff xCT+](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/dandruff-xCT_3.7.1_5.4.8_.zip>)** - An Add-On that enhances and out-performs the default Floating Combat Text!
 * <a id='deathnote'></a>**[DeathNote](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DeathNote-v1.8b.zip>)** - Death analysis tool
 * <a id='decursive'></a>**[Decursive](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Decursive-2.7.3.2.zip>)** - Afflictions display and cleaning for solo, group and raid with advanced filtering and priority system.
