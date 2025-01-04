@@ -119,6 +119,8 @@
 * [Chatter](#chatter)
 * [Elephant](#elephant)
 * [GlobalIgnoreList](#global-rel-c1q1)
+* [HoloFriends(continued)](#holofriends)
+* [IgnoreMore](#ignoremore)
 * [Immature](#immature)
 * [MatureLanguageFilterOFF](#mature-uag-is0v)
 * [npc-silencer](#npc-sil-n88g)
@@ -684,6 +686,7 @@
 * <a id='healer-ve--zo72'></a>**[Healers-Have-To-Die](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Healers-Have-To-Die-2.3-NamePlateHooker-fix.zip>)** - Spot those bloody healers instantly and help them accomplish their destiny! (PVP and PVE)
 * <a id='healium'></a>**[Healium](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Healium-v_2.1.13.zip>)** - A healing user-interface addon that provides up to 15 customizable buttons next to each party or raid members name. Based on FB Healbox.
 * <a id='hekili'></a>**[Hekili Priority Helper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Hekili-r77.zip>)** - ability priority helper addon that recommends several steps into the future. It uses a SimulationCraft-like action priority list (APL) to recommend the next ability to use. Only currently supports: Elemental and Enhancement Shaman.
+* <a id='holofriends'></a>**[HoloFriends (continued)](<https://github.com/fondlez/wow-addons-mop/blob/main/addons/h/HoloFriends-v0.482b-5.4.8.zip>)** - implements an extended friends window in WoW to offer you a better management of your friends and ignores.
 * <a id='hotloot'></a>**[HotLoot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HotLoot-2.2.2.zip>)** - autoloot filter designed to streamline the looting process. This AddOn will allow you to automatically loot various items related to professions and quests. 
 
 ### <a name="i"></a>I <a href="#toc" class="goToc">⇧</a>
@@ -691,6 +694,7 @@
 * <a id='inspectfix'></a>**[!InspectFix](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/_InspectFix-4.4.2.zip>)** - Fixes some bugs that arise in the Blizzard UI while inspecting characters
 * <a id='icehud'></a>**[IceHUD](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/IceHUD-r20140428233844.zip>)** - Another HUD addon
 * <a id='idtip'></a>**[idTip](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/idTip-6.1.3.zip>)** - Adds IDs to the ingame tooltips.
+* <a id='ignoremore'></a>**[IgnoreMore](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/IgnoreMore-r59.zip>)** - Ignore more than 49 people, autoshared between your alts
 * <a id='ilvlr'></a>**[iLvLr](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/iLvLr-2.1.102.zip>)** - Tool to help gearing a character
 * <a id='immature'></a>**[Immature](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/Immature-[Jx+fondlez]-v1.0.1.zip>)** - This AddOn is a work-around solution to the persistent mature chat filter bug.
 * <a id='itemle-isp-vapm'></a>**[ItemLevelDisplay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/ItemLevelDisplay-1.3.2.zip>)** - Useful automation routines
