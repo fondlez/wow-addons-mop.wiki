@@ -409,6 +409,7 @@
 * [Stuf Unit Frames](#stuf)
 * [Target Class Icon](#target-cla-ico)
 * [Target Percent](#target-per)
+* [Target Portrait Percent Health (Portrait Health)](#target-por-hea)
 * [UnitFramesImproved](#unitfr-imp-ne3z)
 * [XPerl](#xperl)
 
@@ -877,6 +878,7 @@
 * <a id='targetcharms'></a>**[Target Charms](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TargetCharms.zip>)** - places a floating frame for easy and quick access to assigning charms/raid icons to targets.
 * <a id='target-cla-ico'></a>**[Target Class Icon](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TargetClassIcon-5.4-1.1.zip>)** - Adds class, spec, creature type and faction info to the target frame.
 * <a id='target-per'></a>**[Target Percent](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TargetPercent-v3.12.zip>)** - Adds a health percentage to the Blizzard target, focus target & boss target frames.
+* <a id='target-por-hea'></a>**[Target Portrait Percent Health (Portrait Health)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PortraitHealth-v2.2.zip>)** - See your target's health percentage in bold text over their portrait.
 * <a id='tellmewhen'></a>**[TellMeWhen](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TellMeWhen-7.0.2.zip>)** - Provides visual, auditory, and textual notifications about cooldowns, buffs, and pretty much every other element of combat.
 * <a id='tidyplates'></a>**[TidyPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_6_13_4.zip>)** - enhances World of Warcraft's nameplates.
 * <a id='tidypl-cle-9w1p'></a>**[TidyPlates_CleanPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_CleanPlates_v1.9g.zip>)** - Requires Tidy Plates! Clean Plates theme by Syronius.
