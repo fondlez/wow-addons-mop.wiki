@@ -325,6 +325,7 @@
 * [GemHelper](#gemhelper)
 * [Minimal Archeology](#min-arch)
 * [Molinari](#molinari)
+* [One Click Enchant](#one-cli-enc)
 * [Professions Leveling Guide](#plg)
 * [ProfessionsVault](#profes-sva-gjao)
 * [Skillet](#skillet)
@@ -760,6 +761,7 @@
 * <a id='ogear'></a>**[oGear](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oGear-0.1.8.zip>)** - Check your gear at a glance. With one look you can see which piece you've forgotten to enchant or gem up. You can do the same with any friendly target.. just control-click and you'll see their gems, enchants and average item level in the lower right. Shift-clicking any gems or enchants will also insert the link into your current chat or auction window.
 * <a id='omen'></a>**[Omen](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Omen-v3.1.8.zip>)** - A lightweight, flexible, multi-target threat meter.
 * <a id='omnicc'></a>**[OmniCC](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/OmniCC_5.4.3.zip>)** - Cooldown count for everything
+* <a id='one-cli-enc'></a>**[One Click Enchant](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/OneClickEnchantScroll_5.4.1.0.zip>)** - provides a button in your tradeskill window to create enchantment scrolls with a single click. The button also displays the number of enchanting vellums in your inventory and shows the tooltip of the scroll that will be created. You may also link the scroll item by shift-clicking the button.
 * <a id='opie'></a>**[OPie](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/OPie-Mango1-2013-12-14.zip>)** - Group abilities into rings that appear when you hold down a binding.
 * <a id='ora3'></a>**[oRA3](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oRA3-r751-release.zip>)** - Raid and Party Assist
 * <a id='ouf'></a>**[oUF](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oUF-1.6.8.zip>)** - Unit frame framework. Does nothing by itself.
