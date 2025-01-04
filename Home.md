@@ -197,6 +197,7 @@
 * [Recount](#recount)
 * [Skada](#skada)
 * [Skada (bkader backport)](#skada-bkader) ${\textsf{\color{green}[external]}}$
+* [TinyDPS](#tinydps)
 
 ### <a name="database"></a>Database <a href="#toc" class="goToc">⇧</a>
 * [Ludwig](#ludwig)
@@ -888,6 +889,7 @@
 * <a id='tidyplates'></a>**[TidyPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_6_13_4.zip>)** - enhances World of Warcraft's nameplates.
 * <a id='tidypl-cle-9w1p'></a>**[TidyPlates_CleanPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_CleanPlates_v1.9g.zip>)** - Requires Tidy Plates! Clean Plates theme by Syronius.
 * <a id='tidypl-thr-o1st'></a>**[TidyPlates_ThreatPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_ThreatPlates_v6.008.zip>)** - Requires Tidy Plates! Revolutionary threat reactive nameplates by Suicidal Katt.
+* <a id='tinydps'></a>**[TinyDPS](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TinyDPS-5.4.0.1.zip>)** - a lightweight damage and healing meter.
 * <a id='tinytip'></a>**[TinyTip](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TinyTip-r274.zip>)** - changes the look of your GameTooltip
 * <a id='tinytipoptions'></a>**[TinyTip Options](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TinyTipOptions-r50005.1.zip>)** - options for TinyTip
 * <a id='tiptac'></a>**[TipTac](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TipTac14.05.24.zip>)** - Highly Customizable Tooltip Enhancement Addon
