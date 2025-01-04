@@ -168,6 +168,7 @@
 * [Target Charms](#targetcharms)
 * [TrinketMenu](#trinke-u-7lbv)
 * [Vex Power](#vexpower)
+* [Who Pulled It](#who-pul-it)
 
 ### <a name="companions"></a>Companions <a href="#toc" class="goToc">⇧</a>
 * [Battle Pet BreedID](#bat-pet-bre)
@@ -920,6 +921,7 @@
 * <a id='weakau-mac'></a>**[WeakAuras (Maczuga backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-MoP-1.2.14.zip>)** - **Get This Version!** A powerful, comprehensive utility for displaying graphics and information based on buffs, debuffs, and other triggers.
 * <a id='weakauras'></a>**[WeakAuras 2.0.8](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-2.0.8.zip>)** - A powerful, comprehensive utilty for displaying graphics and information based on buffs, debuffs, and other triggers.
 * <a id='wholly'></a>**[Wholly](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/Wholly-046.zip>)** - Shows quest database and map pins
+* <a id='who-pul-it'></a>**[Who Pulled It](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WhoPulledIt_7.zip>)** - Notifies you of a group member pulling an enemy if everybody was previously out of combat.
 * <a id='wim'></a>**[WIM](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WIM-3.6.18.zip>)** - Give whispers an instant messenger feel.
 * <a id='world-bos-sta'></a>**[World Boss Status](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WorldBossStatus-v3.1.zip>)** - tracks and displays the world bosses defeated by all your characters on the same realm
 * <a id='wowpro'></a>**[WowPro](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WoWPro_v2.7.0T.zip>)** - Guides created by the WoW-Pro Community. You will need either TomTom or Carbonite installed for full functionality.
