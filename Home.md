@@ -68,6 +68,7 @@
 * [BankStack](#bankstack)
 * [Baud Manifest](#baud-man)
 * [BuyEmAll](#buyemall)
+* [Combuctor](#combuctor)
 * [DropTheCheapestThing](#dropth-ape-u7xu)
 * [engbags](#engbags)
 * [Extended Vendor UI](#ext-ven-ui)
@@ -606,6 +607,7 @@
 * <a id='clique'></a>**[Clique](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Clique-v50400-1.0.0.zip>)** - Simply powerful click-casting interface
 * <a id='collectme'></a>**[CollectMe](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CollectMe-v2.4.13.zip>)** - Displays a list of mounts, companions and titles which the character is missing and allows to summon companions and mounts
 * <a id='colortools'></a>**[ColorTools](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/ColorTools-[Magss].zip>)** - Tools (for colors).
+* <a id='combuctor'></a>**[Combuctor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Combuctor_5.4.0.zip>)** - bag replacement addon designed to help the player find items as quickly and as easily as possible, while still feeling part of the default interface
 * <a id='com-poi-red'></a>**[ComboPointsRedux](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/ComboPointsRedux-2.2.19.zip>)** - Numerical and graphical display of Combo Points and similar buffs/debuffs. Also tracks Holy Power and Soul Shards.
 * <a id='compac-d-pt0i'></a>**[CompactRaid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CompactRaid_3.83.zip>)** - an addon that simply answers "Yes" to your question, it greatly improves the Blizzard's default raid frame UI to make it become compatitive with, if not better than, any other third-party raid frame UI.
 * <a id='cooldo-unt-gehb'></a>**[CooldownCount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CooldownCount-v5.2.zip>)** - Display Cooldown Count of Spell Icon and Item
