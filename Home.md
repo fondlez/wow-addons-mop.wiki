@@ -412,6 +412,7 @@
 * [ElvUI](#elvui) ${\textsf{\color{green}[external]}}$ - whole user interface
 * [GhettoFrames](#ghettoframes)
 * [Lorti UI](#lorti-ui)
+* [nUI](#nui) - whole user interface
 * [oUF](#ouf)
 * [oUF_Lanerra](#ouf-lan-vrre)
 * [oUF_P3lim](#ouf-p3lim)
@@ -778,6 +779,7 @@
 * <a id='npc-sil-n88g'></a>**[npc-silencer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/n/npc-silencer-version-r257.zip>)** - Silent NPC's, so they no longer spam the chat fully. Example: Topper McNabb
 * <a id='nugcom-r-zkjy'></a>**[NugComboBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/n/NugComboBar-5.2.17.zip>)** - Combopoints counter
 * <a id='nugrunning'></a>**[NugRunning](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/n/NugRunning_5.2.3a.zip>)** - Rotational Spell Timer Addon for all classes.
+* <a id='nui'></a>**[nUI](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/n/nUI_5.07.42_Plus.zip>)** - a user interface replacement for World of Warcraft. It is 100% standalone code designed to feel like Bliz meant the UI to look this way. nUI removes a ton of clutter from the display, provides detailed targeting information, an integrated HUD, cooldowns and more all in one tightly integrated single-source addon that requires no user configuration.
 
 ### <a name="o"></a>O <a href="#toc" class="goToc">⇧</a>
 
