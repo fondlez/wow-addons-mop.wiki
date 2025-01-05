@@ -306,6 +306,9 @@
 * [SilverDragon](#silver-on-9dfp)
 * [TomTom](#tomtom)
 
+### <a name="minigames"></a>Minigames <a href="#toc" class="goToc">⇧</a>
+* [Peggle](#peggle)
+
 ### <a name="miscellaneous"></a>Miscellaneous <a href="#toc" class="goToc">⇧</a>
 * [BlizzBugsSuck](#blizz-bug-suc)
 * [BlizzMove](#blizzmove)
@@ -809,6 +812,7 @@
 * <a id='passloot'></a>**[PassLoot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PassLoot-r139.zip>)** - Auto roll greed, need, pass or manually roll on items.
 * <a id='paste'></a>**[Paste](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Paste-1.3.1.zip>)** - a small utility that enables multi-line/unlimited-length pasting of text or commands into WoW. If you've ever tried to paste a paragraph of text or a list of slash commands into WoW you've probably noticed that newlines are stripped and anything over 255 characters is silently truncated. The Paste addon solves this problem.
 * <a id='pawn'></a>**[Pawn](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Pawn-1.8.11.zip>)** - Pawn calculates scores for items that let you easily see which one is better for you.
+* <a id='peggle'></a>**[Peggle](<https://github.com/fondlez/wow-addons-mop/blob/main/addons/p/Peggle.zip>)** - The popular game Peggle, now for World of Warcraft!
 * <a id='petjournal'></a>**[PetJournal Enhanced](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetJournalEnhanced_2.9.10.zip>)** - Displays the rarity of the enemies pets in their tooltip. 
 * <a id='pettracker'></a>**[PetTracker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetTracker_5.4.26.zip>)** - Tracking pets in and out of combat since 2012.
 * <a id='pet-tra-car'></a>**[PetTracker Carbonite](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetTracker_Carbonite_5.4.1.zip>)** - Requires PetTracker and Carbonite! Displays PetTracker data on Carbonite.
