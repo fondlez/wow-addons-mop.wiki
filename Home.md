@@ -151,6 +151,7 @@
 * [ErrorFilter](#errorf-r-sbqn)
 * [ErrorMonster](#errorm-er-wqgp)
 * [ExtraCD](#extracd)
+* [ForteXorcist](#fortexorcist)
 * [Gnosis](#gnosis)
 * [GTFO](#gtfo)
 * [IceHUD](#icehud)
@@ -670,6 +671,7 @@
 * <a id='fishin-dy-6tzy'></a>**[FishingBuddy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FishingBuddy-v1.4c.zip>)** - Help with fishing related tasks -- clothing, fish information, etc.
 * <a id='fizzle'></a>**[Fizzle](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/Fizzle-50400-1.zip>)** - Show item durability and quality in the character frame.
 * <a id='flototembar'></a>**[FloTotemBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FloTotemBar-5.4.32.zip>)** - Add some bars for casting of totems/traps, with timers showing the remaining life time of the objects.
+* <a id='fortexorcist'></a>**[ForteXorcist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/ForteXorcist-v1.980.8.zip>)** - provides you with a lot of useful tools to make playing your character easier and more fun.
 * <a id='friendsshare'></a>**[FriendsShare Resurrection](https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FriendsShare-25.zip)** - an addOn that lets you keep the same friends list across characters, on a per server basis.
 
 ### <a name="g"></a>G <a href="#toc" class="goToc">⇧</a>
