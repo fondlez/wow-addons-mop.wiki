@@ -404,6 +404,7 @@
 
 ### <a name="talents-and-reforging"></a>Talents and Reforging <a href="#toc" class="goToc">⇧</a>
 * [ReforgeLite](#reforg-e-0rlj)
+* [Reforgerade](#reforgerade)
 
 ### <a name="tooltip"></a>Tooltip <a href="#toc" class="goToc">⇧</a>
 * [TinyTip](#tinytip)
@@ -865,6 +866,7 @@
 * <a id='recap'></a>**[Recap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Recap_4dot773.zip>)** - Displays the damage and healing of all participants in combat
 * <a id='recount'></a>**[Recount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Recount-2014-09-06-r1269.zip>)** - Records Damage and Healing for Graph Based Display.
 * <a id='reforg-e-0rlj'></a>**[ReforgeLite](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/ReforgeLite-v1.38.zip>)** - Calculates optimal reforging for given weights/caps.
+* <a id='reforgerade'></a>**[Reforgerade](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Reforgerade-r52.zip>)** - Reforges your gear to the results returned by reforging calculators.
 * <a id='rematch'></a>**[Rematch](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Rematch_3_0_14_MoP.zip>)** - An addon for managing battle pet teams and pets.
 * <a id='clcret'></a>**[Retribution FCFS helper (clcret)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CLCRet-v.1.5.40.002.zip>)** - Retribution paladin "rotation" helper.
 * <a id='rightclick'></a>**[RightClick](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RightClick-1.0.0-fondlez.zip>)** - Disables right click to attack enemy units
