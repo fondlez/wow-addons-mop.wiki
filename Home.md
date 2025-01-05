@@ -416,6 +416,7 @@
 * [MogIt (all modules)](#mogit-full)
 * [MogIt](#mogit)
 * [MogIt_Boutique](#mogit-bou)
+* [MogIt Highlighter](#mogit-hig)
 * [MogIt SetTransmog](#mogit-set)
 * [TransmogSets](#transmog-sets)
 
@@ -779,6 +780,7 @@
 * <a id='mogit-full'></a>**[MogIt (all modules)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt-full-%5BAelobin%2BLombra%5D-3.3.2.zip>)** - Transmogrification Assistant. Modules: Accessories, Boutique, Cloth, Highlighter, Leather, Mail, OneHanded, Other, Plate, Ranged, TwoHanded, Wardrobe, WowHead.
 * <a id='mogit'></a>**[MogIt](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt-3.3.2.zip>)** - Transmogrification Assistant. Modules: Accessories, Cloth, Leather, Mail, OneHanded, Other, Plate, Ranged, TwoHanded.
 * <a id='mogit-bou'></a>**[MogIt Boutique](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt_Boutique.zip>)** - Requires MogIt! Shows all transmog sets!
+* <a id='mogit-hig'></a>**[MogIt Highlighter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt_Highlighter-v1.1.zip>)** - will place a bright glowy border over items in your MogIt wishlist, making them easier to find.
 * <a id='mogit-set'></a>**[MogIt: SetTransmog](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt_SetTransmog-1.2.0.zip>)** - Requires MogIt! Allows you to transmogrify your MogIt wishlist sets in one go, using the transmogrification UI. Adds MogIt sets to the existing outfit menu.
 * <a id='molinari'></a>**[Molinari](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Molinari-50400.30-Release.zip>)** - One-click Milling, Prospecting, Disenchanting and Lockpicking!
 * <a id='monktimers'></a>**[Monk Timers](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MonkTimers-1.25.zip>)** - Shows Cooldowns and Buffs for all Monk Specializations.
