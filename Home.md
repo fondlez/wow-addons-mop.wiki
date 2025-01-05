@@ -268,6 +268,7 @@
 * [MacroToolkit](#macrot-it-3xwd)
 
 ### <a name="mail"></a>Mail <a href="#toc" class="goToc">⇧</a>
+* [EasyMail](#easymail)
 * [MailMinder](#mailminder)
 * [Postal](#postal)
 
@@ -646,6 +647,7 @@
 
 * <a id='ealign-ted-lyho'></a>**[eAlignUpdated](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/eAlignUpdated.zip>)** - A simple alignment grid.
 * <a id='easy-frames'></a>**[Easy Frames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EasyFrames-MoP-backport.zip>)** - Make your unit frames colored and glorious. This addon is a fork of GhettoFrames (but it's only visual fork, because all code written from scratch).
+* <a id='easymail'></a>**[EasyMail](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EasyMail_3_6.zip>)** - Mail frame mod that allows the user to select addressees from a drop-down list and to automatically collect all attachments from all mails in the in-box 
 * <a id='elephant'></a>**[Elephant](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/Elephant-3.3.6.zip>)** - A friendly companion that remembers the chat.
 * <a id='elkbuf-s-ezxo'></a>**[ElkBuffBars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ElkBuffBars-r172.zip>)** - EBB adds groups of bars to your screen showing you which (de)buffs currently affect your toon or some other units.
 * <a id='ellipsis'></a>**[Ellipsis](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/Ellipsis_v3.0.5.zip>)** - A full-featured, multi-target Aura (DoTs and HoTs) timer and Cooldown tracker.
