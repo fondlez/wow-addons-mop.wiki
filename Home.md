@@ -78,6 +78,7 @@
 * [GnomishVendorShrinker](#gnomis-dor-cpk2)
 * [GnomishVendorShrinker (Vaniron backport)](#gnomis-vaniron) 
 * [idTip](#idtip)
+* [MrPlow](#mrplow)
 * [ReagentRestocker](#reagen-toc-m4d6)
 * [Scrap](#scrap)
 * [Scrap Cleaner](#scrap-cleaner)
@@ -759,6 +760,7 @@
 * <a id='monktimers'></a>**[Monk Timers](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MonkTimers-1.25.zip>)** - Shows Cooldowns and Buffs for all Monk Specializations.
 * <a id='mousel-and-0tzt'></a>**[MouselookHandler](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MouselookHandler-v1.3.4.zip>)** - Allows controlling when mouselook is started and stopped.
 * <a id='movean-ng-7ktq'></a>**[MoveAnything](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MoveAnything_14.0.8.zip>)** - Move, scale, hide and adjust transparency of just about any screen element in the game.
+* <a id='mrplow'></a>**[MrPlow](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MrPlow-v10.2.11-Beta.zip>)** - a fast and simple inventory sorter. Designed generally for Onebag style setups where it treats all bags as a single one, it will sort all the items in your inventory, bank or guild bank into item groups and types.
 * <a id='multishot'></a>**[Multishot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Multishot-3.1.1.zip>)** - Takes screenshots of memorable events in your World of Warcraft career.
 * <a id='myslot'></a>**[Myslot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Myslot-v5.1.1.54-2-g35f1712.zip>)** - transfers settings between accounts. Myslot can export your ActionBar Layout, Macros and Key Bindings as a transfer-friendly text, which can be copy/paste into Notepad, sent via email, etc. Any character, even a different class, can use Myslot to import those settings from the 'Exported text'.
 
