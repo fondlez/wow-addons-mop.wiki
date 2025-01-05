@@ -416,6 +416,7 @@
 * [MogIt](#mogit)
 * [MogIt_Boutique](#mogit-bou)
 * [MogIt SetTransmog](#mogit-set)
+* [TransmogSets](#transmog-sets)
 
 ### <a name="unit-frames"></a>Unit Frames <a href="#toc" class="goToc">⇧</a>
 * [CompactRaid](#compac-d-pt0i)
@@ -939,6 +940,7 @@
 * <a id='trade-for'></a>**[TradeForwarder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TradeForwarder-2.21.zip>)** - The trade channel version of LFGForwarder, which will let you see trade channel wherever you are.
 * <a id='trades-kil-inf'></a>**[TradeSkillInfo](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TradeSkillInfo-r664.zip>)** - gives you all the information that you need about tradeskills, including the ones that your character cannot craft.
 * <a id='trades-mas-ke78'></a>**[TradeSkillMaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TSM.MoP-v2.8.zip>)** - an addon designed to help both casual gold makers as well as experienced goblins streamline their gold-making processes. TSM's features include everything from improving the native crafting and auctioning experiences to helping you gather needed materials and sniping that low-hanging auction house fruit!
+* <a id='transmog-sets'></a>**[TransmogSets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TransmogSets-1.2.zip>)** - Allows to create transmogrification sets, and quickly store/retrieve them from bank or void storage. Slash command: `/trs`
 * <a id='trashcan'></a>**[Trashcan](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/Trashcan-5.4.03.zip>)** - Trashcan keeps space free in your inventory by selling low value gray items or deleting/destroying them if you do not visit a vendor and are running out of space.
 * <a id='trinke-u-7lbv'></a>**[TrinketMenu](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TrinketMenu 5.0.2.zip>)** - AddOn to manage trinkets.
 * <a id='tulla-ran'></a>**[tullaRange](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/tullaRange_5.4.0.zip>)** - allows the user to make action buttons change color completely under the following conditions: an action is out of range OR user is out of energy/mana/focus/etc. The color is configurable and the addon performs better than older alternative RedRange.
