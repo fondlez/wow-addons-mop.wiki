@@ -81,6 +81,7 @@
 * [Scrap Cleaner](#scrap-cleaner)
 * [SellJunk](#selljunk)
 * [SushiSort](#sushisort)
+* [TBag-Shefki](#tbag-shefki)
 * [Trashcan](#trashcan)
 
 ### <a name="boss-encounters-and-raids"></a>Boss Encounters and Raids <a href="#toc" class="goToc">⇧</a>
@@ -889,6 +890,7 @@
 * <a id='target-cla-ico'></a>**[Target Class Icon](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TargetClassIcon-5.4-1.1.zip>)** - Adds class, spec, creature type and faction info to the target frame.
 * <a id='target-per'></a>**[Target Percent](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TargetPercent-v3.12.zip>)** - Adds a health percentage to the Blizzard target, focus target & boss target frames.
 * <a id='target-por-hea'></a>**[Target Portrait Percent Health (Portrait Health)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PortraitHealth-v2.2.zip>)** - See your target's health percentage in bold text over their portrait.
+* <a id='tbag-shefki'></a>**[TBag-Shefki](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TBag-r441.zip>)** - an alternative bag and bank interface. It was built by modifying Engbags. The last bag addon you'll ever need.  Autosorting, viewable anywhere, easy to use yet amazingly configurable.
 * <a id='tellmewhen'></a>**[TellMeWhen](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TellMeWhen-7.0.2.zip>)** - Provides visual, auditory, and textual notifications about cooldowns, buffs, and pretty much every other element of combat.
 * <a id='tidyplates'></a>**[TidyPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_6_13_4.zip>)** - enhances World of Warcraft's nameplates.
 * <a id='tidypl-cle-9w1p'></a>**[TidyPlates_CleanPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_CleanPlates_v1.9g.zip>)** - Requires Tidy Plates! Clean Plates theme by Syronius.
