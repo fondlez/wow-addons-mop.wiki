@@ -408,8 +408,10 @@
 
 ### <a name="unit-frames"></a>Unit Frames <a href="#toc" class="goToc">⇧</a>
 * [CompactRaid](#compac-d-pt0i)
+* [Easy Frames](#easy-frames)
 * [ElvUI](#elvui) ${\textsf{\color{green}[external]}}$ - whole user interface
 * [GhettoFrames](#ghettoframes)
+* [Lorti UI](#lorti-ui)
 * [oUF](#ouf)
 * [oUF_Lanerra](#ouf-lan-vrre)
 * [oUF_P3lim](#ouf-p3lim)
@@ -642,6 +644,7 @@
 ### <a name="e"></a>E <a href="#toc" class="goToc">⇧</a>
 
 * <a id='ealign-ted-lyho'></a>**[eAlignUpdated](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/eAlignUpdated.zip>)** - A simple alignment grid.
+* <a id='easy-frames'></a>**[Easy Frames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EasyFrames-MoP-backport.zip>)** - Make your unit frames colored and glorious. This addon is a fork of GhettoFrames (but it's only visual fork, because all code written from scratch).
 * <a id='elephant'></a>**[Elephant](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/Elephant-3.3.6.zip>)** - A friendly companion that remembers the chat.
 * <a id='elkbuf-s-ezxo'></a>**[ElkBuffBars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ElkBuffBars-r172.zip>)** - EBB adds groups of bars to your screen showing you which (de)buffs currently affect your toon or some other units.
 * <a id='ellipsis'></a>**[Ellipsis](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/Ellipsis_v3.0.5.zip>)** - A full-featured, multi-target Aura (DoTs and HoTs) timer and Cooldown tracker.
@@ -734,6 +737,7 @@
 * <a id='littlebuddha'></a>**[LittleBuddha](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LittleBuddha1-3-0.zip>)** - chat addon designed to do only one thing and do it well. It manages the flashing of the chat tabs when a new message is received. You can enable/disable tab flashing for a variety of channels. This comes in especially handy if you have multiple chat tabs to separate channels like I do. I have a tab called "Guild" just for guild chat and another called "Whispers" just for whispers and BattleNet chat. With flashing enabled I don't have to constantly check if something is typed. The tab will flash when I receive a message.
 * <a id='littlewigs'></a>**[LittleWigs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bigwigs-r12023-release-tauriwigs.zip>)** - Boss warnings for 5-man dungeons & scenarios. Depends on addon BigWigs (linked)
 * <a id='loremaster'></a>**[Loremaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Loremaster-002.zip>)** - Identifies quests for the Loremaster achievements that haven't yet been completed and helps you find them
+* <a id='lorti-ui'></a>**[Lorti UI](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Lorti_UI.zip>)** - Darkens default UI
 * <a id='loseco-l-onmj'></a>**[LoseControl](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LoseControl-5.41.zip>)** - Displays the duration of CC effects on your character
 * <a id='ludwig'></a>**[Ludwig](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Ludwig_6.0.0.zip>)** - Item Database
 
