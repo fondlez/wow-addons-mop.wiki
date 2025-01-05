@@ -57,6 +57,7 @@
 ### <a name="audio-and-video"></a>Audio and Video <a href="#toc" class="goToc">⇧</a>
 * [AudioX II](#audioxii)
 * [EpicMusicPlayer](#epicmu-lay-u5xf)
+* [WoWVid](#wowvid)
 
 ### <a name="bags-and-inventory"></a>Bags and Inventory <a href="#toc" class="goToc">⇧</a>
 * [AdiBags](#adibags)
@@ -957,6 +958,7 @@
 * <a id='wim'></a>**[WIM](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WIM-3.6.18.zip>)** - Give whispers an instant messenger feel.
 * <a id='world-bos-sta'></a>**[World Boss Status](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WorldBossStatus-v3.1.zip>)** - tracks and displays the world bosses defeated by all your characters on the same realm
 * <a id='wowpro'></a>**[WowPro](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WoWPro_v2.7.0T.zip>)** - Guides created by the WoW-Pro Community. You will need either TomTom or Carbonite installed for full functionality.
+* <a id='wowvid'></a>**[WoWVid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WoWVid-1.6-50400.zip>)** - (WoW Video) allows the user to watch movies inside WoW while doing dailies or grinding.
 
 ### <a name="x"></a>X <a href="#toc" class="goToc">⇧</a>
 
