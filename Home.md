@@ -296,8 +296,8 @@
 * [AtlasMajorCities Enhanced](#atlascities)
 * [AtlasQuest](#atlasquest)
 * [ButtonBin](#buttonbin)
-* [Carbonite (5106)](#carbonite) - **Get This Version!**
-* [Carbonite BETA (542a1)](#carbonite-542a1)
+* [Carbonite (5106)](#carbonite "Older, but safer version. It should have less errors, but may also have less features than later versions") - **Get This Version!**
+* [Carbonite BETA (542a1)](#carbonite-542a1 "Supports extra features like more map icons in Pandaria, but may show errors")
 * [Chinchilla](#chinchilla)
 * [HandyNotes](#handynotes)
 * [MapOfScars](#mapofscars)
