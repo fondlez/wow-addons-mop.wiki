@@ -171,6 +171,7 @@
 * [RangeDisplay](#ranged-ay-gd2z)
 * [RightClick](#rightclick)
 * [RightClickModifier](#rightc-mod-4prh)
+* [Raeli's Spell Announcer (RSA)](#rsa)
 * [sct](#sct)
 * [SpellFlash](#spellflash)
 * [Target Charms](#targetcharms)
@@ -364,7 +365,6 @@
 * [Healers-Have-To-Die](#healer-ve--zo72)
 * [Juked](#juked)
 * [LoseControl](#loseco-l-onmj)
-* [RSA](#rsa)
 * [SafeQueue](#safequeue)
 * [sArena](#sarena)
 * [SaySapped](#saysapped)
@@ -854,6 +854,7 @@
 
 ### <a name="r"></a>R <a href="#toc" class="goToc">⇧</a>
 
+* <a id='rsa'></a>**[Raeli's Spell Announcer (RSA)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RSA-wod-r248.zip>)** - Easy Spell Announcements! Amongst other things.
 * <a id='raidac-eme-94by'></a>**[RaidAchievement](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RaidAchievement5.425.zip>)** - Group and raid achievements tracker
 * <a id='raidbu-atu-bap4'></a>**[RaidBuffStatus](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RaidBuffStatus-5.9.2.zip>)** - Reports on a configurable dashboard or to group chat on consumables, buffs, AFK, mana and many many others but in an intelligent automagic way. RBS is the last nail in the coffin of all slacking level max-level raiders
 * <a id='ranged-ay-gd2z'></a>**[RangeDisplay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RangeDisplay-r359.zip>)** - Estimated range display. Type /rangedisplay for config
@@ -874,7 +875,6 @@
 * <a id='rightclick'></a>**[RightClick](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RightClick-1.0.0-fondlez.zip>)** - Disables right click to attack enemy units
 * <a id='rightc-mod-4prh'></a>**[RightClickModifier](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RightClickModifier.zip>)** - allows you to modify the behavior of right clicking in game. You can enable or disable right click targeting, as well as double click targeting, in and out of combat. You can also set a value for the time between double clicks. This behavior affects units and objects.
 * <a id='routes'></a>**[Routes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Routes-v1.4.2-8-g4b93fad.zip>)** - Routes on your worldmap and minimap!
-* <a id='rsa'></a>**[RSA](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RSA-wod-r248.zip>)** - Easy Spell Announcements! Amongst other things.
 
 ### <a name="s"></a>S <a href="#toc" class="goToc">⇧</a>
 
