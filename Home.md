@@ -297,7 +297,7 @@
 * [AtlasQuest](#atlasquest)
 * [ButtonBin](#buttonbin)
 * [Carbonite (5106)](#carbonite) - **Get This Version!**
-* [Carbonite BETA (542a)](#carbonite-542a1)
+* [Carbonite BETA (542a1)](#carbonite-542a1)
 * [Chinchilla](#chinchilla)
 * [HandyNotes](#handynotes)
 * [MapOfScars](#mapofscars)
