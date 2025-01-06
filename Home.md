@@ -157,6 +157,7 @@
 * [Gnosis](#gnosis)
 * [GTFO](#gtfo)
 * [IceHUD](#icehud)
+* [KethoCombatLog](#ketho-com-log)
 * [Killshot](#killshot)
 * [LittleBuddha](#littlebuddha)
 * [MagicMarker](#magicm-r-17ev)
@@ -742,6 +743,7 @@
 ### <a name="k"></a>K <a href="#toc" class="goToc">⇧</a>
 
 * <a id='kgpanels'></a>**[kgPanels](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/kgPanels-1.17.zip>)** - Create panels for customizing your UI, sucessor to eePanels
+* <a id='ketho-com-log'></a>**[KethoCombatLog](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/Ketho_CombatLog-v1.19.zip>)** - Shows Taunts, Interrupts, Dispels, Crowd Control, Deaths. Supports Combat Text output through Blizzard FCT / SCT / MSBT. Custom message formatting.
 * <a id='kht'></a>**[Kharthus's Hunter Timers](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/KharthussHunterTimers-3.6.10.zip>)** - Hunter ability timers.
 * <a id='kibsit-vel-dsbw'></a>**[KibsItemLevel](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/KibsItemLevel_5.4.8.zip>)** - enhances Character and Inspection panes by adding item level next to each item, gems, relics, and enchants, or placeholders if missing, average item level.
 * <a id='killshot'></a>**[Killshot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/Killshot-v6.00.zip>)** - Killingblow notification for Raid, Party, Guild, BG and Arena.
