@@ -296,7 +296,7 @@
 * [AtlasMajorCities Enhanced](#atlascities)
 * [AtlasQuest](#atlasquest)
 * [ButtonBin](#buttonbin)
-* [Carbonite (5106)](#carbonite) - **Get This Version!** Older, but safer version. It should have less errors, but may also have less features than later versions.
+* [Carbonite (5106)](#carbonite) - **Get This Version!**
 * [Carbonite BETA (542a1)](#carbonite-542a1)
 * [Chinchilla](#chinchilla)
 * [HandyNotes](#handynotes)
