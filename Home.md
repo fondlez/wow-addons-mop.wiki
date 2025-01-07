@@ -419,6 +419,7 @@
 
 ### <a name="transmog"></a>Transmogrification <a href="#toc" class="goToc">⇧</a>
 * [All The Things](#all-the-things) ${\textsf{\color{green}[external]}}$
+* [Cosplay](#cosplay)
 * [MogIt (all modules)](#mogit-full)
 * [MogIt](#mogit)
 * [MogIt_Boutique](#mogit-bou)
@@ -644,6 +645,7 @@
 * <a id='compac-d-pt0i'></a>**[CompactRaid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CompactRaid_3.83.zip>)** - an addon that simply answers "Yes" to your question, it greatly improves the Blizzard's default raid frame UI to make it become compatitive with, if not better than, any other third-party raid frame UI.
 * <a id='cooldo-unt-gehb'></a>**[CooldownCount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CooldownCount-v5.2.zip>)** - Display Cooldown Count of Spell Icon and Item
 * <a id='coolline'></a>**[CoolLine](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CoolLine-5.4.001.zip>)** - Shows cooldowns on a single bar.
+* <a id='cosplay'></a>**[Cosplay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Cosplay-50400-1.zip>)** - Adds a button to undress the model in the Dressing room, which makes viewing some items easier (eg. Checking out some new pants if you wear a robe).
 * <a id='critline'></a>**[Critline](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Critline-r92.zip>)** - Saves your normal and critical records and flashes a message if you break the record.
 * <a id='ct-core'></a>**[CT_Mod](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CTMod-2014-05-16-v5.4.7.0.zip>)** - General nifty features for CTMod.
 * <a id='cursor-bar-0z4o'></a>**[CursorCastbar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CursorCastbar_2.5b.zip>)** - adds circular cast bar(s) to your mouse cursor.
