@@ -22,6 +22,7 @@
 * [ButtonForge](#button-e-cghx)
 * [Dominos](#dominos)
 * [ExtraBar](#extrabar)
+* [jButtonFlash](#jbuttonflash)
 * [OPie](#opie)
 * [Profiles: Action bars](#profil-act-bar)
 * [Profiles: Keyboard binds](#profil-key-bin)
@@ -737,6 +738,7 @@
 * <a id='itemle-isp-vapm'></a>**[ItemLevelDisplay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/ItemLevelDisplay-1.3.2.zip>)** - Useful automation routines
 
 ### <a name="j"></a>J <a href="#toc" class="goToc">⇧</a>
+* <a id='jbuttonflash'></a>**[jButtonFlash](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/j/jButtonFlash-1.0.0-fondlez.zip>)** - Add flash animation to pressed action button
 * <a id='jshb'></a>**[JSHB 4 - Formerly JS' Hunter Bar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/j/JSHB-v4.31.zip>)** - Configurable Hunter bar addon.
 * <a id='juked'></a>**[Juked](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/j/Juked-1.4.3.zip>)** - Tracks interrupts and important cooldowns.
 
