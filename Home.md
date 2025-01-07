@@ -398,6 +398,7 @@
 * [QuestAnnouncer4](#questa-nce-hxcz)
 * [QuestCompletist](#questc-eti-msgk)
 * [QuestGuru](#questguru)
+* [QuestItemBar](#quest-ite-bar)
 * [QuickQuest](#quickquest)
 * [SorhaQuestLog](#sorha-questlog)
 * [Turn In](#turnin)
@@ -863,6 +864,7 @@
 * <a id='questa-nce-hxcz'></a>**[QuestAnnouncer4](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestAnnouncer4.zip>)** - Sends a party message as you advance in a quest.
 * <a id='questc-eti-msgk'></a>**[QuestCompletist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestCompletist_v1.00.zip>)** - Enables you to see what quests you have completed, and what ones you have left to do.
 * <a id='questguru'></a>**[QuestGuru](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestGuru2.2.18-50400.zip>)** - Quest Log Enhancement
+* <a id='quest-ite-bar'></a>**[QuestItemBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestItemBar-0.8.5.4.zip>)** - Automatically shows a bar with buttons for the quest items you possess. It looks similar to a standard action bar.
 * <a id='quickquest'></a>**[QuickQuest](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuickQuest-50400.14-Release.zip>)** - Quest automization wizardry
 
 ### <a name="r"></a>R <a href="#toc" class="goToc">⇧</a>
