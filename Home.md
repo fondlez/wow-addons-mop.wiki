@@ -265,6 +265,7 @@
 * [SafeQueue](#safequeue)
 
 ### <a name="loot"></a>Loot <a href="#toc" class="goToc">⇧</a>
+* [ArkAutoLootBoP](#ark-aut-loo-bop)
 * [Bonus Roll Preview](#bonus-rol-pre)
 * [EPGP Lootmaster](#epgp-loot)
 * [GrindLoot](#grindloot)
@@ -549,6 +550,7 @@
 * <a id='archae-hel'></a>**[Archaeology Helper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Arh-1.3.0.zip>)** - accelerates your surveying by providing triangulation on a Heads-Up Display (HUD)
 * <a id='archy'></a>**[Archy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Archy-1.8.44.zip>)** - Archaeology Assistant.
 * <a id='ark'></a>**[ArkInventory](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ArkInventory-3.03.36.zip)** - bag addon showing items from all characters.
+* <a id='ark-aut-loo-bop'></a>**[ArkAutoLootBoP](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ArkAutoLootBoP-1.11.zip>)** - Allows you to loot BoP items without prompting when not in a group or raid.
 * <a id='armory'></a>**[Armory](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Armory-v11.2.1.zip)** - Provides an overview of equipment, stats, inventory, professions, quests, spells and more for all your characters
 * <a id='askmrrobot'></a>**[AskMrRobot](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AskMrRobot-v1.2.16.0.zip)** - Exports/Imports data to/from askmrrobot.com.
 * <a id='atlas'></a>**[Atlas](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_v1.26.02.zip>)** - Instance Map Browser
