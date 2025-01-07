@@ -304,6 +304,7 @@
 * [Carbonite (5106)](#carbonite "Older, but safer version. It should have less errors, but may also have less features than later versions") - **Get This Version!**
 * [Carbonite BETA (542a1)](#carbonite-542a1 "Supports extra features like more map icons in Pandaria, but may show errors")
 * [Chinchilla](#chinchilla)
+* [Coordinates](#coordinates)
 * [HandyNotes](#handynotes)
 * [MapOfScars](#mapofscars)
 * [Mapster](#mapster)
@@ -649,6 +650,7 @@
 * <a id='compac-d-pt0i'></a>**[CompactRaid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CompactRaid_3.83.zip>)** - an addon that simply answers "Yes" to your question, it greatly improves the Blizzard's default raid frame UI to make it become compatitive with, if not better than, any other third-party raid frame UI.
 * <a id='cooldo-unt-gehb'></a>**[CooldownCount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CooldownCount-v5.2.zip>)** - Display Cooldown Count of Spell Icon and Item
 * <a id='coolline'></a>**[CoolLine](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CoolLine-5.4.001.zip>)** - Shows cooldowns on a single bar.
+* <a id='coordinates'></a>**[Coordinates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Coordinates-MoP5.4.2.zip>)** - Adds coordinates to the minimap and the world map
 * <a id='cosplay'></a>**[Cosplay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Cosplay-50400-1.zip>)** - Adds a button to undress the model in the Dressing room, which makes viewing some items easier (eg. Checking out some new pants if you wear a robe).
 * <a id='critline'></a>**[Critline](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Critline-r92.zip>)** - Saves your normal and critical records and flashes a message if you break the record.
 * <a id='ct-core'></a>**[CT_Mod](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CTMod-2014-05-16-v5.4.7.0.zip>)** - General nifty features for CTMod.
