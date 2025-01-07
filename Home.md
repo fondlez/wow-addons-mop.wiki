@@ -299,6 +299,7 @@
 * [AtlasLoot](#atlasloot)
 * [AtlasMajorCities Enhanced](#atlascities)
 * [AtlasQuest](#atlasquest)
+* [BasicMinimap](#basic-min-map)
 * [ButtonBin](#buttonbin)
 * [Carbonite (5106)](#carbonite "Older, but safer version. It should have less errors, but may also have less features than later versions") - **Get This Version!**
 * [Carbonite BETA (542a1)](#carbonite-542a1 "Supports extra features like more map icons in Pandaria, but may show errors")
@@ -592,6 +593,7 @@
 * <a id='bankstack'></a>**[BankStack](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BankStack-v33.zip>)** - From bags we came, to bank we return
 * <a id='bartender4'></a>**[Bartender4](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bartender4-4.5.13.2.zip>)** - Simple and Advanced combined - Bartender4 ActionBar AddOn
 * <a id='basicc-ods-989a'></a>**[BasicChatMods](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BasicChatMods-v7.47.zip>)** - Basic Chat Mods!
+* <a id='basic-min-map'></a>**[BasicMinimap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BasicMinimap-v2.14.zip>)** - a basic solution to a clean, square minimap.
 * <a id='bat-pet-bre'></a>**[Battle Pet BreedID](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlePetBreedID_v1.1.1b.zip>)** - Battle Pet BreedID displays the BreedID of pets in your journal, in battle, in chat links, and in AH tooltips.
 * <a id='bat-pet-cou'></a>**[BattlePetCount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlePetCount-1.7.4.zip>)** - Indicate how many and what quality battle pets you have. 
 * <a id='bat-tar'></a>**[BattlegroundTargets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlegroundTargets-r218.zip>)** - Shows all battleground enemies. A simple 'Enemy Unit Frame' for battlegrounds.
