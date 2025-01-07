@@ -378,6 +378,7 @@
 * [Healers-Have-To-Die](#healer-ve--zo72)
 * [Juked](#juked)
 * [LoseControl](#loseco-l-onmj)
+* [PVPSound](#pvpsound)
 * [SafeQueue](#safequeue)
 * [sArena](#sarena)
 * [SaySapped](#saysapped)
@@ -870,6 +871,7 @@
 * <a id='profil-key-bin'></a>**[Profiles: Keyboard binds](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/ProfilesKeyboardbinds-v1.9.3.50400_Beta.zip>)** - Create specialization keybind profiles (e.g. One profile for Restoration, one profile for Balance etc)
 * <a id='profil-mac'></a>**[Profiles: Macros](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/ProfilesMacros-v2.4.1.50400_Beta.zip>)** - Create profiles for macros (DRUID Heal, DRUID heal pvp, DRUID tank, DRUID dps, DRUID tank dps). Get more than the 138 allowed macros!
 * <a id='prospect'></a>**[Prospect](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Prospect-v201210250038.zip>)** - Prospect ore by right clicking on it
+* <a id='pvpsound'></a>**[PVPSound](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PVPSound_3.9.6.zip>)** - A simple, light-weight addon that plays various sound effects on killing blows and specific Battleground events.
 
 ### <a name="q"></a>Q <a href="#toc" class="goToc">⇧</a>
 
