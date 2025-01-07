@@ -360,7 +360,8 @@
 * [ProfessionsVault](#profes-sva-gjao)
 * [Prospect](#prospect)
 * [Skillet](#skillet)
-* [TradeSkillInfo](#trades-kil-inf)
+* [TradeSkillDW](#trade-ski-dw)
+* [TradeSkillInfo](#trade-ski-inf)
 * [xanMortarPestle](#xan-mor-pes)
 
 ### <a name="pvp"></a>PvP <a href="#toc" class="goToc">⇧</a>
@@ -967,7 +968,8 @@
 * <a id='totalrp'></a>**[TotalRP](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/totalRP3_build_5.zip>)** - aims to be the best way to customize, describe and drive your role-play interactions
 * <a id='totemt-s-y9qi'></a>**[TotemTimers](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TotemTimers-11.0.18.zip>)** - Show timers for totems and shaman spells (duration, cooldown).
 * <a id='trade-for'></a>**[TradeForwarder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TradeForwarder-2.21.zip>)** - The trade channel version of LFGForwarder, which will let you see trade channel wherever you are.
-* <a id='trades-kil-inf'></a>**[TradeSkillInfo](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TradeSkillInfo-r664.zip>)** - gives you all the information that you need about tradeskills, including the ones that your character cannot craft.
+* <a id='trade-ski-dw'></a>**[TradeSkillDW](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TradeSkillDW1.94.zip>)** - Lightweight tradeskill double wide window with profession's tabs.
+* <a id='trade-ski-inf'></a>**[TradeSkillInfo](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TradeSkillInfo-r664.zip>)** - gives you all the information that you need about tradeskills, including the ones that your character cannot craft.
 * <a id='trades-mas-ke78'></a>**[TradeSkillMaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TSM.MoP-v2.8.zip>)** - an addon designed to help both casual gold makers as well as experienced goblins streamline their gold-making processes. TSM's features include everything from improving the native crafting and auctioning experiences to helping you gather needed materials and sniping that low-hanging auction house fruit!
 * <a id='transmog-sets'></a>**[TransmogSets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TransmogSets-1.2.zip>)** - Allows to create transmogrification sets, and quickly store/retrieve them from bank or void storage. Slash command: `/trs`
 * <a id='trashcan'></a>**[Trashcan](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/Trashcan-5.4.03.zip>)** - Trashcan keeps space free in your inventory by selling low value gray items or deleting/destroying them if you do not visit a vendor and are running out of space.
