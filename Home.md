@@ -260,6 +260,7 @@
 * [VuhDo](#vuhdo)
 
 ### <a name="looking-for-group"></a>Looking for Group <a href="#toc" class="goToc">⇧</a>
+* [AutoRole](#autorole)
 * [LFR Advanced](#lfradvanced)
 * [SafeQueue](#safequeue)
 
@@ -571,6 +572,7 @@
 * <a id='audioxii'></a>**[AudioX II](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AudioX2-5.4.0_1.zip>)** - explore almost every World of Warcraft sound sample (there's over 50,000). It also allows you to exchange samples with other AudioX users via chat hyperlinks.
 * <a id='auraframes'></a>**[AuraFrames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AuraFrames-1.3.6-Release.zip>)** - Managing your aura frames
 * <a id='autobar'></a>**[AutoBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoBar-6.0.2.00.zip>)** - Dynamic bars with buttons that automatically add potions, water, food and other items you specify into a button for use. Does not use action slots.
+* <a id='autorole'></a>**[AutoRole](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoRole-5.4.1.zip>)** - sets your role based on your current specialization automatically any time you join a group or raid and updates it any time you change specializations.
 * <a id='auto-saf-hat'></a>**[Auto Safari Hat](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoSafariHat_v1.3.1.zip>)** - alerts you if your Safari Hat isn't active when fighting wild pets and activates it when battling Pet Tamers. Additionally, it automatically accepts quests, starts battles, completes quests, and switches pet teams when you right-click on a Pet Tamer.
 * <a id='autovendor'></a>**[AutoVendor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoVendor-v0.23.zip>)** - Automatically sells useless stuff and repairs your gear
 
