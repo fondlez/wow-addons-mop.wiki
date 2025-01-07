@@ -143,6 +143,7 @@
 * [Ability Team Tracker](#ATT) ${\textsf{\color{green}[external]}}$
 * [Acheron](#acheron)
 * [Announce Interrupts](#annou-int)
+* [BadPet](#badpet)
 * [clcInfo](#clcinfo)
 * [Combo Points Redux](#com-poi-red)
 * [Critline](#critline)
@@ -589,6 +590,7 @@
 ### <a name="b"></a>B <a href="#toc" class="goToc">⇧</a>
 
 * <a id='buggrabber'></a>**[!BugGrabber](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/_BugGrabber-r203-release.zip>)** - Grabs bugs for the bug sack.
+* <a id='badpet'></a>**[BadPet](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BadPet-v0.5.12.zip>)** - Detects and reports pet taunts in dungeons. Helps pet classes prevent them (`/badpet` or `/bp` to configure)
 * <a id='baggins'></a>**[Baggins](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Baggins-r465.zip>)** - Inventory Management with virtual bags divided into sections.
 * <a id='bagnon'></a>**[Bagnon](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bagnon_5.4.15.zip>)** - Single window displays for your inventory and bank
 * <a id='bagsync'></a>**[Bagsync](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BagSync-v7.6.zip>)** - tracks the items on your characters and displays the information in collective tooltips.
