@@ -354,6 +354,7 @@
 * [ProfessionsVault](#profes-sva-gjao)
 * [Skillet](#skillet)
 * [TradeSkillInfo](#trades-kil-inf)
+* [xanMortarPestle](#xan-mor-pes)
 
 ### <a name="pvp"></a>PvP <a href="#toc" class="goToc">⇧</a>
 * [Afflicted](#afflicted)
@@ -980,11 +981,14 @@
 
 ### <a name="x"></a>X <a href="#toc" class="goToc">⇧</a>
 
+* <a id='xan-mor-pes'></a>**[xanMortarPestle](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/x/xanMortarPestle-v2.8.zip>)** - Mill/Prospect/Disenchant using (Alt + Right-Click) on an item.
 * <a id='xloot'></a>**[XLoot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/x/XLoot-z14h-release.zip>)** - Core module for Loot and Looting-related UI improvements
 * <a id='xperl'></a>**[XPerl](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/x/XPerl-r872.zip>)** - Replaces the normal unit, party, target, pet frames and adds target-of-target.
 
 ### <a name="y"></a>Y <a href="#toc" class="goToc">⇧</a>
+
 * <a id='yaymounts'></a>**[Yay Mounts](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/y/YayMounts.zip>)** - Manages your Mounts.
 
 ### <a name="z"></a>Z <a href="#toc" class="goToc">⇧</a>
+
 * <a id='zomgbuffs'></a>**[ZOMGBuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/z/ZOMGBuffs-r217.zip>)** - All in one buffing mod for all classes.
