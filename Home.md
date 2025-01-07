@@ -152,6 +152,7 @@
 * [DeathNote](#deathnote)
 * [Doom_CooldownPulse](#doom-coo-2ddv)
 * [Ellipsis](#ellipsis)
+* [EnsidiaFails](#ensidi-fai)
 * [ErrorFilter](#errorf-r-sbqn)
 * [ErrorMonster](#errorm-er-wqgp)
 * [ExtraCD](#extracd)
@@ -683,6 +684,7 @@
 * <a id='elkbuf-s-ezxo'></a>**[ElkBuffBars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ElkBuffBars-r172.zip>)** - EBB adds groups of bars to your screen showing you which (de)buffs currently affect your toon or some other units.
 * <a id='ellipsis'></a>**[Ellipsis](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/Ellipsis_v3.0.5.zip>)** - A full-featured, multi-target Aura (DoTs and HoTs) timer and Cooldown tracker.
 * <a id='engbags'></a>**[engbags](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EngBags-5.1.zip>)** - AutoSorting Bags
+* <a id='ensidi-fai'></a>**[EnsidiaFails](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EnsidiaFails-r330.zip>)** - Reports in raid chat whenever a raid member "fails."  Type `/EnsidiaFails` to configure.
 * <a id='epgp-loot'></a>**[EPGP Lootmaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/epgp_lootmaster-0.6.52.zip>)** - Full loot distributing system for EPGP.
 * <a id='epicmu-lay-u5xf'></a>**[EpicMusicPlayer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EpicMusicPlayer-r66-plus-PlaylistManager.zip>)** - Mp3Player
 * <a id='errorf-r-sbqn'></a>**[ErrorFilter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ErrorFilter-v2.10.zip>)** - Filters the errors dislayed in the UIErrorsFrame.
