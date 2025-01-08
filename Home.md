@@ -314,7 +314,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * **[Mapster](#mapster)**
 * [Minimap Button Frame](#mbf)
 * **[_NPCScan](#npcscan)**
-* [_NPCScan.Overlay](#npcsca-ove-fwxw)
+* **[_NPCScan.Overlay](#npcsca-ove-fwxw)**
 * [RareCoordinator](#rare-coord)
 * [RareSpawnOverlay](#raresp-ver-z6tq)
 * [Routes](#routes)
