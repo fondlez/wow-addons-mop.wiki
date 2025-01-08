@@ -152,6 +152,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [CooldownCount](#cooldo-unt-gehb)
 * [CoolLine](#coolline)
 * [Dandruff xCT+](#xct-)
+* [DArcBinds](#darcbinds)
 * [DeathNote](#deathnote)
 * [Doom_CooldownPulse](#doom-coo-2ddv)
 * [Ellipsis](#ellipsis)
@@ -667,6 +668,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 
 ### <a name="d"></a>D <a href="#toc" class="goToc">⇧</a>
 
+* <a id='darcbinds'></a>**[DArcBinds](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DArcBinds-v1.1.4.zip>)** - Provides keybinds for the following: Archaeology, Raid Marks, World Markers, Mounting, Targeting, Fishing.
 * <a id='daily-tam-che'></a>**[DailyTamerCheck](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DailyTamerCheck.zip>)** - Tracks the completion of daily tamer quests. Type `/dtc` or `/dtcheck` to show the frame.
 * <a id='xct-'></a>**[Dandruff xCT+](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/dandruff-xCT_3.7.1_5.4.8_.zip>)** - An Add-On that enhances and out-performs the default Floating Combat Text!
 * <a id='deathnote'></a>**[DeathNote](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DeathNote-v1.8b.zip>)** - Death analysis tool
