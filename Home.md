@@ -187,7 +187,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [TrinketMenu](#trinke-u-7lbv)
 * [Vex Power](#vexpower)
 * [Who Pulled It](#who-pul-it)
-* [wMarker](#wMarker) - clearing world markers does not work by keybind.
+* [wMarker](#wMarker) - clearing world markers does not work.
 
 ### <a name="companions"></a>Companions <a href="#toc" class="goToc">⇧</a>
 * [Auto Safari Hat (ASH)](#auto-saf-hat)
