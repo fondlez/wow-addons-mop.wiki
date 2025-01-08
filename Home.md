@@ -187,6 +187,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [TrinketMenu](#trinke-u-7lbv)
 * [Vex Power](#vexpower)
 * [Who Pulled It](#who-pul-it)
+* [wMarker](#wMarker) - clearing world markers does not work by keybind.
 
 ### <a name="companions"></a>Companions <a href="#toc" class="goToc">⇧</a>
 * [Auto Safari Hat (ASH)](#auto-saf-hat)
@@ -1003,6 +1004,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='wholly'></a>**[Wholly](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/Wholly-046.zip>)** - Shows quest database and map pins
 * <a id='who-pul-it'></a>**[Who Pulled It](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WhoPulledIt_7.zip>)** - Notifies you of a group member pulling an enemy if everybody was previously out of combat.
 * <a id='wim'></a>**[WIM (WoW Instant Messenger)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WIM-3.6.18.zip>)** - Give whispers an instant messenger feel.
+* <a id='wmarker'></a>**[wMarker - Raid Controls / Marker Controls](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/wMarker-v2.5.3.zip>)** - Raid Markers, World Markers, and party controls always easily accessible! Also, adds keybinds for them into WoW keybinds.
 * <a id='world-bos-sta'></a>**[World Boss Status](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WorldBossStatus-v3.1.zip>)** - tracks and displays the world bosses defeated by all your characters on the same realm
 * <a id='wowpro'></a>**[WowPro](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WoWPro_v2.7.0T.zip>)** - Guides created by the WoW-Pro Community. You will need either TomTom or Carbonite installed for full functionality.
 * <a id='wowvid'></a>**[WoWVid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WoWVid-1.6-50400.zip>)** - (WoW Video) allows the user to watch movies inside WoW while doing dailies or grinding.
