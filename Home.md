@@ -168,7 +168,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Killshot](#killshot)
 * [LittleBuddha](#littlebuddha)
 * [MagicMarker](#magicm-r-17ev)
-* **[MikScrollingBattleText](#mikscr-ngb-pdpb)** - contains font save bug. Alternative addons: Parrot, sct, xCT+
+* **[MikScrollingBattleText](#mikscr-ngb-pdpb)** - contains a font save bug, if you change fonts. Alternatives: Parrot, sct, xCT+
 * [NugComboBar](#nugcom-r-zkjy)
 * [NugRunning](#nugrunning)
 * **[Omen Threat Meter](#omen)**
