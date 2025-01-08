@@ -188,7 +188,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Who Pulled It](#who-pul-it)
 
 ### <a name="companions"></a>Companions <a href="#toc" class="goToc">⇧</a>
-* [Auto Safari Hat](#auto-saf-hat) (ASH)
+* [Auto Safari Hat (ASH)](#auto-saf-hat)
 * [Battle Pet BreedID](#bat-pet-bre)
 * [BattlePetCount](#bat-pet-cou)
 * [CollectMe](#collectme)
