@@ -7,6 +7,8 @@
 
 ## <a name="browse-by-category"></a>Browse by Category <a href="#toc" class="goToc">⇧</a>
 
+Highly popular addons from Retail are marked in **[BOLD](#bold)**.
+
 ### <a name="achievements"></a>Achievements <a href="#toc" class="goToc">⇧</a>
 * [Achievements Reminder](#ach-rem)
 * [HaveIDoneThat](#haveidonethat)
@@ -16,11 +18,11 @@
 ### <a name="action-bars"></a>Action Bars <a href="#toc" class="goToc">⇧</a>
 * [Action Bar Saver](#abs)
 * [AutoBar](#autobar)
-* [Bartender4](#bartender4)
+* **[Bartender4](#bartender4)**
 * [Binder](#binder)
 * [BindPad](#bindpad)
-* [ButtonForge](#button-e-cghx)
-* [Dominos](#dominos)
+* [Button Forge](#button-e-cghx)
+* **[Dominos](#dominos)**
 * [ExtraBar](#extrabar)
 * [jButtonFlash](#jbuttonflash)
 * [OPie](#opie)
@@ -32,13 +34,13 @@
 * [tullaRange](#tulla-ran)
 
 ### <a name="addons-management"></a>Addons Management <a href="#toc" class="goToc">⇧</a>
-* [Addon Control Panel](#addon-control-panel)
+* **[Addon Control Panel](#addon-control-panel)**
 
 ### <a name="artwork"></a>Artwork <a href="#toc" class="goToc">⇧</a>
 * [GryphonsRemover](#grypho-mov-ncyl)
 * [kgPanels](#kgpanels)
-* [Masque](#masque)
-* [Masque Skins](#masque-skins) ${\textsf{\color{green}[external]}}$
+* **[Masque](#masque)**
+* [Masque Skins](#masque-skins) ${\textsf{\color{green}[external link]}}$
 * [MistrasDiabloOrbs](#mistra-blo-q4bo)
 * [SharedMedia](#sharedmedia)
 * [SharedMedia Additional Fonts](#shared-fon)
@@ -52,8 +54,8 @@
 * [Auc-Advanced](#auc-adv-jwag)
 * [AuctionLite](#auctionlite)
 * [AuctionMaster](#auc-mas)
-* [Auctionator](#auctio-r-ho75)
-* [TradeSkillMaster](#trades-mas-ke78)
+* **[Auctionator](#auctio-r-ho75)**
+* **[TradeSkillMaster](#trades-mas-ke78)**
 
 ### <a name="audio-and-video"></a>Audio and Video <a href="#toc" class="goToc">⇧</a>
 * [AudioX II](#audioxii)
@@ -66,7 +68,7 @@
 * [ArkInventory](#ark)
 * [AutoVendor](#autovendor)
 * [Baggins](#baggins)
-* [Bagnon](#bagnon)
+* **[Bagnon](#bagnon)**
 * [Bagsync](#bagsync)
 * [BankItems](#bankitems)
 * [BankStack](#bankstack)
@@ -94,7 +96,7 @@
 ### <a name="boss-encounters-and-raids"></a>Boss Encounters and Raids <a href="#toc" class="goToc">⇧</a>
 * [Ailo](#ailo)
 * [Angry Assignments](#angry-assignments)
-* [BigWigs](#bigwigs)
+* **[BigWigs](#bigwigs)**
 * [BossesKilled](#bosses-kil)
 * [DreadSprayVR](#dreads-vr-j8sy)
 * [DXE](#dxe)
@@ -118,7 +120,7 @@
 * [Raven](#raven)
 * [SmartBuff](#smartbuff)
 * [TellMeWhen](#tellmewhen)
-* [WeakAuras (Maczuga backport)](#weakau-mac) - **Get This Version!**
+* **[WeakAuras (Maczuga backport)](#weakau-mac)** - **Get This Version!**
 * [WeakAuras 2.0.8](#weakauras)
 * [ZOMGBuffs](#zomgbuffs)
 
@@ -135,12 +137,12 @@
 * [npc-silencer](#npc-sil-n88g)
 * [Paste](#paste)
 * [PhanxChat](#phanxchat)
-* [Prat-3.0](#prat-3-0)
+* **[Prat-3.0](#prat-3-0)**
 * [TradeForwarder](#trade-for)
-* [WIM](#wim)
+* **[WIM (WoW Instant Messenger)](#wim)**
 
 ### <a name="combat"></a>Combat <a href="#toc" class="goToc">⇧</a>
-* [Ability Team Tracker](#ATT) ${\textsf{\color{green}[external]}}$
+* [Ability Team Tracker](#ATT) ${\textsf{\color{green}[external link]}}$
 * [Acheron](#acheron)
 * [Announce Interrupts](#annou-int)
 * [BadPet](#badpet)
@@ -159,18 +161,18 @@
 * [ExtraCD](#extracd)
 * [ForteXorcist](#fortexorcist)
 * [Gnosis](#gnosis)
-* [GTFO](#gtfo)
+* **[GTFO](#gtfo)**
 * [IceHUD](#icehud)
 * [KethoCombatLog](#ketho-com-log)
 * [Killshot](#killshot)
 * [LittleBuddha](#littlebuddha)
 * [MagicMarker](#magicm-r-17ev)
-* [MikScrollingBattleText](#mikscr-ngb-pdpb) - contains font save bug. Alternative addons: Parrot, sct, xCT+
+* **[MikScrollingBattleText](#mikscr-ngb-pdpb)** - contains font save bug. Alternative addons: Parrot, sct, xCT+
 * [NugComboBar](#nugcom-r-zkjy)
 * [NugRunning](#nugrunning)
-* [Omen](#omen)
-* [OmniBar](#omnibar) ${\textsf{\color{green}[external]}}$
-* [OmniCC](#omnicc)
+* **[Omen Threat Meter](#omen)**
+* **[OmniBar](#omnibar)** ${\textsf{\color{green}[external link]}}$
+* **[OmniCC](#omnicc)**
 * [Parrot](#parrot)
 * [Ovale](#ovale)
 * [Quartz](#quartz)
@@ -179,7 +181,7 @@
 * [RightClickModifier](#rightc-mod-4prh)
 * [Raeli's Spell Announcer (RSA)](#rsa)
 * [sct](#sct)
-* [SpellFlash](#spellflash)
+* **[SpellFlash](#spellflash)**
 * [Target Charms](#targetcharms)
 * [TrinketMenu](#trinke-u-7lbv)
 * [Vex Power](#vexpower)
@@ -194,10 +196,10 @@
 * [GoGoMount](#gogomount)
 * [PetBattle Teams](#petbat-tea)
 * [PetJournal Enhanced](#petjournal)
-* [PetTracker](#pettracker)
+* **[PetTracker](#pettracker)**
 * [PetTracker Carbonite](#pet-tra-car)
-* [Rarity](#rarity)
-* [Rematch](#rematch)
+* **[Rarity](#rarity)**
+* **[Rematch](#rematch)**
 * [Yay Mounts](#yaymounts)
 
 ### <a name="cursor"></a>Cursor <a href="#toc" class="goToc">⇧</a>
@@ -208,13 +210,13 @@
 
 ### <a name="damage-meters"></a>Damage Meters <a href="#toc" class="goToc">⇧</a>
 * [Details (r236)](#details)
-* [Details (backport)](#details-backport) - **Try This Version!**
-* [Details (SushiWoW backport)](#details-sushiwow) ${\textsf{\color{green}[external]}}$
+* **[Details (vaniron backport)](#details-backport)** - **Try This Version!**
+* [Details (SushiWoW backport)](#details-sushiwow) ${\textsf{\color{green}[external link]}}$
 * [EavesDrop](#eavesdrop)
 * [Recap](#recap)
-* [Recount](#recount)
+* **[Recount](#recount)**
 * [Skada](#skada)
-* [Skada (bkader backport)](#skada-bkader) ${\textsf{\color{green}[external]}}$
+* **[Skada (bkader backport)](#skada-bkader)** ${\textsf{\color{green}[external link]}}$
 * [TinyDPS](#tinydps)
 
 ### <a name="database"></a>Database <a href="#toc" class="goToc">⇧</a>
@@ -222,7 +224,7 @@
 
 ### <a name="data-export"></a>Data Export <a href="#toc" class="goToc">⇧</a>
 * [Accountant Classic](#acc-clas)
-* [Altoholic](#altoholic)
+* **[Altoholic](#altoholic)**
 * [Analyst](#analyst)
 * [Armory](#armory)
 * [Census Plus](#censusplus)
@@ -231,8 +233,8 @@
 * [Myslot](#myslot)
 
 ### <a name="development-tools"></a>Development Tools <a href="#toc" class="goToc">⇧</a>
-* [BugSack](#bugsack)
-* [!BugGrabber](#buggrabber)
+* **[BugSack](#bugsack)**
+* **[!BugGrabber](#buggrabber)**
 * [LibSharedMedia-3.0](#lib-shared-med)
 * [Spew](#spew)
 
@@ -244,7 +246,7 @@
 * [ItemLevelDisplay](#itemle-isp-vapm)
 * [KibsItemLevel](#kibsit-vel-dsbw)
 * [oGear](#ogear)
-* [Pawn](#pawn)
+* **[Pawn](#pawn)**
 * [RatingBuster](#rating-er-4cde)
 * [SimpleILevel](#simple-el-u74g)
 * [TopFit](#topfit)
@@ -254,17 +256,17 @@
 * [NoGuild](#noguild)
 
 ### <a name="healer"></a>Healer <a href="#toc" class="goToc">⇧</a>
-* [Clique](#clique)
+* **[Clique](#clique)**
 * [Decursive](#decursive)
 * [Grid2](#grid2)
-* [HealBot](#healbot)
+* **[HealBot](#healbot)**
 * [Healium](#healium)
 * [SmartRes2](#smartres2)
-* [VuhDo](#vuhdo)
+* **[VuhDo](#vuhdo)**
 
 ### <a name="looking-for-group"></a>Looking for Group <a href="#toc" class="goToc">⇧</a>
 * [AutoRole](#autorole)
-* [LFR Advanced](#lfradvanced)
+* **[LFR Advanced](#lfradvanced)**
 * [SafeQueue](#safequeue)
 
 ### <a name="loot"></a>Loot <a href="#toc" class="goToc">⇧</a>
@@ -274,7 +276,7 @@
 * [GrindLoot](#grindloot)
 * [HotLoot](#hotloot)
 * [Raid Roll](#raidroll)
-* [RCLootCouncil](#rclootcouncil)
+* **[RCLootCouncil](#rclootcouncil)**
 * [XLoot](#xloot)
 
 ### <a name="macro"></a>Macro <a href="#toc" class="goToc">⇧</a>
@@ -284,10 +286,10 @@
 ### <a name="mail"></a>Mail <a href="#toc" class="goToc">⇧</a>
 * [EasyMail](#easymail)
 * [MailMinder](#mailminder)
-* [Postal](#postal)
+* **[Postal](#postal)**
 
 ### <a name="map-and-minimap"></a>Map and Minimap <a href="#toc" class="goToc">⇧</a>
-* [Atlas](#atlas)
+* **[Atlas](#atlas)**
 * [Atlas Battlegrounds](#atlasbattlegrounds)
 * [Atlas Burning Crusade](#atlasbc)
 * [Atlas_Cataclysm](#atlas-cat-pkk6)
@@ -298,7 +300,7 @@
 * [Atlas_Transportation](#atlas-tra-nids)
 * [Atlas_WorldEvents](#atlas-wor-fxn0)
 * [Atlas_WrathoftheLichKing](#atlas-wra-0d9i)
-* [AtlasLoot](#atlasloot)
+* **[AtlasLoot](#atlasloot)**
 * [AtlasMajorCities Enhanced](#atlascities)
 * [AtlasQuest](#atlasquest)
 * [BasicMinimap](#basic-min-map)
@@ -307,18 +309,18 @@
 * [Carbonite BETA (542a1)](#carbonite-542a1 "Supports extra features like more map icons in Pandaria, but may show errors")
 * [Chinchilla](#chinchilla)
 * [Coordinates](#coordinates)
-* [HandyNotes](#handynotes)
+* **[HandyNotes](#handynotes)**
 * [MapOfScars](#mapofscars)
-* [Mapster](#mapster)
+* **[Mapster](#mapster)**
 * [Minimap Button Frame](#mbf)
-* [_NPCScan](#npcscan)
+* **[_NPCScan](#npcscan)**
 * [_NPCScan.Overlay](#npcsca-ove-fwxw)
 * [RareCoordinator](#rare-coord)
 * [RareSpawnOverlay](#raresp-ver-z6tq)
 * [Routes](#routes)
-* [SexyMap](#sexymap)
+* **[SexyMap](#sexymap)**
 * [SilverDragon](#silver-on-9dfp)
-* [TomTom](#tomtom)
+* **[TomTom](#tomtom)**
 
 ### <a name="minigames"></a>Minigames <a href="#toc" class="goToc">⇧</a>
 * [Peggle](#peggle)
@@ -328,7 +330,7 @@
 * [BlizzMove](#blizzmove)
 * [CalendarKeyboardFixer](#calend-key-fix)
 * [ColorTools](#colortools)
-* [MoveAnything](#movean-ng-7ktq)
+* **[MoveAnything](#movean-ng-7ktq)**
 * [StrataFix](#stratafix)
 
 ### <a name="nameplates"></a>Nameplates <a href="#toc" class="goToc">⇧</a>
@@ -337,21 +339,21 @@
 * [NameplateCooldowns](#namepl-ool-b7vs)
 * [PlateBuffs](#platebuffs)
 * [pNameplates](#pnameplates)
-* [TidyPlates](#tidyplates)
+* **[TidyPlates](#tidyplates)**
 * [TidyPlates_CleanPlates](#tidypl-cle-9w1p)
-* [TidyPlates_ThreatPlates](#tidypl-thr-o1st)
+* **[TidyPlates_ThreatPlates](#tidypl-thr-o1st)**
 
 ### <a name="professions-or-tradeskill"></a>Professions or Tradeskill <a href="#toc" class="goToc">⇧</a>
-* [Ackis Recipe List](#ackis)
+* **[Ackis Recipe List](#ackis)**
 * [Advanced Trade Skill Window](#atsw)
 * [Archaeology Helper](#archae-hel)
-* [Archy](#archy)
+* **[Archy](#archy)**
 * [Bloodhound2](#bloodh-2-2e0h)
 * [FarmHud](#farmhud)
-* [FishingBuddy](#fishin-dy-6tzy)
+* **[FishingBuddy](#fishin-dy-6tzy)**
 * [Gatherer](#gatherer)
-* [GatherMate2](#gather-2-tio6)
-* [GatherMate2 Data](#gather-dat)
+* **[GatherMate2](#gather-2-tio6)**
+* **[GatherMate2 Data](#gather-dat)**
 * [GatherNow](#gathernow)
 * [GemHelper](#gemhelper)
 * [Minimal Archeology](#min-arch)
@@ -373,9 +375,9 @@
 * [Capping](#capping)
 * [GladiatorlosSA](#gladia-oss-pw0m)
 * [Gladius](#gladius)
-* [GladiusEx](#gladius-ex)
+* **[GladiusEx](#gladius-ex)**
 * [GladiusMoP](#gladius-mop)
-* [Healers-Have-To-Die](#healer-ve--zo72)
+* [H.H.T.D. (Healers-Have-To-Die)](#healer-ve--zo72)
 * [Juked](#juked)
 * [LoseControl](#loseco-l-onmj)
 * [PVPSound](#pvpsound)
@@ -390,17 +392,17 @@
 * [Broker_Everything](#broker-eve-qdgy)
 * [CT_Mod](#ct-core)
 * [eAlignUpdated](#ealign-ted-lyho)
-* [Leatrix_Plus](#leatri-plu-5rdh)
+* **[Leatrix_Plus](#leatri-plu-5rdh)**
 * [Minimalist](#minimalist)
 * [Titan](#titan)
-* [Titan (full)](#titanfull)
+* **[Titan (full)](#titanfull)**
 
 ### <a name="quests-and-leveling"></a>Quests and Leveling <a href="#toc" class="goToc">⇧</a>
 * [BetterEXP](#betterexp)
 * [Dugi Questing Essential](#dugi)
 * [Factionizer](#factio-r-74y4)
 * [Grail](#grail)
-* [Immersion](#immersion) ${\textsf{\color{green}[external]}}$
+* [Immersion](#immersion) ${\textsf{\color{green}[external link]}}$
 * [LightHeaded](#lightheaded)
 * [Loremaster](#loremaster)
 * [QuestAnnouncer4](#questa-nce-hxcz)
@@ -427,9 +429,9 @@
 * [TipTac](#tiptac)
 
 ### <a name="transmog"></a>Transmogrification <a href="#toc" class="goToc">⇧</a>
-* [All The Things](#all-the-things) ${\textsf{\color{green}[external]}}$
+* **[All The Things](#all-the-things)** ${\textsf{\color{green}[external link]}}$
 * [Cosplay](#cosplay)
-* [MogIt (all modules)](#mogit-full)
+* **[MogIt (all modules)](#mogit-full)**
 * [MogIt](#mogit)
 * [MogIt_Boutique](#mogit-bou)
 * [MogIt Highlighter](#mogit-hig)
@@ -439,7 +441,7 @@
 ### <a name="unit-frames"></a>Unit Frames <a href="#toc" class="goToc">⇧</a>
 * [CompactRaid](#compac-d-pt0i)
 * [Easy Frames](#easy-frames)
-* [ElvUI](#elvui) ${\textsf{\color{green}[external]}}$ - whole user interface
+* **[ElvUI](#elvui)** ${\textsf{\color{green}[external link]}}$ - whole user interface
 * [GhettoFrames](#ghettoframes)
 * [Lorti UI](#lorti-ui)
 * [nUI](#nui) - whole user interface
@@ -447,14 +449,14 @@
 * [oUF_Lanerra](#ouf-lan-vrre)
 * [oUF_P3lim](#ouf-p3lim)
 * [PitBull4](#pitbull4)
-* [ShadowedUnitFrames](#shadow-itf-upky)
+* **[ShadowedUnitFrames](#shadow-itf-upky)**
 * [SpartanUI](#spartanui) - whole user interface
 * [Stuf Unit Frames](#stuf)
 * [Target Class Icon](#target-cla-ico)
 * [Target Percent](#target-per)
 * [Target Portrait Percent Health (Portrait Health)](#target-por-hea)
 * [UnitFramesImproved](#unitfr-imp-ne3z)
-* [XPerl](#xperl)
+* **[XPerl](#xperl)**
 
 ### <a name="class"></a>*Class* <a href="#toc" class="goToc">⇧</a>
 
@@ -632,7 +634,7 @@
 * <a id='broker-eve-qdgy'></a>**[Broker_Everything](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Broker_Everything_v5.4.3.final2.zip>)** - Broker plugins for: zone text, durability, calendar, tracking, bags, xp, dualspec, gold, clock, curency, location, fps, latency, memory usage, nameplates, guild and friends. You know, the bare essentials.
 * <a id='bugsack'></a>**[BugSack](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BugSack-r278-release.zip>)** - Toss those bugs inna sack.
 * <a id='buttonbin'></a>**[ButtonBin](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/ButtonBin-r86.zip>)** - A bin for all your LibDataBroker buttons
-* <a id='button-e-cghx'></a>**[ButtonForge](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/ButtonForge_v0.9.32.zip>)** - Add as many or few extra Action Bars and Buttons to your user interface to complement the standard (or other) Action Bars
+* <a id='button-e-cghx'></a>**[Button Forge](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/ButtonForge_v0.9.32.zip>)** - Add as many or few extra Action Bars and Buttons to your user interface to complement the standard (or other) Action Bars
 * <a id='buyemall'></a>**[BuyEmAll](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BuyEmAll-5.4.8.zip>)** - Enhances shift-click interface at vendors.
 
 ### <a name="c"></a>C <a href="#toc" class="goToc">⇧</a>
@@ -670,7 +672,7 @@
 * <a id='deathnote'></a>**[DeathNote](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DeathNote-v1.8b.zip>)** - Death analysis tool
 * <a id='decursive'></a>**[Decursive](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Decursive-2.7.3.2.zip>)** - Afflictions display and cleaning for solo, group and raid with advanced filtering and priority system.
 * <a id='details'></a>**[Details (r236)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Details-r236.zip>)** - Essential tool to impress that chick in your raid. Original version v1.29.3 r236 (2014-10-11) when Retail was Mists of Pandaria 5.4.8.
-* <a id='details-backport'></a>**[Details (backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Details_Backported_5.4.8.zip>)** - Essential tool to impress that chick in your raid. Backport from Details 8.3.0.7269.140 (2020-02-10) when Retail was Battle for Azeroth 8.3.0.
+* <a id='details-backport'></a>**[Details (vaniron backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Details_Backported_5.4.8.zip>)** - Essential tool to impress that chick in your raid. Backport from Details 8.3.0.7269.140 (2020-02-10) when Retail was Battle for Azeroth 8.3.0.
 * <a id='dominos'></a>**[Dominos](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Dominos_5.4.12.zip>)** - A main actionbar replacement
 * <a id='doom-coo-2ddv'></a>**[Doom_CooldownPulse](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Doom_CooldownPulse-MoP.zip>)** - Flash an ability's icon in the middle of the screen when it comes off cooldown.
 * <a id='dreads-vr-j8sy'></a>**[DreadSprayVR](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DreadSprayVR-r5.zip>)** - VR HUD for Dread Spray sequences in the Sha of Fear encounter
@@ -741,7 +743,7 @@
 * <a id='handynotes'></a>**[HandyNotes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HandyNotes-1.2.1.zip>)** - Handy notes for your maps
 * <a id='haveidonethat'></a>**[HaveIDoneThat](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HaveIDoneThat-v4.zip>)** - ...have I done that (probably achievement-related) thing?
 * <a id='healbot'></a>**[HealBot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HealBot_5.4.8.4.ALL.zip>)** - Adds a panel with skinable bars for healing, decursive, buffing, ressing, range checking and aggro tracking
-* <a id='healer-ve--zo72'></a>**[Healers-Have-To-Die](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Healers-Have-To-Die-2.3-NamePlateHooker-fix.zip>)** - Spot those bloody healers instantly and help them accomplish their destiny! (PVP and PVE)
+* <a id='healer-ve--zo72'></a>**[H.H.T.D. (Healers-Have-To-Die)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Healers-Have-To-Die-2.3-NamePlateHooker-fix.zip>)** - Spot those bloody healers instantly and help them accomplish their destiny! (PVP and PVE)
 * <a id='healium'></a>**[Healium](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Healium-v_2.1.13.zip>)** - A healing user-interface addon that provides up to 15 customizable buttons next to each party or raid members name. Based on FB Healbox.
 * <a id='hear-kitty'></a>**[Hear Kitty](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HearKitty-MoP-1.5.3.zip>)** - plays soothing and distinct orchestral sounds as you gain and spend your combat resources.  It's like having your own theme music!  You'll hear tones as you gain combo points or stacks of your buffs, and when you hear the final note played, you'll know it's time for a finishing move.  Never watch for little red dots or buff stacks again!
 * <a id='hekili'></a>**[Hekili Priority Helper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Hekili-r77.zip>)** - ability priority helper addon that recommends several steps into the future. It uses a SimulationCraft-like action priority list (APL) to recommend the next ability to use. Only currently supports: Elemental and Enhancement Shaman.
@@ -998,7 +1000,7 @@
 * <a id='weakauras'></a>**[WeakAuras 2.0.8](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-2.0.8.zip>)** - A powerful, comprehensive utilty for displaying graphics and information based on buffs, debuffs, and other triggers.
 * <a id='wholly'></a>**[Wholly](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/Wholly-046.zip>)** - Shows quest database and map pins
 * <a id='who-pul-it'></a>**[Who Pulled It](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WhoPulledIt_7.zip>)** - Notifies you of a group member pulling an enemy if everybody was previously out of combat.
-* <a id='wim'></a>**[WIM](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WIM-3.6.18.zip>)** - Give whispers an instant messenger feel.
+* <a id='wim'></a>**[WIM (WoW Instant Messenger)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WIM-3.6.18.zip>)** - Give whispers an instant messenger feel.
 * <a id='world-bos-sta'></a>**[World Boss Status](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WorldBossStatus-v3.1.zip>)** - tracks and displays the world bosses defeated by all your characters on the same realm
 * <a id='wowpro'></a>**[WowPro](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WoWPro_v2.7.0T.zip>)** - Guides created by the WoW-Pro Community. You will need either TomTom or Carbonite installed for full functionality.
 * <a id='wowvid'></a>**[WoWVid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WoWVid-1.6-50400.zip>)** - (WoW Video) allows the user to watch movies inside WoW while doing dailies or grinding.
