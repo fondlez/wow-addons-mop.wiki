@@ -371,7 +371,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Afflicted](#afflicted)
 * [BattlegroundTargets](#bat-tar)
 * [BG Spy](#bgspy)
-* [BigDebuffs (ManneN1 backport)](#big-man)
+* **[BigDebuffs (ManneN1 backport)](#big-man)**
 * [Capping](#capping)
 * [GladiatorlosSA](#gladia-oss-pw0m)
 * [Gladius](#gladius)
@@ -391,7 +391,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Bazooka](#bazooka)
 * [Broker_Everything](#broker-eve-qdgy)
 * [CT_Mod](#ct-core)
-* [eAlignUpdated](#ealign-ted-lyho)
+* [eAlign Updated](#ealign-ted-lyho)
 * **[Leatrix_Plus](#leatri-plu-5rdh)**
 * [Minimalist](#minimalist)
 * [Titan](#titan)
@@ -683,7 +683,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 
 ### <a name="e"></a>E <a href="#toc" class="goToc">⇧</a>
 
-* <a id='ealign-ted-lyho'></a>**[eAlignUpdated](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/eAlignUpdated.zip>)** - A simple alignment grid.
+* <a id='ealign-ted-lyho'></a>**[eAlign Updated](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/eAlignUpdated.zip>)** - A simple alignment grid.
 * <a id='easy-frames'></a>**[Easy Frames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EasyFrames-MoP-backport.zip>)** - Make your unit frames colored and glorious. This addon is a fork of GhettoFrames (but it's only visual fork, because all code written from scratch).
 * <a id='easymail'></a>**[EasyMail](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EasyMail_3_6.zip>)** - Mail frame mod that allows the user to select addressees from a drop-down list and to automatically collect all attachments from all mails in the in-box 
 * <a id='eavesdrop'></a>**[EavesDrop](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EavesDrop-v2.54.zip>)** - A simple combat log that shows events (such as damage, heal, buff/debuff...), using icons and colors to make it easy to find important information by a quick skim. It separates incoming events (left side) from outgoing events (right side) from misc. events (middle).
