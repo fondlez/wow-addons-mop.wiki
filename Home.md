@@ -209,8 +209,8 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [SnowfallCursor](#snowfa-rso-3p53)
 
 ### <a name="damage-meters"></a>Damage Meters <a href="#toc" class="goToc">⇧</a>
-* [Details (r236)](#details)
-* **[Details (vaniron backport)](#details-backport)** - **Try This Version!**
+* **[Details (r236)](#details)**
+* [Details (vaniron backport)](#details-backport)** - **Try This Version!**
 * [Details (SushiWoW backport)](#details-sushiwow) ${\textsf{\color{green}[external link]}}$
 * [EavesDrop](#eavesdrop)
 * [Recap](#recap)
