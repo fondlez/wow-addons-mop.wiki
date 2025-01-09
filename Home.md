@@ -167,7 +167,6 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [KethoCombatLog](#ketho-com-log)
 * [Killshot](#killshot)
 * [LittleBuddha](#littlebuddha)
-* [MagicMarker](#magicm-r-17ev)
 * **[MikScrollingBattleText](#mikscr-ngb-pdpb)** - contains a font save bug, if you change fonts. Alternatives: Parrot, sct, xCT+
 * [NugComboBar](#nugcom-r-zkjy)
 * [NugRunning](#nugrunning)
@@ -797,7 +796,6 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='macrot-it-3xwd'></a>**[MacroToolkit](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MacroToolkit-v5.4.0.4.zip>)** - Enhanced macro frame with additional tools
 * <a id='magenuggets'></a>**[Mage Nuggets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MageNuggets-3.42.zip>)** - Mage Nuggets is a mage utility with many useful nuggets to make the lives of mages easier.
 * <a id='magicrunes'></a>**[Magic Runes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MagicRunes-r96.zip>)** - Deathknight Rune Display.
-* <a id='magicm-r-17ev'></a>**[MagicMarker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MagicMarker-1.0.193.zip>)** - Automated smart raid marking to speed up trash clearing in instance runs
 * <a id='mailminder'></a>**[MailMinder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MailMinder-5.2.0-1.0-1-ge953615.zip>)** - Records mail when visiting the mailbox to make keeping track of mail and expiration dates easy.
 * <a id='mapofscars'></a>**[MapOfScars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MapOfScars-1.2.zip>)** - SkyCompass
 * <a id='mapster'></a>**[Mapster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Mapster_5.4.8.zip>)** - Simple Map Mod
