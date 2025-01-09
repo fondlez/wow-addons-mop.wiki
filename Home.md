@@ -166,7 +166,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [KethoCombatLog](#ketho-com-log)
 * [Killshot](#killshot)
 * [LittleBuddha](#littlebuddha)
-* **[MikScrollingBattleText](#mikscr-ngb-pdpb)** - contains a font save bug, if you change fonts. Alternatives: [Parrot](#parrot), [sct](#sct), [Dandruff xCT+](#xct-)
+* **[MikScrollingBattleText](#mikscr-ngb-pdpb)** - contains a font save bug, if you change fonts. Alternatives: [Dandruff xCT+](#xct-), [Parrot](#parrot), [sct](#sct)
 * [NugComboBar](#nugcom-r-zkjy)
 * [NugRunning](#nugrunning)
 * **[Omen Threat Meter](#omen)**
