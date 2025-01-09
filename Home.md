@@ -142,7 +142,6 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * **[WIM (WoW Instant Messenger)](#wim)**
 
 ### <a name="combat"></a>Combat <a href="#toc" class="goToc">⇧</a>
-* [Ability Team Tracker](#ATT) ${\textsf{\color{green}[external link]}}$
 * [Acheron](#acheron)
 * [Announce Interrupts](#annou-int)
 * [BadPet](#badpet)
@@ -369,11 +368,14 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [xanMortarPestle](#xan-mor-pes)
 
 ### <a name="pvp"></a>PvP <a href="#toc" class="goToc">⇧</a>
+* [Ability Team Tracker (ATT)](#ATT) ${\textsf{\color{green}[external link]}}$
 * [Afflicted](#afflicted)
 * [BattlegroundTargets](#bat-tar)
 * [BG Spy](#bgspy)
 * **[BigDebuffs (ManneN1 backport)](#big-man)**
 * [Capping](#capping)
+* [DiminishingReturns](#dimini-ret)
+* [DRTracker (Standalone)](#drtracker)
 * [GladiatorlosSA](#gladia-oss-pw0m)
 * [Gladius](#gladius)
 * **[GladiusEx](#gladius-ex)**
@@ -675,11 +677,13 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='decursive'></a>**[Decursive](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Decursive-2.7.3.2.zip>)** - Afflictions display and cleaning for solo, group and raid with advanced filtering and priority system.
 * <a id='details'></a>**[Details (r236)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Details-r236.zip>)** - Essential tool to impress that chick in your raid. Original version v1.29.3 r236 (2014-10-11) when Retail was Mists of Pandaria 5.4.8.
 * <a id='details-backport'></a>**[Details (vaniron backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Details_Backported_5.4.8.zip>)** - Essential tool to impress that chick in your raid. Backport from Details 8.3.0.7269.140 (2020-02-10) when Retail was Battle for Azeroth 8.3.0.
+* <a id='dimini-ret'></a>**[DiminishingReturns](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DiminishingReturns-v1.4-beta.zip>)** - helps tracking your teammate and own diminishing returns on hostile players by attaching icons to unit frames.
 * <a id='dominos'></a>**[Dominos](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Dominos_5.4.12.zip>)** - A main actionbar replacement
 * <a id='doom-coo-2ddv'></a>**[Doom_CooldownPulse](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Doom_CooldownPulse-MoP.zip>)** - Flash an ability's icon in the middle of the screen when it comes off cooldown.
 * <a id='dreads-vr-j8sy'></a>**[DreadSprayVR](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DreadSprayVR-r5.zip>)** - VR HUD for Dread Spray sequences in the Sha of Fear encounter
 * <a id='droodfocus'></a>**[DroodFocus](https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DroodFocus_5.2.3.zip)** - Buffs / Debuffs tracker, energy monitor, combo points, and more... for druid feral/guardian
 * <a id='dropth-ape-u7xu'></a>**[DropTheCheapestThing](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DropTheCheapestThing-v3.6.5.zip>)** - Drop the cheapest thing you're carrying
+* <a id='drtracker'></a>**[DrTracker (Standalone)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DRTrackerMoP.zip>)** - Tracks diminishing returns for CC in arenas
 * <a id='dugi'></a>**[Dugi Questing Essential](https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DugisGuideViewerZ_2.740.zip)** - All-In-One addon for anything to do with questing & leveling.
 * <a id='dxe'></a>**[DXE](https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DXE-v635-69-g3cd6560.zip)** - Deus Vox Encounters (DXE) is a boss mod inspired by RDX
 
