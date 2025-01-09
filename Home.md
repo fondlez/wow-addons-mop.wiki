@@ -377,7 +377,8 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [DiminishingReturns](#dimini-ret)
 * [DRTracker (Standalone)](#drtracker)
 * [GladiatorlosSA](#gladia-oss-pw0m)
-* [Gladius](#gladius)
+* [Gladius 3.3.6](#gladius) - **Not Recommended!** Warning: issue with detection of arena members
+* [Gladius 3.3.6 (Ay fix)](#gladius-ay) - fix for arena members detection issue
 * **[GladiusEx](#gladius-ex)**
 * [GladiusMoP](#gladius-mop)
 * [H.H.T.D. (Healers-Have-To-Die)](#healer-ve--zo72)
@@ -728,7 +729,8 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='gemhelper'></a>**[GemHelper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GemHelper-5.4.2.zip>)** - Search, filter and craft gems in the game!
 * <a id='genie'></a>**[Genie](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Genie-4.3.zip>)** - Genie helps you organize your bags, bank and/or guildbank
 * <a id='gladia-oss-pw0m'></a>**[GladiatorlosSA](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GladiatorlosSA-2.0.5b.zip>)** - PVP Spell Sound Alert
-* <a id='gladius'></a>**[Gladius](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gladius_3.3.6.zip>)** - Arena enemy unit frames.
+* <a id='gladius'></a>**[Gladius 3.3.6](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gladius_3.3.6.zip>)** - **Not Recommended!** Arena enemy unit frames. **Warning:** issue with detection of arena members.
+* <a id='gladius-ay'></a>**[Gladius 3.3.6 (Ay fix)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gladius-3.3.6-3v3-solo-queue-fix-%5BAy%5D.zip>)** - Arena enemy unit frames. Detection of arena members **FIXED**
 * <a id='gladius-ex'></a>**[GladiusEx](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GladiusEx-v0.33-beta.zip>)** - GladiusEx is an arena unit frames addon based on Gladius.
 * <a id='gladius-mop'></a>**[GladiusMoP](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GladiusMoP541.zip>)** - a Gladius replacement addon
 * <a id='global-rel-c1q1'></a>**[GlobalIgnoreList](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GlobalIgnoreList_6.0.4.zip>)** - Maintain an ignore list across all characters and optionally servers
