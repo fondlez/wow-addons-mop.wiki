@@ -453,6 +453,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [oUF_P3lim](#ouf-p3lim)
 * [PitBull4](#pitbull4)
 * **[ShadowedUnitFrames](#shadow-itf-upky)**
+* [ShestakUI](#shestakui) - whole user interface
 * [SpartanUI](#spartanui) - whole user interface
 * [Stuf Unit Frames](#stuf)
 * [Target Class Icon](#target-cla-ico)
@@ -933,6 +934,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='shared-sou'></a>**[SharedMedia Additional Sounds](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SharedMediaAdditionalSounds-r7.zip>)** - Registers 26 additional sounds into LibSharedMedia's storage.
 * <a id='shared-noa-fon'></a>**[SharedMedia No Asian Fonts](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SharedMediaNoAsianFonts-v5.zip>)** - Removes the Chinese and Korean versions of default game fonts from SharedMedia in Western and Russian game clients.
 * <a id='shared-cla-fon'></a>**[SharedMedia ClassicalFonts](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SharedMedia_ClassicalFonts-Release_1.0.5.zip>)** - Inserts 15 additional fonts into LibSharedMedia's storage.
+* <a id='shestakui'></a>**[ShestakUI](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShestakUI_4.5.9.zip>)** - modular, lightweight, all-in-one overhaul for the World of Warcraft interface. It aims to streamline and clean up the interface, removing unnecessary frills and wasted space as well as fill in some of the holes left in the default UI.
 * <a id='shieldmaid'></a>**[Shield Maid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShieldMaid.zip>)** - A tracker for Shield Block and Shield Barrier.
 * <a id='shieldsup'></a>**[ShieldsUp](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/ShieldsUp-5.4.8.186.zip>)** - Text-based shaman shield monitor.
 * <a id='sas'></a>**[Simple Action Sets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SimpleActionSets.zip>)** - Allows all existing actions to be saved to a set which can be changed to later.
