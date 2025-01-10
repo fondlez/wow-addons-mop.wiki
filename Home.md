@@ -166,7 +166,9 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [KethoCombatLog](#ketho-com-log)
 * [Killshot](#killshot)
 * [LittleBuddha](#littlebuddha)
-* **[MikScrollingBattleText](#mikscr-ngb-pdpb)** - contains a font save bug, if you change fonts. Alternatives: [Dandruff xCT+](#xct-), [Parrot](#parrot), [sct](#sct)
+* **[MikScrollingBattleText](#mikscr-ngb-pdpb)**
+    * contains a font save bug, if you change fonts. 
+    * Alternatives: [Dandruff xCT+](#xct-), [Parrot](#parrot), [sct](#sct)
 * [NugComboBar](#nugcom-r-zkjy)
 * [NugRunning](#nugrunning)
 * **[Omen Threat Meter](#omen)**
@@ -185,7 +187,9 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [TrinketMenu](#trinke-u-7lbv)
 * [Vex Power](#vexpower)
 * [Who Pulled It](#who-pul-it)
-* [wMarker](#wMarker) - clearing world markers does not work. Alternatives: [DArcBinds](#darcbinds) (keybinds only)
+* [wMarker](#wMarker)
+    * clearing world markers does not work. 
+    * Alternatives: [DArcBinds](#darcbinds) (keybinds only)
 
 ### <a name="companions"></a>Companions <a href="#toc" class="goToc">⇧</a>
 * [Auto Safari Hat (ASH)](#auto-saf-hat)
@@ -306,6 +310,8 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [BasicMinimap](#basic-min-map)
 * [ButtonBin](#buttonbin)
 * [Carbonite (5106)](#carbonite "Older, but safer version. It should have less errors, but may also have less features than later versions")
+    * Points of Interest like Inn, bank, Repair and others may not work on Pandaria map
+    * Alternatives: [Carbonite BETA (542a1)](#carbonite-542a1)
 * [Carbonite BETA (542a1)](#carbonite-542a1 "Supports extra features like more map icons in Pandaria, but may show errors")
 * [Chinchilla](#chinchilla)
 * [Coordinates](#coordinates)
@@ -376,8 +382,10 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Capping](#capping)
 * [DRTracker (Standalone)](#drtracker)
 * [GladiatorlosSA](#gladia-oss-pw0m)
-* [Gladius 3.3.6](#gladius) - **Warning:** issue with detection of arena members. Alternatives: [GladiusEx](#gladius-ex), [Gladius 3.3.6 (Ay fix)](#gladius-ay)
-* [Gladius 3.3.6 (Ay fix)](#gladius-ay) - Fixed: arena members detection issue
+* [Gladius 3.3.6](#gladius) 
+    * **Warning:** issue with detection of arena members. 
+    * Alternatives: [GladiusEx](#gladius-ex), [Gladius 3.3.6 (Ay fix)](#gladius-ay)
+* [Gladius 3.3.6 (Ay fix)](#gladius-ay)
 * **[GladiusEx](#gladius-ex)**
 * [GladiusMoP](#gladius-mop)
 * [H.H.T.D. (Healers-Have-To-Die)](#healer-ve--zo72)
