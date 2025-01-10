@@ -374,7 +374,6 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [BG Spy](#bgspy)
 * **[BigDebuffs (ManneN1 backport)](#big-man)**
 * [Capping](#capping)
-* [DiminishingReturns](#dimini-ret)
 * [DRTracker (Standalone)](#drtracker)
 * [GladiatorlosSA](#gladia-oss-pw0m)
 * [Gladius 3.3.6](#gladius) - **Warning:** issue with detection of arena members. Alternatives: [GladiusEx](#gladius-ex), [Gladius 3.3.6 (Ay fix)](#gladius-ay)
@@ -678,7 +677,6 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='decursive'></a>**[Decursive](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Decursive-2.7.3.2.zip>)** - Afflictions display and cleaning for solo, group and raid with advanced filtering and priority system.
 * <a id='details'></a>**[Details (r236)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Details-r236.zip>)** - Essential tool to impress that chick in your raid. Original version v1.29.3 r236 (2014-10-11) when Retail was Mists of Pandaria 5.4.8.
 * <a id='details-backport'></a>**[Details (vaniron backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Details_Backported_5.4.8.zip>)** - Essential tool to impress that chick in your raid. Backport from Details 8.3.0.7269.140 (2020-02-10) when Retail was Battle for Azeroth 8.3.0.
-* <a id='dimini-ret'></a>**[DiminishingReturns](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DiminishingReturns-v1.4-beta.zip>)** - helps tracking your teammate and own diminishing returns on hostile players by attaching icons to unit frames.
 * <a id='dominos'></a>**[Dominos](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Dominos_5.4.12.zip>)** - A main actionbar replacement
 * <a id='doom-coo-2ddv'></a>**[Doom_CooldownPulse](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Doom_CooldownPulse-MoP.zip>)** - Flash an ability's icon in the middle of the screen when it comes off cooldown.
 * <a id='dreads-vr-j8sy'></a>**[DreadSprayVR](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DreadSprayVR-r5.zip>)** - VR HUD for Dread Spray sequences in the Sha of Fear encounter
