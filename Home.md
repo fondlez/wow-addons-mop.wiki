@@ -238,6 +238,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Myslot](#myslot)
 
 ### <a name="development-tools"></a>Development Tools <a href="#toc" class="goToc">⇧</a>
+* **[Ace3](#ace3)**
 * **[BugSack](#bugsack)**
 * **[!BugGrabber](#buggrabber)**
 * [LibSharedMedia-3.0](#lib-shared-med)
@@ -558,6 +559,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 ### <a name="a"></a>A <a href="#toc" class="goToc">⇧</a>
 
 * <a id='acc-clas'></a>**[Accountant Classic](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Accountant_Classic-v2.5.20.zip)** - basic tool to track your monetary incoming and outgoings within WoW. It logs per-session and running totals of how much money you have spent and earned from vendors / loot / quests etc...
+* <a id='ace3'></a>**[Ace3](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Ace3-r1112.zip>)** - a comprehensive framework for WoW AddOn development to streamline many of the common tasks in developing addons. This includes many shared libraries, including lifecycles, saved variables, configuration, event handling, network communications, and more.
 * <a id='acheron'></a>**[Acheron](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Acheron-v2.0.1.zip)** - death reports.
 * <a id='ach-rem'></a>**[Achievements Reminder](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AchievementsReminder5.421.zip)** - Shows list of achieves that are avaible in a zone and tactics for them
 * <a id='ackis'></a>**[Ackis Recipe List](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AckisRecipeList-3.0.5.zip)** - scan your trade skills and provide information on how to obtain recipes.
