@@ -84,6 +84,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [GnomishVendorShrinker](#gnomis-dor-cpk2)
 * [GnomishVendorShrinker (Vaniron backport)](#gnomis-vaniron) 
 * [idTip](#idtip)
+* [KiwiFarm-MOP](#kiwifarm-mop) ${\textsf{\color{green}[external link]}}$
 * [MrPlow](#mrplow)
 * [ReagentRestocker](#reagen-toc-m4d6)
 * [Scrap](#scrap)
@@ -540,6 +541,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='details-sushiwow'></a>Details: https://github.com/SushiWoW/MoP-Details
 * <a id='elvui'></a>ElvUI - https://github.com/ElvUI-MoP/ElvUI-5.4.8
 * <a id='immersion'></a>Immersion: https://github.com/SushiWoW/MoP-Immersion
+* <a id='kiwifarm-mop'></a>KiwiFarm-MOP: https://github.com/kiwiibg/KiwiFarm-MOP
 * <a id='masque-skins'></a>Masque Skins: https://github.com/SFX-WoW/Masque/wiki/Skin-List
 * <a id='omnibar'></a>OmniBar: https://github.com/ManneN1/OmniBar-MoP
 * Simulation Craft addon: https://github.com/kennipj/SimulationCraft-Addon-5.4.8
