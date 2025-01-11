@@ -535,18 +535,18 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * vaniron - https://github.com/vaniron?tab=repositories&q=MoP
 
 ## Other Addons <a href="#toc" class="goToc">⇧</a>
-* <a id='ATT'></a>Ability Team Tracker(ATT): https://github.com/SushiWoW/MoP-ATT
-* <a id='all-the-things'></a>All The Things: https://github.com/Maczuga/AllTheThings-MoP
-* BigDebuffs: https://github.com/ManneN1/BigDebuffs-MoP
-* <a id='details-sushiwow'></a>Details: https://github.com/SushiWoW/MoP-Details
-* <a id='elvui'></a>ElvUI - https://github.com/ElvUI-MoP/ElvUI-5.4.8
-* <a id='immersion'></a>Immersion: https://github.com/SushiWoW/MoP-Immersion
-* <a id='kiwifarm-mop'></a>KiwiFarm-MOP: https://github.com/kiwiibg/KiwiFarm-MOP
-* <a id='masque-skins'></a>Masque Skins: https://github.com/SFX-WoW/Masque/wiki/Skin-List
-* <a id='omnibar'></a>OmniBar: https://github.com/ManneN1/OmniBar-MoP
-* Simulation Craft addon: https://github.com/kennipj/SimulationCraft-Addon-5.4.8
-* <a id='skada-bkader'></a>Skada for MoP Revisited: https://github.com/bkader/Skada-MoP/
-* WeakAuras2: https://github.com/Maczuga/WeakAuras2-MoP
+* <a id='ATT'></a>**[Ability Team Tracker(ATT) (SushiWoW backport)](https://github.com/SushiWoW/MoP-ATT)** - Track the cooldowns of your party members. Intended for PvP but can also be used in PvE, inspired by the old Party Ability Bars (PAB) (Arena Team Tracker has been renamed to Ability Team Tracker starting with version v8.88). Typing `/att` - Opens the option tab with settings and ability editor.
+* <a id='all-the-things'></a>**[All The Things (Maczuga backport)](https://github.com/Maczuga/AllTheThings-MoP)** - Do you find yourself completing old content just so that you can get literally everything for your Collections? Say no more! ALL THE THINGS will help you with your endeavor by giving you the ability to track your completion for everything. Supports tracking of Appearances, Illusions, Mounts, Pets, Toys, Music Rolls, and Titles. 
+* **[BigDebuffs (ManneN1 backport)](https://github.com/ManneN1/BigDebuffs-MoP)** - an extremely lightweight addon that hooks the Blizzard raid frames to increase the debuff size of crowd control effects. Additionally, it replaces unit frame portraits with debuff durations when important debuffs are present.
+* <a id='details-sushiwow'></a>**[Details (SushiWoW backport)](https://github.com/SushiWoW/MoP-Details)** - Most powerful, reliable, handsome, damage meter for World of Warcraft.
+* <a id='elvui'></a>**[ElvUI (Apollyonn backport)](https://github.com/ElvUI-MoP/ElvUI-5.4.8)** - a user interface designed around user-friendliness with extra features that are not included in the standard UI. Consistently by far the most popular whole user interface addon replacement for World of Warcraft
+* <a id='immersion'></a>**[Immersion (SushiWoW backport)](https://github.com/SushiWoW/MoP-Immersion)** - a replacement for the quest & gossip frames. Inspired by the talking head frame, it is a solution to the wall of quest text you never read, without hindering your progress. Skip ahead, accept quests and select dialogue options with the press of a single button or simply click anywhere on the frame to pick up the next quest. All your hotkeys are customizable and you can even use number keys to press specific gossip/quest options.
+* <a id='kiwifarm-mop'></a>**[KiwiFarm-MOP (kiwiibg backport)](https://github.com/kiwiibg/KiwiFarm-MOP)** - a small window which tracks gold & items looted and determines items values based upon pricing sources selected. Useful for farming and determining gold per hour earned. The addon can use Auctionator, TradeSkillMaster4, Aux and RECrystallize as price sources. Also tracks and displays instance resets & lock time.
+* <a id='masque-skins'></a>**[Masque Skins](https://github.com/SFX-WoW/Masque/wiki/Skin-List)** - in-progress list of skins that are available for [Masque](#masque)
+* <a id='omnibar'></a>**[OmniBar (ManneN1 backport)](https://github.com/ManneN1/OmniBar-MoP)** - an extremely lightweight addon that tracks enemy cooldowns. Now for MoP! To open the options panel, type `/ob`
+* **[Simulation Craft addon (kennipj backport)](https://github.com/kennipj/SimulationCraft-Addon-5.4.8)** - a small addon that simplifies the process of generating a Simulationcraft profile for your character. Typing the chat command `/simc` will bring up a text box containing an exported profile for your character. This profile can be copy/pasted into SimC's "Simulate" window or into any text editor and saved as a .simc file.
+* <a id='skada-bkader'></a>**[Skada for MoP Revisited](https://github.com/bkader/Skada-MoP/)** - a modular damage meter with various viewing modes, segmented fights and customizable windows. It aims to be highly efficient with memory and CPU. This is total rewrite of the original addon, it all started from version r301 for 3.3.5 and built up to the current state.
+* **[WeakAuras2 (Maczuga backport)](https://github.com/Maczuga/WeakAuras2-MoP)** - a powerful and flexible framework that allows the display of highly customizable graphics on World of Warcraft's user interface to indicate buffs, debuffs, and other relevant information. This addon was created to be a lightweight replacement for Power Auras but has since introduced more functionalities while remaining efficient and easy to use.
 
 ## Other Resources <a href="#toc" class="goToc">⇧</a>
 * Shared weakauras (WAs) and ElvUI profiles: https://wa.stormforge.gg/
