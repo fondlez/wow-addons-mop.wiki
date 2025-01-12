@@ -120,6 +120,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [ElkBuffBars](#elkbuf-s-ezxo)
 * [NeedToKnow](#needtoknow)
 * [PhanxBuffs](#phanxbuffs)
+* [Power Auras Classic](#power-aur-cla)
 * [Raven](#raven)
 * [SmartBuff](#smartbuff)
 * [TellMeWhen](#tellmewhen)
@@ -892,6 +893,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='pnameplates'></a>**[pNameplates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/pNameplates-v3.1.4.zip>)** - Lightweight Nameplate addon 
 * <a id='poisoner'></a>**[Poisoner](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Poisoner-5.4_rev510.zip>)** - Poison application helper for rogues. 
 * <a id='postal'></a>**[Postal](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Postal-v3.5.2.zip>)** - Postal: Enhanced Mailbox support
+* <a id='power-aur-cla'></a>**[Power Auras Classic](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PowerAuras_4.26.3.zip>)** - Designed to give visual or audible cues to the user in response to in-game events, such as gaining buffs or debuffs. Types of cues range from simple texture displays to stack counters, timers to timer bars, and are fully user-configurable. Can be animated or have sounds attached as well.
 * <a id='prat-3-0'></a>**[Prat-3.0](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Prat-3.0-r935.zip>)** - A framework for chat ehancement modules.
 * <a id='plg'></a>**[Professions Leveling Guide](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PLG_v5.4.8.1.zip>)** - an in-game, load on demand guide to help you level your professions faster.
 * <a id='profes-sva-gjao'></a>**[ProfessionsVault](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/ProfessionsVault-7.1.9.zip>)** - Simple and super light-weight tracking of profession links for all your alts.
