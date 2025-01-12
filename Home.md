@@ -220,8 +220,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 
 ### <a name="damage-meters"></a>Damage Meters <a href="#toc" class="goToc">⇧</a>
 * **[Details (r236)](#details)**
-* [Details (vaniron backport)](#details-backport) - **Try This Version!**
-* [Details (SushiWoW backport)](#details-sushiwow) ${\textsf{\color{green}[external link]}}$
+* [Details (vaniron backport)](#details-vaniron) - **Try This Version!**
 * [EavesDrop](#eavesdrop)
 * [Recap](#recap)
 * **[Recount](#recount)**
@@ -545,7 +544,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='ATT'></a>**[Ability Team Tracker(ATT) (SushiWoW backport)](https://github.com/SushiWoW/MoP-ATT)** - Track the cooldowns of your party members. Intended for PvP but can also be used in PvE, inspired by the old Party Ability Bars (PAB) (Arena Team Tracker has been renamed to Ability Team Tracker starting with version v8.88). Typing `/att` - Opens the option tab with settings and ability editor.
 * <a id='all-the-things'></a>**[All The Things (Maczuga backport)](https://github.com/Maczuga/AllTheThings-MoP)** - Do you find yourself completing old content just so that you can get literally everything for your Collections? Say no more! ALL THE THINGS will help you with your endeavor by giving you the ability to track your completion for everything. Supports tracking of Appearances, Illusions, Mounts, Pets, Toys, Music Rolls, and Titles. 
 * **[BigDebuffs (ManneN1 backport)](https://github.com/ManneN1/BigDebuffs-MoP)** - an extremely lightweight addon that hooks the Blizzard raid frames to increase the debuff size of crowd control effects. Additionally, it replaces unit frame portraits with debuff durations when important debuffs are present.
-* <a id='details-sushiwow'></a>**[Details (SushiWoW backport)](https://github.com/SushiWoW/MoP-Details)** - Most powerful, reliable, handsome, damage meter for World of Warcraft.
+* **[Details (vaniron backport)](https://github.com/vaniron/MoP-Details)** - Most powerful, reliable, handsome, damage meter for World of Warcraft.
 * <a id='elvui'></a>**[ElvUI (Apollyonn backport)](https://github.com/ElvUI-MoP/ElvUI-5.4.8)** - a user interface designed around user-friendliness with extra features that are not included in the standard UI. Consistently by far the most popular whole user interface addon replacement for World of Warcraft, supporting many plugins and saved configurations (profiles).
 * <a id='immersion'></a>**[Immersion (SushiWoW backport)](https://github.com/SushiWoW/MoP-Immersion)** - a replacement for the quest & gossip frames. Inspired by the talking head frame, it is a solution to the wall of quest text you never read, without hindering your progress. Skip ahead, accept quests and select dialogue options with the press of a single button or simply click anywhere on the frame to pick up the next quest. All your hotkeys are customizable and you can even use number keys to press specific gossip/quest options.
 * <a id='kiwifarm-mop'></a>**[KiwiFarm-MOP (kiwiibg backport)](https://github.com/kiwiibg/KiwiFarm-MOP)** - a small window which tracks gold & items looted and determines items values based upon pricing sources selected. Useful for farming and determining gold per hour earned. The addon can use Auctionator, TradeSkillMaster4, Aux and RECrystallize as price sources. Also tracks and displays instance resets & lock time.
@@ -697,7 +696,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='deathnote'></a>**[DeathNote](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DeathNote-v1.8b.zip>)** - Death analysis tool
 * <a id='decursive'></a>**[Decursive](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Decursive-2.7.3.2.zip>)** - Afflictions display and cleaning for solo, group and raid with advanced filtering and priority system.
 * <a id='details'></a>**[Details (r236)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Details-r236.zip>)** - Essential tool to impress that chick in your raid. Original version v1.29.3 r236 (2014-10-11) when Retail was Mists of Pandaria 5.4.8.
-* <a id='details-backport'></a>**[Details (vaniron backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Details_Backported_5.4.8.zip>)** - Essential tool to impress that chick in your raid. Backport from Details 8.3.0.7269.140 (2020-02-10) when Retail was Battle for Azeroth 8.3.0.
+* <a id='details-vaniron'></a>**[Details (vaniron backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Details_Backported_5.4.8.zip>)** - Essential tool to impress that chick in your raid. Backport from Details 8.3.0.7269.140 (2020-02-10) when Retail was Battle for Azeroth 8.3.0.
 * <a id='dominos'></a>**[Dominos](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Dominos_5.4.12.zip>)** - A main actionbar replacement
 * <a id='doom-coo-2ddv'></a>**[Doom_CooldownPulse](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Doom_CooldownPulse-MoP.zip>)** - Flash an ability's icon in the middle of the screen when it comes off cooldown.
 * <a id='dreads-vr-j8sy'></a>**[DreadSprayVR](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DreadSprayVR-r5.zip>)** - VR HUD for Dread Spray sequences in the Sha of Fear encounter
