@@ -85,10 +85,12 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [GnomishVendorShrinker](#gnomis-dor-cpk2)
 * [GnomishVendorShrinker (Vaniron backport)](#gnomis-vaniron) 
 * [idTip](#idtip)
+* [ItemRack](#itemrack)
 * [KiwiFarm-MOP](#kiwifarm-mop) ${\textsf{\color{green}[external link]}}$
 * [MrPlow](#mrplow)
 * [OneBag3](#onebag)
 * [OneBank3](#onebank)
+* [Outfitter](#outfitter)
 * [ReagentRestocker](#reagen-toc-m4d6)
 * [Scrap](#scrap)
 * [Scrap Cleaner](#scrap-cleaner)
@@ -784,6 +786,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='ignoremore'></a>**[IgnoreMore](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/IgnoreMore-r59.zip>)** - Ignore more than 49 people, autoshared between your alts
 * <a id='ilvlr'></a>**[iLvLr](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/iLvLr-2.1.102.zip>)** - Tool to help gearing a character
 * <a id='immature'></a>**[Immature](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/Immature-[Jx+fondlez]-v1.0.1.zip>)** - This AddOn is a work-around solution to the persistent mature chat filter bug.
+* <a id='itemrack'></a>**[ItemRack](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/ItemRack-2.88.zip>)** -  a mod to make swapping equipment easier through popout slot menus, equip slot buttons, gear sets and automated swaps.
 * <a id='itemle-isp-vapm'></a>**[ItemLevelDisplay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/ItemLevelDisplay-1.3.2.zip>)** - Useful automation routines
 
 ### <a name="j"></a>J <a href="#toc" class="goToc">⇧</a>
@@ -869,7 +872,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='ouf'></a>**[oUF](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oUF-1.6.8.zip>)** - Unit frame framework. Does nothing by itself.
 * <a id='ouf-lan-vrre'></a>**[oUF_Lanerra](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oUF_Lanerra-1.5.4.zip>)** - oUF layout by Lanerra
 * <a id='ouf-p3lim'></a>**[oUF_P3lim](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oUF_P3lim-50400.20-Release.zip>)** - Minimalistic layout
-* <a id='outfitter'></a>**[Outfitter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Outfitter_5.9.1.zip>)** - Clothing and weapon management and automated equipment changes.
+* <a id='outfitter'></a>**[Outfitter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Outfitter_5.9.1.zip>)** - an equipment management addon which gives you fast access to multiple outfits to optimize your abilities in PvE and PvP, automated equip and unequip for convenience doing a variety of activities, or to enhance role-playing. Supports scripts and even generate outfits, e.g. based on Pawn addon weights
 * <a id='ovale'></a>**[Ovale](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Ovale-5.4.34.zip>)** - Show the icon of the next spell to cast
 * <a id='overac-er-mesh'></a>**[Overachiever](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Overachiever-v0.73.zip>)** - Tools and tweaks to make the lives of players seeking Achievements a little bit easier.
 
