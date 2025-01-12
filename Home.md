@@ -85,12 +85,10 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [GnomishVendorShrinker](#gnomis-dor-cpk2)
 * [GnomishVendorShrinker (Vaniron backport)](#gnomis-vaniron) 
 * [idTip](#idtip)
-* [ItemRack](#itemrack)
 * [KiwiFarm-MOP](#kiwifarm-mop) ${\textsf{\color{green}[external link]}}$
 * [MrPlow](#mrplow)
 * [OneBag3](#onebag)
 * [OneBank3](#onebank)
-* [Outfitter](#outfitter)
 * [ReagentRestocker](#reagen-toc-m4d6)
 * [Scrap](#scrap)
 * [Scrap Cleaner](#scrap-cleaner)
@@ -257,8 +255,10 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [iLvLr](#ilvlr)
 * [!InspectFix](#inspectfix)
 * [ItemLevelDisplay](#itemle-isp-vapm)
+* [ItemRack](#itemrack)
 * [KibsItemLevel](#kibsit-vel-dsbw)
 * [oGear](#ogear)
+* [Outfitter](#outfitter)
 * **[Pawn](#pawn)**
 * [RatingBuster](#rating-er-4cde)
 * [SimpleILevel](#simple-el-u74g)
