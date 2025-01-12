@@ -225,7 +225,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Recap](#recap)
 * **[Recount](#recount)**
 * **[Skada](#skada)**
-* [Skada (bkader backport)](#skada-bkader) ${\textsf{\color{green}[external link]}}$ - **Get This Version!**
+* [Skada for MoP Revisited](#skada-bkader) ${\textsf{\color{green}[external link]}}$ - **Get This Version!**
 * [TinyDPS](#tinydps)
 
 ### <a name="database"></a>Database <a href="#toc" class="goToc">⇧</a>
