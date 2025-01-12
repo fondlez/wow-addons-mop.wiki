@@ -197,6 +197,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Battle Pet BreedID](#bat-pet-bre)
 * [BattlePetCount](#bat-pet-cou)
 * [CollectMe](#collectme)
+* [Collectinator](#collectinator)
 * [DailyTamerCheck](#daily-tam-che)
 * [GoGoMount](#gogomount)
 * [PetBattle Teams](#petbat-tea)
@@ -669,6 +670,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='clcinfo'></a>**[clcInfo](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/clcInfo-v.1.5.40.003.zip>)** - help the user easily track various cooldowns/auras/procs. It supports multiple talent builds and should switch easy between them. Also allows class specific modules that implement rotations (like clcret) or other features class specific.
 * <a id='clcdk'></a>**[CLC DK](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CLC_DK.zip>)** - put all the necessary Death Knight information together in an easy to see display.
 * <a id='clique'></a>**[Clique](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Clique-v50400-1.0.0.zip>)** - Simply powerful click-casting interface
+* <a id='collectinator'></a>**[Collectinator](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Collectinator-2.0.11.zip>)** - Provides methods for determining which mini-pets and mounts you are missing.
 * <a id='collectme'></a>**[CollectMe](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CollectMe-v2.4.13.zip>)** - Displays a list of mounts, companions and titles which the character is missing and allows to summon companions and mounts
 * <a id='colortools'></a>**[ColorTools](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/ColorTools-[Magss].zip>)** - Tools (for colors).
 * <a id='combuctor'></a>**[Combuctor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Combuctor_5.4.0.zip>)** - bag replacement addon designed to help the player find items as quickly and as easily as possible, while still feeling part of the default interface
@@ -768,7 +770,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='healium'></a>**[Healium](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Healium-v_2.1.13.zip>)** - A healing user-interface addon that provides up to 15 customizable buttons next to each party or raid members name. Based on FB Healbox.
 * <a id='hear-kitty'></a>**[Hear Kitty](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HearKitty-MoP-1.5.3.zip>)** - plays soothing and distinct orchestral sounds as you gain and spend your combat resources.  It's like having your own theme music!  You'll hear tones as you gain combo points or stacks of your buffs, and when you hear the final note played, you'll know it's time for a finishing move.  Never watch for little red dots or buff stacks again!
 * <a id='hekili'></a>**[Hekili Priority Helper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Hekili-r77.zip>)** - ability priority helper addon that recommends several steps into the future. It uses a SimulationCraft-like action priority list (APL) to recommend the next ability to use. Only currently supports: Elemental and Enhancement Shaman.
-* <a id='holofriends'></a>**[HoloFriends (continued)](<https://github.com/fondlez/wow-addons-mop/blob/main/addons/h/HoloFriends-v0.482b-5.4.8.zip>)** - implements an extended friends window in WoW to offer you a better management of your friends and ignores.
+* <a id='holofriends'></a>**[HoloFriends (continued)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HoloFriends-v0.482b-5.4.8.zip>)** - implements an extended friends window in WoW to offer you a better management of your friends and ignores.
 * <a id='hotloot'></a>**[HotLoot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HotLoot-2.2.2.zip>)** - autoloot filter designed to streamline the looting process. This AddOn will allow you to automatically loot various items related to professions and quests. 
 
 ### <a name="i"></a>I <a href="#toc" class="goToc">⇧</a>
@@ -873,7 +875,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='passloot'></a>**[PassLoot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PassLoot-r139.zip>)** - Auto roll greed, need, pass or manually roll on items.
 * <a id='paste'></a>**[Paste](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Paste-1.3.1.zip>)** - a small utility that enables multi-line/unlimited-length pasting of text or commands into WoW. If you've ever tried to paste a paragraph of text or a list of slash commands into WoW you've probably noticed that newlines are stripped and anything over 255 characters is silently truncated. The Paste addon solves this problem.
 * <a id='pawn'></a>**[Pawn](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Pawn-1.8.11.zip>)** - Pawn calculates scores for items that let you easily see which one is better for you.
-* <a id='peggle'></a>**[Peggle](<https://github.com/fondlez/wow-addons-mop/blob/main/addons/p/Peggle.zip>)** - The popular game Peggle, now for World of Warcraft!
+* <a id='peggle'></a>**[Peggle](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Peggle.zip>)** - The popular game Peggle, now for World of Warcraft!
 * <a id='petbat-tea'></a>**[PetBattle Teams](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetBattleTeams-3.2.6.zip>)** - Create unlimited teams of pets and quickly switch between them in the pet journal.
 * <a id='petjournal'></a>**[PetJournal Enhanced](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetJournalEnhanced_2.9.10.zip>)** - Displays the rarity of the enemies pets in their tooltip. 
 * <a id='pettracker'></a>**[PetTracker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetTracker_5.4.26.zip>)** - Tracking pets in and out of combat since 2012.
