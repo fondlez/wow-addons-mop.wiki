@@ -239,6 +239,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 
 ### <a name="development-tools"></a>Development Tools <a href="#toc" class="goToc">⇧</a>
 * **[Ace3](#ace3)**
+* [Addon Usage](#addon-usage)
 * **[BugSack](#bugsack)**
 * **[!BugGrabber](#buggrabber)**
 * [LibSharedMedia-3.0](#lib-shared-med)
@@ -565,6 +566,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='ackis'></a>**[Ackis Recipe List](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AckisRecipeList-3.0.5.zip)** - scan your trade skills and provide information on how to obtain recipes.
 * <a id='abs'></a>**[Action Bar Saver](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ActionBarSaver-v2.3.2.zip)** - allows you to setup different profiles for your action bars. Mainly this is for hybrid classes that want to be able to respec without spending 10-20 minutes setting their action bars up. All you do is type `/abs save <name>` and it'll save the location of all your spells, macros and items.
 * <a id='addon-control-panel'></a>**[Addon Control Panel](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ACP-3.4.9.zip)** - ACP allows you to manage your addons in-game.
+* <a id='addon-usage'></a>**[Addon Usage](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AddonUsage_2_0_2.zip>)** - an addon to compare the memory and CPU usage of your addons.
 * <a id='adibags'></a>**[AdiBags](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AdiBags-v1.6.16-1-g0670368.zip)** - Adirelle's bag addon.
 * <a id='atsw'></a>**[Advanced Trade Skill Window](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AdvancedTradeSkillWindow-v0.10.4.zip)** - an improved window for your tradeskills.
 * <a id='affdots'></a>**[AffDots](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AffDots-v1.3.5-1-gdf63ba4.zip)** - DoT power tracker for Warlocks.
