@@ -31,6 +31,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Profiles: Macros](#profil-mac)
 * [Select](#select)
 * [Simple Action Sets](#sas)
+* [TrufiGCD](#trufigcd)
 * [tullaRange](#tulla-ran)
 
 ### <a name="addons-management"></a>Addons Management <a href="#toc" class="goToc">⇧</a>
@@ -1009,6 +1010,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='transmog-sets'></a>**[TransmogSets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TransmogSets-1.2.zip>)** - Allows to create transmogrification sets, and quickly store/retrieve them from bank or void storage. Slash command: `/trs`
 * <a id='trashcan'></a>**[Trashcan](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/Trashcan-5.4.03.zip>)** - Trashcan keeps space free in your inventory by selling low value gray items or deleting/destroying them if you do not visit a vendor and are running out of space.
 * <a id='trinke-u-7lbv'></a>**[TrinketMenu](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TrinketMenu 5.0.2.zip>)** - AddOn to manage trinkets.
+* <a id='trufigcd'></a>**[TrufiGCD](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TrufiGCD-1.8.zip>)** - shows the last used abilities of party and arena members.
 * <a id='tulla-ran'></a>**[tullaRange](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/tullaRange_5.4.0.zip>)** - allows the user to make action buttons change color completely under the following conditions: an action is out of range OR user is out of energy/mana/focus/etc. The color is configurable and the addon performs better than older alternative RedRange.
 * <a id='turnin'></a>**[Turn In](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TurnIn-2.1.4.zip>)** - Automates the selection of quest and gossip options.
 
