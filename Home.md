@@ -414,6 +414,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 ### <a name="quality-of-life-qol"></a>Quality of Life (QoL) <a href="#toc" class="goToc">⇧</a>
 * [Bazooka](#bazooka)
 * [Broker_Everything](#broker-eve-qdgy)
+* [ChocolateBar Broker Display](#chocol-bar)
 * [CT_Mod](#ct-core)
 * [eAlign Updated](#ealign-ted-lyho)
 * **[Leatrix_Plus](#leatri-plu-5rdh)**
@@ -679,6 +680,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='censusplus'></a>**[Census Plus](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CensusPlus-V6.1.2.A-Toc_50400.zip>)** -  Collects and displays census information.
 * <a id='chatter'></a>**[Chatter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Chatter-1.4.4-7-g8355e08.zip>)** - Lightweight Chat Improvements
 * <a id='chinchilla'></a>**[Chinchilla](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Chinchilla-v2.6.zip>)** - Minimap addon of awesomeness. *chewing sound*. It'll nibble your hay pellets.
+* <a id='chocol-bar'></a>**[ChocolateBar Broker Display](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/ChocolateBar-v2.4.2.zip>)** - create a bar on top or bottom of your screen where other addons called Broker plugins can display stuff like your fps. Usage: right click the bar or type `/chocolatebar` to open the options menu.
 * <a id='classtimer'></a>**[ClassTimer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/ClassTimer-r418.zip>)** - create timers for your own buffs and debuffs. Type `/classtimer` or use an LDB launcher
 * <a id='claw'></a>**[Claw](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Claw_v5.4.8-1.zip>)** - addon for cat and bear druids that simplifies gameplay and maximizes DPS by doing all the decision making for you
 * <a id='clcinfo'></a>**[clcInfo](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/clcInfo-v.1.5.40.003.zip>)** - help the user easily track various cooldowns/auras/procs. It supports multiple talent builds and should switch easy between them. Also allows class specific modules that implement rotations (like clcret) or other features class specific.
