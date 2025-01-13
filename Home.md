@@ -105,6 +105,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [DreadSprayVR](#dreads-vr-j8sy)
 * [DXE](#dxe)
 * [ExRT](#exrt)
+* [Gear Grinder](#geargrinder)
 * [KKonferSK](#kkonfersk)
 * [LittleWigs](#littlewigs)
 * [oRA3](#ora3)
@@ -752,9 +753,10 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='gather-2-tio6'></a>**[GatherMate2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherMate2-1.27.zip>)** - Collects Herbs, Mines, Gas Clouds, Archaeology, Treasure and Fishing locations and adds them to the worldmap and minimap
 * <a id='gather-dat'></a>**[GatherMate2 Data](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherMate2_Data-v23.2.zip>)** - Requires GatherMate2! Database for gathering locations
 * <a id='gathernow'></a>**[GatherNow](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherNow-r60.zip>)** - Give logical progression of Mining, Herbalism & Skinning
-* <a id='ghettoframes'></a>**[GhettoFrames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GhettoFrames-2014-07-18.zip>)** - UnitFrames based on the standard blizzard frames. 
+* <a id='geargrinder'></a>**[Gear Grinder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GearGrinder-r5.4.34.zip>)** - Keep track of your characters gearing progression by tracking the following in a compact tooltip: Bonus Roll tokens, Specific currencies, World Boss kills, and Raid completion progress
 * <a id='gemhelper'></a>**[GemHelper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GemHelper-5.4.2.zip>)** - Search, filter and craft gems in the game!
 * <a id='genie'></a>**[Genie](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Genie-4.3.zip>)** - Genie helps you organize your bags, bank and/or guildbank
+* <a id='ghettoframes'></a>**[GhettoFrames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GhettoFrames-2014-07-18.zip>)** - UnitFrames based on the standard blizzard frames. 
 * <a id='gladia-oss-pw0m'></a>**[GladiatorlosSA](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GladiatorlosSA-2.0.5b.zip>)** - PVP Spell Sound Alert
 * <a id='gladius'></a>**[Gladius 3.3.6](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gladius_3.3.6.zip>)** - Arena enemy unit frames. **Warning:** issue with detection of arena members. Alternatives: [GladiusEx](#gladius-ex), [Gladius 3.3.6 (Ay fix)](#gladius-ay)
 * <a id='gladius-ay'></a>**[Gladius 3.3.6 (Ay fix)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gladius-3.3.6-3v3-solo-queue-fix-%5BAy%5D.zip>)** - Arena enemy unit frames. Fixed: Detection of arena members.
