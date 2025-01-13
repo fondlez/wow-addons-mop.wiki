@@ -430,6 +430,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [QuestCompletist](#questc-eti-msgk)
 * [QuestGuru](#questguru)
 * [QuestItemBar](#quest-ite-bar)
+* [QuestPlates](#questplates)
 * [QuickQuest](#quickquest)
 * [SorhaQuestLog](#sorha-questlog)
 * [Turn In](#turnin)
@@ -915,6 +916,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='questc-eti-msgk'></a>**[QuestCompletist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestCompletist_v1.00.zip>)** - Enables you to see what quests you have completed, and what ones you have left to do.
 * <a id='questguru'></a>**[QuestGuru](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestGuru2.2.18-50400.zip>)** - Quest Log Enhancement
 * <a id='quest-ite-bar'></a>**[QuestItemBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestItemBar-0.8.5.4.zip>)** - Automatically shows a bar with buttons for the quest items you possess. It looks similar to a standard action bar.
+* <a id='questplates'></a>**[QuestPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestPlates.zip>)** - Shows your current quest progress directly on unit nameplates, with the number of mobs you have left to kill or items to collect.
 * <a id='quickquest'></a>**[QuickQuest](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuickQuest-50400.14-Release.zip>)** - Quest automization wizardry
 
 ### <a name="r"></a>R <a href="#toc" class="goToc">⇧</a>
