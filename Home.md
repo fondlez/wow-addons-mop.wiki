@@ -338,6 +338,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Routes](#routes)
 * **[SexyMap](#sexymap)**
 * [SilverDragon](#silver-on-9dfp)
+* [TaxiTimer](#taxitimer)
 * **[TomTom](#tomtom)**
 
 ### <a name="minigames"></a>Minigames <a href="#toc" class="goToc">⇧</a>
@@ -1011,6 +1012,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='tidyplates'></a>**[TidyPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_6_13_4.zip>)** - enhances World of Warcraft's nameplates.
 * <a id='tidypl-the'></a>**[TidyPlates Themes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates-Themes-5.4.0.zip>)** - Requires Tidy Plates! Includes themes: CleanPlates, Renaitre, Simple, and Slim.
 * <a id='tidypl-thr-o1st'></a>**[TidyPlates_ThreatPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_ThreatPlates_v6.008.zip>)** - Requires Tidy Plates! Revolutionary threat reactive nameplates by Suicidal Katt.
+* <a id='taxitimer'></a>**[TaxiTimer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TaxiTimer-1.0.2_release.zip>)** - adds flight time to the taxi map
 * <a id='tinydps'></a>**[TinyDPS](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TinyDPS-5.4.0.1.zip>)** - a lightweight damage and healing meter.
 * <a id='tinytip'></a>**[TinyTip](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TinyTip-r274.zip>)** - changes the look of your GameTooltip
 * <a id='tinytipoptions'></a>**[TinyTip Options](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TinyTipOptions-r50005.1.zip>)** - options for TinyTip
