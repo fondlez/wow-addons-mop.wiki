@@ -444,6 +444,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Turn In](#turnin)
 * [Wholly](#wholly)
 * [WowPro](#wowpro)
+* [XToLevel](#xtolevel)
 
 ### <a name="roleplay-rp"></a>Roleplay (RP) <a href="#toc" class="goToc">⇧</a>
 * [Misspelled](#misspelled)
@@ -1064,6 +1065,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='xan-mor-pes'></a>**[xanMortarPestle](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/x/xanMortarPestle-v2.8.zip>)** - Mill/Prospect/Disenchant using (Alt + Right-Click) on an item.
 * <a id='xloot'></a>**[XLoot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/x/XLoot-z14h-release.zip>)** - Core module for Loot and Looting-related UI improvements
 * <a id='xperl'></a>**[XPerl](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/x/XPerl-r872.zip>)** - Replaces the normal unit, party, target, pet frames and adds target-of-target.
+* <a id='xtolevel'></a>**[XToLevel](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/x/XToLevel-5.2.0_36.zip>)** - provides details about your leveling progress, tracking a variety of items required until you reach your next level. Tracks: mob kills and quests, dungeon runs, battleground runs as well as individual battleground objectives, gathering professions including Archaeology, pet battles. Features can be configured via the configuration panel, which is accessible in the Interface/AddOns window, or simply by typing the commands: `/xtl` or `/xtolevel`
 
 ### <a name="y"></a>Y <a href="#toc" class="goToc">⇧</a>
 
