@@ -355,7 +355,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [PlateBuffs](#platebuffs)
 * [pNameplates](#pnameplates)
 * **[TidyPlates](#tidyplates)**
-* [TidyPlates_CleanPlates](#tidypl-cle-9w1p)
+* [TidyPlates Themes](#tidypl-the)
 * **[TidyPlates_ThreatPlates](#tidypl-thr-o1st)**
 
 ### <a name="professions-or-tradeskill"></a>Professions or Tradeskill <a href="#toc" class="goToc">⇧</a>
@@ -993,7 +993,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='tbag-shefki'></a>**[TBag-Shefki](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TBag-r441.zip>)** - an alternative bag and bank interface. It was built by modifying Engbags. The last bag addon you'll ever need.  Autosorting, viewable anywhere, easy to use yet amazingly configurable.
 * <a id='tellmewhen'></a>**[TellMeWhen](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TellMeWhen-7.0.2.zip>)** - Provides visual, auditory, and textual notifications about cooldowns, buffs, and pretty much every other element of combat.
 * <a id='tidyplates'></a>**[TidyPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_6_13_4.zip>)** - enhances World of Warcraft's nameplates.
-* <a id='tidypl-cle-9w1p'></a>**[TidyPlates_CleanPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_CleanPlates_v1.9g.zip>)** - Requires Tidy Plates! Clean Plates theme by Syronius.
+* <a id='tidypl-the'></a>**[TidyPlates Themes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates-Themes-5.4.0.zip>)** - Requires Tidy Plates! Includes themes: CleanPlates, Renaitre, Simple, and Slim.
 * <a id='tidypl-thr-o1st'></a>**[TidyPlates_ThreatPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_ThreatPlates_v6.008.zip>)** - Requires Tidy Plates! Revolutionary threat reactive nameplates by Suicidal Katt.
 * <a id='tinydps'></a>**[TinyDPS](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TinyDPS-5.4.0.1.zip>)** - a lightweight damage and healing meter.
 * <a id='tinytip'></a>**[TinyTip](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TinyTip-r274.zip>)** - changes the look of your GameTooltip
