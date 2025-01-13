@@ -438,6 +438,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [QuestGuru](#questguru)
 * [QuestItemBar](#quest-ite-bar)
 * [QuestPlates](#questplates)
+* [Quest Reward](#questreward)
 * [QuickQuest](#quickquest)
 * [SorhaQuestLog](#sorha-questlog)
 * [Turn In](#turnin)
@@ -930,6 +931,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='questguru'></a>**[QuestGuru](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestGuru2.2.18-50400.zip>)** - Quest Log Enhancement
 * <a id='quest-ite-bar'></a>**[QuestItemBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestItemBar-0.8.5.4.zip>)** - Automatically shows a bar with buttons for the quest items you possess. It looks similar to a standard action bar.
 * <a id='questplates'></a>**[QuestPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestPlates.zip>)** - Shows your current quest progress directly on unit nameplates, with the number of mobs you have left to kill or items to collect.
+* <a id='questreward'></a>**[Quest Reward](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestReward_v1.3.4a.zip>)** - automatically select the best quest reward, based on vendor value. You can still look the other items over, in case one of them is an upgrade, so no need to worry about it giving you the wrong item!
 * <a id='quickquest'></a>**[QuickQuest](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuickQuest-50400.14-Release.zip>)** - Quest automization wizardry
 
 ### <a name="r"></a>R <a href="#toc" class="goToc">⇧</a>
