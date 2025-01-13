@@ -420,6 +420,8 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 
 ### <a name="quests-and-leveling"></a>Quests and Leveling <a href="#toc" class="goToc">⇧</a>
 * [BetterEXP](#betterexp)
+* [Daily Global Check](#daily-glo-che)
+* [Daily Global Check Plugins](#daily-glo-che-plu)
 * [Dugi Questing Essential](#dugi)
 * [Factionizer](#factio-r-74y4)
 * [Grail](#grail)
@@ -696,6 +698,8 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 ### <a name="d"></a>D <a href="#toc" class="goToc">⇧</a>
 
 * <a id='darcbinds'></a>**[DArcBinds](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DArcBinds-v1.1.4.zip>)** - Provides keybinds for the following: Archaeology, Raid Marks, World Markers, Mounting, Targeting, Fishing.
+* <a id='daily-glo-che'></a>**[Daily Global Check](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DailyGlobalCheck.zip>)** - Type `/dgc` to open the main frame. This addon, with its plugins, opens an easy to read frame that tracks which dailies/weeklies have been completed by your characters. It can track simple things like available quests or the more difficult things to remember like which world bosses have been killed.
+* <a id='daily-glo-che-plu'></a>**[Daily Global Check Plugins](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DailyGlobalCheck-Plugins-MoP.zip>)** - Requires Daily Global Check! Includes plugins: Isle Of Thunder, Pet Tamers, Timeless Isle and World Bosses.
 * <a id='daily-tam-che'></a>**[DailyTamerCheck](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DailyTamerCheck.zip>)** - Tracks the completion of daily tamer quests. Type `/dtc` or `/dtcheck` to show the frame.
 * <a id='xct-'></a>**[Dandruff xCT+](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/dandruff-xCT_3.7.1_5.4.8_.zip>)** - An Add-On that enhances and out-performs the default Floating Combat Text!
 * <a id='deathnote'></a>**[DeathNote](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DeathNote-v1.8b.zip>)** - Death analysis tool
