@@ -360,6 +360,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 
 ### <a name="professions-or-tradeskill"></a>Professions or Tradeskill <a href="#toc" class="goToc">⇧</a>
 * **[Ackis Recipe List](#ackis)**
+* [Ackis Recipe List Modules](#ackis-mod)
 * [Advanced Trade Skill Window](#atsw)
 * [Archaeology Helper](#archae-hel)
 * **[Archy](#archy)**
@@ -570,6 +571,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='acheron'></a>**[Acheron](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Acheron-v2.0.1.zip)** - death reports.
 * <a id='ach-rem'></a>**[Achievements Reminder](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AchievementsReminder5.421.zip)** - Shows list of achieves that are avaible in a zone and tactics for them
 * <a id='ackis'></a>**[Ackis Recipe List](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AckisRecipeList-3.0.5.zip)** - scan your trade skills and provide information on how to obtain recipes.
+* <a id='ackis-mod'></a>**[Ackis Recipe List Modules](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AckisRecipeList-Modules-5.4.8.zip>)** - Requires Ackis Recipe List! Includes modules: Alchemy, Blacksmithing, Cooking, Enchanting, Engineering, First Aid, Inscription, Jewelcrafting, Leatherworking, Smelting/Mining, Tailoring
 * <a id='abs'></a>**[Action Bar Saver](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ActionBarSaver-v2.3.2.zip)** - allows you to setup different profiles for your action bars. Mainly this is for hybrid classes that want to be able to respec without spending 10-20 minutes setting their action bars up. All you do is type `/abs save <name>` and it'll save the location of all your spells, macros and items.
 * <a id='addon-control-panel'></a>**[Addon Control Panel](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ACP-3.4.9.zip)** - ACP allows you to manage your addons in-game.
 * <a id='addon-usage'></a>**[Addon Usage](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AddonUsage_2_0_2.zip>)** - an addon to compare the memory and CPU usage of your addons.
