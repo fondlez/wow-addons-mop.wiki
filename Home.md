@@ -326,6 +326,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Chinchilla](#chinchilla)
 * [Coordinates](#coordinates)
 * **[HandyNotes](#handynotes)**
+* [MapCoords](#mapcoords)
 * [MapOfScars](#mapofscars)
 * **[Mapster](#mapster)**
 * [Minimap Button Frame](#mbf)
@@ -833,6 +834,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='magenuggets'></a>**[Mage Nuggets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MageNuggets-3.42.zip>)** - Mage Nuggets is a mage utility with many useful nuggets to make the lives of mages easier.
 * <a id='magicrunes'></a>**[Magic Runes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MagicRunes-r96.zip>)** - Deathknight Rune Display.
 * <a id='mailminder'></a>**[MailMinder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MailMinder-5.2.0-1.0-1-ge953615.zip>)** - Records mail when visiting the mailbox to make keeping track of mail and expiration dates easy.
+* <a id='mapcoords'></a>**[MapCoords](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MapCoords_0.17.zip>)** - shows the cursor & player coordinates on the worldmap, below you and your party members portrait, it can also show coords below your minimap (all optional).
 * <a id='mapofscars'></a>**[MapOfScars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MapOfScars-1.2.zip>)** - SkyCompass
 * <a id='mapster'></a>**[Mapster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Mapster_5.4.8.zip>)** - Simple Map Mod
 * <a id='masque'></a>**[Masque](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Masque-5.4.396.zip>)** - A dynamic button skinning add-on.
