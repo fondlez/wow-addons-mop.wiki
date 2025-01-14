@@ -7,7 +7,7 @@
 
 ## <a name="browse-by-category"></a>Browse by Category <a href="#toc" class="goToc">⇧</a>
 
-Highly popular addons from Retail are marked in **[BOLD](#bold)**.
+Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, daring, dashing!")**.
 
 ### <a name="achievements"></a>Achievements <a href="#toc" class="goToc">⇧</a>
 * [Achievements Reminder](#ach-rem)
