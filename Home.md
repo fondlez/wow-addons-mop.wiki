@@ -389,6 +389,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Archaeology Helper](#archae-hel)
 * **[Archy](#archy)**
 * [Bloodhound2](#bloodh-2-2e0h)
+* [Breakables](#breakables)
 * [FarmHud](#farmhud)
 * **[FishingBuddy](#fishin-dy-6tzy)**
 * [Gatherer](#gatherer)
@@ -705,6 +706,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='blood-shi-tra'></a>**[BloodShieldTracker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BloodShieldTracker-0.29.zip>)** - track the value of the Death Knight Blood Shield 
 * <a id='bonus-rol-pre'></a>**[BonusRollPreview](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BonusRollPreview-50400.20-Release-.zip>)** - allows you to see at a glance what the possible yields from a bonus roll would be. When the bonus roll window shows up, press the arrow button to show a quick preview of items. You can also change your spec priority right from the window, see the button in the top left corner.
 * <a id='bosses-kil'></a>**[BossesKilled](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/bosseskilled-v1.3.3.zip>)** - Creates a row of buttons showing you how many bosses you've cleared in each LFR wing, and the buttons light up if you're currently queueing for the corresponding raid.
+* <a id='breakables'></a>**[Breakables](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Breakables-r20130910145026.zip>)** - Displays a bar on screen that allows quick access to enchanting, jewelcrafting, and inscription professions by presenting a Disenchant/Prospect/Mill button and all of the breakable items you have for that profession next to it. Also displays a bar for any locked junkboxes in your inventory if you're a Rogue. This allows one-click access for breaking down items instead of finding the item in your bag, clicking the appropriate profession/skill button, and clicking the item for each and every item you want to break. For prospecting and milling, you will see the number of items you have alongside the number of times you can break it. Typing `/brk` opens configuration
 * <a id='broker-eve-qdgy'></a>**[Broker_Everything](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Broker_Everything_v5.4.3.final2.zip>)** - Broker plugins for: zone text, durability, calendar, tracking, bags, xp, dualspec, gold, clock, curency, location, fps, latency, memory usage, nameplates, guild and friends. You know, the bare essentials.
 * <a id='bugsack'></a>**[BugSack](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BugSack-r278-release.zip>)** - Toss those bugs inna sack.
 * <a id='buttonbin'></a>**[ButtonBin](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/ButtonBin-r86.zip>)** - A bin for all your LibDataBroker buttons
