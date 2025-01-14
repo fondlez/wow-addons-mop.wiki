@@ -428,7 +428,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Gladius 3.3.6](#gladius) 
     * **Warning:** issue with detection of arena members. 
     * Alternatives: [GladiusEx](#gladius-ex), [Gladius 3.3.6 (Ay fix)](#gladius-ay)
-* [Gladius 3.3.6 (Ay fix)](#gladius-ay)
+* [Gladius 3.3.6 (Ay fix)](#gladius-ay) - **Try This Version!**
 * **[GladiusEx](#gladius-ex)**
 * [GladiusMoP](#gladius-mop)
 * [H.H.T.D. (Healers-Have-To-Die)](#healer-ve--zo72)
