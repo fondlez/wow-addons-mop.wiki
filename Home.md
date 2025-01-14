@@ -531,6 +531,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [JSHB 4 - Formerly JS' Hunter Bar](#jshb)
 * [Kharthus's Hunter Timers](#kht)
 * [Pet Selector](#pet-sel)
+* [TranqShotMonitor](#tranq-sho-mon)
 
 #### <a name="mage"></a>Mage <a href="#toc" class="goToc">⇧</a> 
 * [Bitten's SpellFlash: Mage](#bit-spe-mag)
@@ -1078,6 +1079,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='trade-ski-dw'></a>**[TradeSkillDW](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TradeSkillDW1.94.zip>)** - Lightweight tradeskill double wide window with profession's tabs.
 * <a id='trade-ski-inf'></a>**[TradeSkillInfo](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TradeSkillInfo-r664.zip>)** - gives you all the information that you need about tradeskills, including the ones that your character cannot craft.
 * <a id='trades-mas-ke78'></a>**[TradeSkillMaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TSM.MoP-v2.8.zip>)** - an addon designed to help both casual gold makers as well as experienced goblins streamline their gold-making processes. TSM's features include everything from improving the native crafting and auctioning experiences to helping you gather needed materials and sniping that low-hanging auction house fruit!
+* <a id='tranq-sho-mon'></a>**[TranqShotMonitor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TranqShotMonitor.zip>)** -  a useful tool for hunters, although usable by rogues and druids as well. Due to the patch 4.0.1 changes to Tranquilizing Shot (focus cost and cooldown removal) you can use tranquilizing shot multiple times. That isn't useful for example if you use a macro to dispell enrage from your focus target, as you won't know for sure whether it's been dispelled. This addon will notify you when your Tranquilizing Shot dispells a buff and it will also say which buff has been dispelled. Works for rogue's Shiv and druid's Soothe as well. Type `/tsm o`
 * <a id='transmog-sets'></a>**[TransmogSets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TransmogSets-1.2.zip>)** - Allows to create transmogrification sets, and quickly store/retrieve them from bank or void storage. Slash command: `/trs`
 * <a id='trashcan'></a>**[Trashcan](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/Trashcan-5.4.03.zip>)** - Trashcan keeps space free in your inventory by selling low value gray items or deleting/destroying them if you do not visit a vendor and are running out of space.
 * <a id='trinke-u-7lbv'></a>**[TrinketMenu](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TrinketMenu 5.0.2.zip>)** - AddOn to manage trinkets.
