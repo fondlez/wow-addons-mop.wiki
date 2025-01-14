@@ -109,11 +109,13 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Gear Grinder](#geargrinder)
 * [KKonferSK](#kkonfersk)
 * [LittleWigs](#littlewigs)
+* [Mizus RaidTracker](#mizus-raid-tra)
 * [oRA3](#ora3)
 * [PhoenixStyle](#phoeni-le-eb1b)
 * [RaidAchievement](#raidac-eme-94by)
 * [RaidBuffStatus](#raidbu-atu-bap4)
 * [RaidSlackCheck](#raid-sla-che)
+* [Raid Tracker](#raid-tra)
 * [SavedInstances](#savedi-nce-bzno)
 * [ShaOfFearAssist](#shaoff-ssi-z5ps)
 * [SimpleRaidTargetIcons](#simple-tar-h7qf)
@@ -896,6 +898,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='mbf'></a>**[Minimap Button Frame](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MinimapButtonFrame_3_1_10c.zip>)** - Collects the minimap buttons and puts them into a moveable frame.
 * <a id='misspelled'></a>**[Misspelled](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Misspelled-r68.zip>)** - Watches your chat, flagging missplled words, and offering correctly spelled suggestions.
 * <a id='mistra-blo-q4bo'></a>**[MistrasDiabloOrbs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MistrasDiabloOrbs.zip>)** - Fully customizable Diablo Orbs, for WoW!
+* <a id='mizus-raid-tra'></a>**[Mizus RaidTracker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MizusRaidTracker-v0.54.18.zip>)** -  easy to use addon for tracking raids, loot and attendance. It provides solid automatic tracking functions, a simple to use GUI for modifying tracked data and a CTRaidTracker compatible data export.
 * <a id='mogit-full'></a>**[MogIt (all modules)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt-full-%5BAelobin%2BLombra%5D-3.3.2.zip>)** - Transmogrification Assistant. Modules: Accessories, Boutique, Cloth, Highlighter, Leather, Mail, OneHanded, Other, Plate, Ranged, TwoHanded, Wardrobe, WowHead.
 * <a id='mogit'></a>**[MogIt](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt-3.3.2.zip>)** - Transmogrification Assistant. Modules: Accessories, Cloth, Leather, Mail, OneHanded, Other, Plate, Ranged, TwoHanded.
 * <a id='mogit-bou'></a>**[MogIt Boutique](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt_Boutique.zip>)** - Requires MogIt! Shows all transmog sets!
@@ -992,6 +995,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='ranged-ay-gd2z'></a>**[RangeDisplay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RangeDisplay-r359.zip>)** - Estimated range display. Type /rangedisplay for config
 * <a id='raidroll'></a>**[Raid Roll](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RaidRoll_4.7.12.zip>)** - An addon that can be used to perform Raid Rolls
 * <a id='raid-sla-che'></a>**[RaidSlackCheck](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RaidSlackCheck-1.49.zip>)** - a separate standalone addon of [Phoenix Style](#phoeni-le-eb1b). Potions check - shows who uses potions in a raid and who doesn't, also tracks pre-poting and who uses Healthstones. Flask check - shows who has no flask or food buff. Buffs after rebirth - check buffs in combat after rebirth. Type `/rsc` or `/raidslackcheck` for more info
+* <a id='raid-tra'></a>**[Raid Tracker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RaidTracker-2.4.48.zip>)** - Keeps account of attendance, loot and DKP for raids, parties, battlegrounds, arenas and now solo for questing. Works with SexyMaps, Minimap Button Frame, Titan Panel, and others for easy access menus, and a minimap icon if no other manager or bar is installed. Provides export strings for DKP for most popular DKP posting formats. Supports loot filtering via loot options window `/rt io`, or on the minimap menu. Chat commands: `/rt`
 * <a id='rare-coord'></a>**[RareCoordinator](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RareCoordinator-v5.4.8-1.zip>)** - Syncs the rare mob kill timers on the Timeless Isle across the realm
 * <a id='raresp-ver-z6tq'></a>**[RareSpawnOverlay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RareSpawnOverlay5.2.zip>)** - World Map Overlay for rare NPC's
 * <a id='rarity'></a>**[Rarity](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Rarity-r250-release.zip>)** - Tracks rare drops, including companions and mounts
