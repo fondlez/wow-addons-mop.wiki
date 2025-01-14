@@ -133,7 +133,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [SmartBuff](#smartbuff)
 * [TellMeWhen](#tellmewhen)
 * [WeakAuras (Maczuga backport)](#weakau-mac) - **Try This Version!**
-    * contains a progress texture bug. If you need progress textures, see Alternatives.
+    * contains a progress texture animation bug. If you need these textures, see Alternatives.
     * Alternatives: [WeakAuras (Maczuga backport + Inuk fix)](#weakau-inu)
 * [WeakAuras (Maczuga backport + Inuk fix)](#weakau-inu)
 * **[WeakAuras 2.0.8](#weakauras)**
@@ -723,7 +723,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 
 * <a id='calend-key-fix'></a>**[CalendarKeyboardFixer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CalendarKeyboardFixer-1.1.4.zip>)** - Bug fix for the Blizzard calendar: prevents unexpected window closure while editing events
 * <a id='capping'></a>**[Capping](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Capping-5.4.003.zip>)** - Battleground timers and other goodies.
-* <a id='carbonite'></a>**[Carbonite (5106)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Carbonite-5106.zip>)** - **Get This Version!** a google style map replacement for world of World of Warcraft. Older, but safer version. It should have less errors, but may also have less features than later versions
+* <a id='carbonite'></a>**[Carbonite (5106)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Carbonite-5106.zip>)** - a google style map replacement for world of World of Warcraft. Older, but safer version. It should have less errors, but may also have less features than later versions. Bug: Points of Interest like Inn, bank, Repair and others may not work on Pandaria map. Alternatives: [Carbonite BETA (542a1)](#carbonite-542a1)
 * <a id='carbonite-542a1'></a>**[Carbonite BETA (542a1)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CarboniteBETA-542a1.zip>)** - a google style map replacement for world of World of Warcraft. Supports extra features like more map icons in Pandaria, but may show errors
 * <a id='cargbags'></a>**[cargBags Nivaya](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/cargBags_Nivaya-r13.zip>)** - a fan update of cargBags_Nivaya for Mists of Pandaria. This is an inventory addon featuring item filters, new items, support for item sets, empty bagspace compression and alot more. It is a layout for cargBags. However, cargBags is included, so you don't need to download it separately. 
 * <a id='censusplus'></a>**[Census Plus](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CensusPlus-V6.1.2.A-Toc_50400.zip>)** -  Collects and displays census information.
@@ -908,7 +908,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='mapster'></a>**[Mapster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Mapster_5.4.8.zip>)** - Simple Map Mod
 * <a id='masque'></a>**[Masque](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Masque-5.4.396.zip>)** - A dynamic button skinning add-on.
 * <a id='mature-uag-is0v'></a>**[MatureLanguageFilterOFF](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/maturelanguagefilteroff-4.3.0.7-mop.zip>)** - Turn the filter off and KEEP it off because it keeps getting turned on, even in-game sometimes.
-* <a id='mikscr-ngb-pdpb'></a>**[MikScrollingBattleText](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MikScrollingBattleText-5.7.131.zip>)** - Scrolls battle information around the character model. **[BUG]** contains a font saving bug, if you change fonts. Alternative addons: Parrot, sct, xCT+.
+* <a id='mikscr-ngb-pdpb'></a>**[MikScrollingBattleText](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MikScrollingBattleText-5.7.131.zip>)** - Scrolls battle information around the character model. Bug: contains a font saving bug, if you change fonts. Alternatives: [Dandruff xCT+](#xct-), [Parrot](#parrot), [sct](#sct)
 * <a id='min-arch'></a>**[Minimal Archaeology](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MinimalArchaeology-v5.4.0.zip>)** - Archaeology UI replacement, Archaeology History and more... 
 * <a id='minimalist'></a>**[Minimalist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Minimalist-r125.zip>)** - A Collection of Automations and Interface Tweaks.
 * <a id='mbf'></a>**[Minimap Button Frame](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MinimapButtonFrame_3_1_10c.zip>)** - Collects the minimap buttons and puts them into a moveable frame.
@@ -1126,14 +1126,14 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 ### <a name="w"></a>W <a href="#toc" class="goToc">⇧</a>
 
 * <a id='warloc-rem'></a>**[WarlockReminder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WarlockReminder-r20141016145931.zip>)** - Helpful reminders for Warlocks
-* <a id='weakau-mac'></a>**[WeakAuras (Maczuga backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-MoP-1.2.14.zip>)** - A powerful, comprehensive utility for displaying graphics and information based on buffs, debuffs, and other triggers.
+* <a id='weakau-mac'></a>**[WeakAuras (Maczuga backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-MoP-1.2.14.zip>)** - A powerful, comprehensive utility for displaying graphics and information based on buffs, debuffs, and other triggers. Bug: progress texture animation bug. Alternatives: [WeakAuras (Maczuga backport + Inuk fix)](#weakau-inu)
 * <a id='weakau-inu'></a>**[WeakAuras (Maczuga backport + Inuk fix)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-MoP-1.2.14-%5BInuk%5D.zip>)** - A powerful, comprehensive utility for displaying graphics and information based on buffs, debuffs, and other triggers. Fixed: progress texture animations.
 * <a id='weakauras'></a>**[WeakAuras 2.0.8](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-2.0.8.zip>)** - A powerful, comprehensive utilty for displaying graphics and information based on buffs, debuffs, and other triggers.
 * <a id='wholly'></a>**[Wholly](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/Wholly-046.zip>)** - Shows quest database and map pins
 * <a id='who-pul-it'></a>**[Who Pulled It](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WhoPulledIt_7.zip>)** - Notifies you of a group member pulling an enemy if everybody was previously out of combat.
 * <a id='wim'></a>**[WIM (WoW Instant Messenger)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WIM-3.6.18.zip>)** - Give whispers an instant messenger feel.
 * <a id='wow-lua'></a>**[WowLua](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WowLua-v60200-1.0.0.zip>)** - an in-game Lua scripting environment that includes an interactive Lua interpreter as well as a multi-page script editor. Commands: `/wowlua` or `/lua`
-* <a id='wmarker'></a>**[wMarker - Raid Controls / Marker Controls](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/wMarker-v2.5.3.zip>)** - Raid Markers, World Markers, and party controls always easily accessible! Also, adds keybinds for them into WoW keybinds.
+* <a id='wmarker'></a>**[wMarker - Raid Controls / Marker Controls](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/wMarker-v2.5.3.zip>)** - Raid Markers, World Markers, and party controls always easily accessible! Also, adds keybinds for them into WoW keybinds. Bug: clearing world markers does not work. Alternatives: [DArcBinds](#darcbinds) (keybinds only)
 * <a id='world-bos-sta'></a>**[World Boss Status](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WorldBossStatus-v3.1.zip>)** - tracks and displays the world bosses defeated by all your characters on the same realm
 * <a id='wowpro'></a>**[WowPro](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WoWPro_v2.7.0T.zip>)** - Guides created by the WoW-Pro Community. You will need either TomTom or Carbonite installed for full functionality.
 * <a id='wowvid'></a>**[WoWVid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WoWVid-1.6-50400.zip>)** - (WoW Video) allows the user to watch movies inside WoW while doing dailies or grinding.
