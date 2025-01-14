@@ -356,7 +356,10 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * **[TomTom](#tomtom)**
 
 ### <a name="minigames"></a>Minigames <a href="#toc" class="goToc">⇧</a>
+* [DeepDownBelow](#deep-dow-bel)
 * [Peggle](#peggle)
+* [Sudoku](#sudoku)
+* [Tetra](#tetra)
 
 ### <a name="miscellaneous"></a>Miscellaneous <a href="#toc" class="goToc">⇧</a>
 * [BlizzBugsSuck](#blizz-bug-suc)
@@ -749,6 +752,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='xct-'></a>**[Dandruff xCT+](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/dandruff-xCT_3.7.1_5.4.8_.zip>)** - An Add-On that enhances and out-performs the default Floating Combat Text!
 * <a id='deathnote'></a>**[DeathNote](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DeathNote-v1.8b.zip>)** - Death analysis tool
 * <a id='decursive'></a>**[Decursive](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Decursive-2.7.3.2.zip>)** - Afflictions display and cleaning for solo, group and raid with advanced filtering and priority system.
+* <a id='deep-dow-bel'></a>**[DeepDownBelow](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DeepDownBelow.zip>)** - Type `/ddb` to open the main frame. Roguelike pve mini game based on wow's "kill - loot - wear" style. You can use your character model and class to kill mobs and drop wow armor pieces going from greys to epics! With 5 basic spells/abilities for each class and 15 levels, it's a great way to relax while waiting for bgs / lfd / raid etc. Each wow character has a unique ddb character that starts at level 1 using the wow character's model / class. Press the Esc key to hide the frame and then just type `/ddb` to open it again. No need to save your progress manually, when you close the game or `/reload` it saves your progress automatically. If you don't like how your character's progressing, you can reset it and start over!
 * <a id='details'></a>**[Details (r236)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Details-r236.zip>)** - Essential tool to impress that chick in your raid. Original version v1.29.3 r236 (2014-10-11) when Retail was Mists of Pandaria 5.4.8.
 * <a id='details-vaniron'></a>**[Details (vaniron backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Details_Backported_5.4.8.zip>)** - Essential tool to impress that chick in your raid. Backport from Details 8.3.0.7269.140 (2020-02-10) when Retail was Battle for Azeroth 8.3.0.
 * <a id='dominos'></a>**[Dominos](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Dominos_5.4.12.zip>)** - A main actionbar replacement
@@ -1059,6 +1063,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='spy'></a>**[Spy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Spy-3.1.6-release.zip>)** - Detects and alerts you to the presence of nearby enemy players.
 * <a id='stratafix'></a>**[StrataFix](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/StrataFix-3.4.2.zip>)** - Fixes strata bugs in UI windows
 * <a id='stuf'></a>**[Stuf Unit Frames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Stuf-5.4.002a.zip>)** - replacement to StellarUF. Stuf has the same initial layout and feel of StellarUF, but Stuf is highly customizable.
+* <a id='sudoku'></a>**[Sudoku](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/sudoku-r23.zip>)** - creates unique Sudoku puzzles of various difficulties and provides an intuitive interface for solving them.
 * <a id='sunnart'></a>**[SunnArt](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SunnArt-3.68.zip>)** - Allows you to modify the size of the rendered 3D area of the screen with textured bars in the non-rendered areas
 * <a id='sushisort'></a>**[SushiSort](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SushiSort-v5.2.0.0.zip>)** - Bag ans Bank Sorting Addon. Access the menu with "/ss"
 
@@ -1071,6 +1076,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='target-por-hea'></a>**[Target Portrait Percent Health (Portrait Health)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PortraitHealth-v2.2.zip>)** - See your target's health percentage in bold text over their portrait.
 * <a id='tbag-shefki'></a>**[TBag-Shefki](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TBag-r441.zip>)** - an alternative bag and bank interface. It was built by modifying Engbags. The last bag addon you'll ever need.  Autosorting, viewable anywhere, easy to use yet amazingly configurable.
 * <a id='tellmewhen'></a>**[TellMeWhen](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TellMeWhen-7.0.2.zip>)** - Provides visual, auditory, and textual notifications about cooldowns, buffs, and pretty much every other element of combat.
+* <a id='tetra'></a>**[Tetra](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/Tetra.zip>)** - a puzzle game using tetrominoes. A tetromino is a grouping of four blocks, of which there are only 7 distinct combinations. These tetrominos are thrown into the top of a 10x20 grid one at a time and fall to the bottom of the play area. The purpose of the game is to line up 10 in a row, which makes the row disappear. You get more points per row if you eliminate multiple rows at a time. You also get points for landing a tetromino. For every 10 lines you clear you go to the next level where the tetrominoes fall faster and are worth more points. Try to get as many lines and the highest score that you can. 
 * <a id='tidyplates'></a>**[TidyPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_6_13_4.zip>)** - enhances World of Warcraft's nameplates.
 * <a id='tidypl-the'></a>**[TidyPlates Themes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates-Themes-5.4.0.zip>)** - Requires Tidy Plates! Includes themes: CleanPlates, Renaitre, Simple, and Slim.
 * <a id='tidypl-thr-o1st'></a>**[TidyPlates_ThreatPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_ThreatPlates_v6.008.zip>)** - Requires Tidy Plates! Revolutionary threat reactive nameplates by Suicidal Katt.
