@@ -132,8 +132,11 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Raven](#raven)
 * [SmartBuff](#smartbuff)
 * [TellMeWhen](#tellmewhen)
-* **[WeakAuras (Maczuga backport)](#weakau-mac)** - **Get This Version!**
-* [WeakAuras 2.0.8](#weakauras)
+* [WeakAuras (Maczuga backport)](#weakau-mac) - **Try This Version!**
+    * contains a progress texture bug. If you need progress textures, see Alternatives.
+    * Alternatives: [WeakAuras (Maczuga backport + Inuk fix)](#weakau-inu)
+* [WeakAuras (Maczuga backport + Inuk fix)](#weakau-inu)
+* **[WeakAuras 2.0.8](#weakauras)**
 * [ZOMGBuffs](#zomgbuffs)
 
 ### <a name="chat-and-communications"></a>Chat and Communications <a href="#toc" class="goToc">⇧</a>
@@ -1123,7 +1126,8 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 ### <a name="w"></a>W <a href="#toc" class="goToc">⇧</a>
 
 * <a id='warloc-rem'></a>**[WarlockReminder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WarlockReminder-r20141016145931.zip>)** - Helpful reminders for Warlocks
-* <a id='weakau-mac'></a>**[WeakAuras (Maczuga backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-MoP-1.2.14.zip>)** - **Get This Version!** A powerful, comprehensive utility for displaying graphics and information based on buffs, debuffs, and other triggers.
+* <a id='weakau-mac'></a>**[WeakAuras (Maczuga backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-MoP-1.2.14.zip>)** - A powerful, comprehensive utility for displaying graphics and information based on buffs, debuffs, and other triggers.
+* <a id='weakau-inu'></a>**[WeakAuras (Maczuga backport + Inuk fix)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-MoP-1.2.14-%5BInuk%5D.zip>)** - A powerful, comprehensive utility for displaying graphics and information based on buffs, debuffs, and other triggers. Fixed: progress texture animations.
 * <a id='weakauras'></a>**[WeakAuras 2.0.8](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-2.0.8.zip>)** - A powerful, comprehensive utilty for displaying graphics and information based on buffs, debuffs, and other triggers.
 * <a id='wholly'></a>**[Wholly](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/Wholly-046.zip>)** - Shows quest database and map pins
 * <a id='who-pul-it'></a>**[Who Pulled It](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WhoPulledIt_7.zip>)** - Notifies you of a group member pulling an enemy if everybody was previously out of combat.
