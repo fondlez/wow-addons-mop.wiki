@@ -260,8 +260,10 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Addon Usage](#addon-usage)
 * **[BugSack](#bugsack)**
 * **[!BugGrabber](#buggrabber)**
+* [EventTracker](#event-tra)
 * [LibSharedMedia-3.0](#lib-shared-med)
 * [Spew](#spew)
+* [WowLua](#wow-lua)
 
 ### <a name="gear"></a>Gear <a href="#toc" class="goToc">⇧</a>
 * [AskMrRobot](#askmrrobot)
@@ -783,6 +785,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='epicmu-lay-u5xf'></a>**[EpicMusicPlayer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EpicMusicPlayer-r66-plus-PlaylistManager.zip>)** - Mp3Player
 * <a id='errorf-r-sbqn'></a>**[ErrorFilter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ErrorFilter-v2.10.zip>)** - Filters the errors dislayed in the UIErrorsFrame.
 * <a id='errorm-er-wqgp'></a>**[ErrorMonster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ErrorMonster-r96-release.zip>)** - Redirecter for errors, system messages and information messages.
+* <a id='event-tra'></a>**[EventTracker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EventTracker-1.1.0-fondlez.zip>)** - allows you to view detailed information on tracked (programming) events. Command: `/et`
 * <a id='examiner'></a>**[Examiner](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/Examiner14.05.24.zip>)** - check other players gear, talents, achievements, honor and arena team details. When you inspect someone, it will show a stat summery of all their equipped gear combined. Please note that these values are from gear alone, and will not include bonuses from buffs, talents or normal base stats.
 * <a id='ext-ven-ui'></a>**[Extended Vendor UI](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExtVendor_1-5-4.zip>)** - Extends the merchant interface for easier browsing.
 * <a id='exrt'></a>**[ExRT](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExRT2567.zip>)** - Exorsus Raid Tools
@@ -1125,6 +1128,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='wholly'></a>**[Wholly](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/Wholly-046.zip>)** - Shows quest database and map pins
 * <a id='who-pul-it'></a>**[Who Pulled It](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WhoPulledIt_7.zip>)** - Notifies you of a group member pulling an enemy if everybody was previously out of combat.
 * <a id='wim'></a>**[WIM (WoW Instant Messenger)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WIM-3.6.18.zip>)** - Give whispers an instant messenger feel.
+* <a id='wow-lua'></a>**[WowLua](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WowLua-v60200-1.0.0.zip>)** - an in-game Lua scripting environment that includes an interactive Lua interpreter as well as a multi-page script editor. Commands: `/wowlua` or `/lua`
 * <a id='wmarker'></a>**[wMarker - Raid Controls / Marker Controls](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/wMarker-v2.5.3.zip>)** - Raid Markers, World Markers, and party controls always easily accessible! Also, adds keybinds for them into WoW keybinds.
 * <a id='world-bos-sta'></a>**[World Boss Status](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WorldBossStatus-v3.1.zip>)** - tracks and displays the world bosses defeated by all your characters on the same realm
 * <a id='wowpro'></a>**[WowPro](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WoWPro_v2.7.0T.zip>)** - Guides created by the WoW-Pro Community. You will need either TomTom or Carbonite installed for full functionality.
