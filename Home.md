@@ -112,6 +112,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [PhoenixStyle](#phoeni-le-eb1b)
 * [RaidAchievement](#raidac-eme-94by)
 * [RaidBuffStatus](#raidbu-atu-bap4)
+* [RaidSlackCheck](#raid-sla-che)
 * [SavedInstances](#savedi-nce-bzno)
 * [ShaOfFearAssist](#shaoff-ssi-z5ps)
 * [SimpleRaidTargetIcons](#simple-tar-h7qf)
@@ -956,6 +957,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='raidbu-atu-bap4'></a>**[RaidBuffStatus](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RaidBuffStatus-5.9.2.zip>)** - Reports on a configurable dashboard or to group chat on consumables, buffs, AFK, mana and many many others but in an intelligent automagic way. RBS is the last nail in the coffin of all slacking level max-level raiders
 * <a id='ranged-ay-gd2z'></a>**[RangeDisplay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RangeDisplay-r359.zip>)** - Estimated range display. Type /rangedisplay for config
 * <a id='raidroll'></a>**[Raid Roll](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RaidRoll_4.7.12.zip>)** - An addon that can be used to perform Raid Rolls
+* <a id='raid-sla-che'></a>**[RaidSlackCheck](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RaidSlackCheck-1.49.zip>)** - a separate standalone addon of [Phoenix Style](#phoeni-le-eb1b). Potions check - shows who uses potions in a raid and who doesn't, also tracks pre-poting and who uses Healthstones. Flask check - shows who has no flask or food buff. Buffs after rebirth - check buffs in combat after rebirth. Type `/rsc` or `/raidslackcheck` for more info
 * <a id='rare-coord'></a>**[RareCoordinator](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RareCoordinator-v5.4.8-1.zip>)** - Syncs the rare mob kill timers on the Timeless Isle across the realm
 * <a id='raresp-ver-z6tq'></a>**[RareSpawnOverlay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RareSpawnOverlay5.2.zip>)** - World Map Overlay for rare NPC's
 * <a id='rarity'></a>**[Rarity](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Rarity-r250-release.zip>)** - Tracks rare drops, including companions and mounts
