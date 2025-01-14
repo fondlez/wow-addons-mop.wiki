@@ -141,6 +141,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 
 ### <a name="chat-and-communications"></a>Chat and Communications <a href="#toc" class="goToc">⇧</a>
 * [Angry Assignments](#angry-assignments)
+* [AutoFlood](#autoflood)
 * [BasicChatMods](#basicc-ods-989a)
 * [BlockChinese](#block-chi)
 * [Chatter](#chatter)
@@ -665,6 +666,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='audioxii'></a>**[AudioX II](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AudioX2-5.4.0_1.zip>)** - explore almost every World of Warcraft sound sample (there's over 50,000). It also allows you to exchange samples with other AudioX users via chat hyperlinks.
 * <a id='auraframes'></a>**[AuraFrames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AuraFrames-1.3.6-Release.zip>)** - Managing your aura frames
 * <a id='autobar'></a>**[AutoBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoBar-6.0.2.00.zip>)** - Dynamic bars with buttons that automatically add potions, water, food and other items you specify into a button for use. Does not use action slots.
+* <a id='autoflood'></a>**[AutoFlood](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoFlood-v1.2.0.8.zip>)** - periodically sends a single-line message in a chat channel. It's designed for advertisement for guild recruitment, crafting, in-game events... Commands: `/flood`, `/floodmsg`, `/floodchan`, `/floodhelp`, `/floodinfo`, `/floodrate`.
 * <a id='autorole'></a>**[AutoRole](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoRole-5.4.1.zip>)** - sets your role based on your current specialization automatically any time you join a group or raid and updates it any time you change specializations.
 * <a id='auto-saf-hat'></a>**[Auto Safari Hat](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoSafariHat_v1.3.1.zip>)** - alerts you if your Safari Hat isn't active when fighting wild pets and activates it when battling Pet Tamers. Additionally, it automatically accepts quests, starts battles, completes quests, and switches pet teams when you right-click on a Pet Tamer.
 * <a id='autovendor'></a>**[AutoVendor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoVendor-v0.23.zip>)** - Automatically sells useless stuff and repairs your gear
