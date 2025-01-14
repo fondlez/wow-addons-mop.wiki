@@ -454,6 +454,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [QuestPlates](#questplates)
 * [Quest Reward](#questreward)
 * [QuickQuest](#quickquest)
+* [SmartQuest](#smartquest)
 * [SorhaQuestLog](#sorha-questlog)
 * [Turn In](#turnin)
 * [Wholly](#wholly)
@@ -1021,6 +1022,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='skillet'></a>**[Skillet](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skillet-2.45.zip>)** -  A replacement tradeskill window
 * <a id='slice-adm'></a>**[Slice Admiral](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SliceAdmiral-haghala-1.0.14C-14-ga56d951.zip>)** - Info-center for maximizing Rogue DPS.
 * <a id='smartbuff'></a>**[SmartBuff](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SmartBuff_v54b.zip>)** - Cast the most important buffs on you or party/raid members/pets. Use /sbm  for options menu.
+* <a id='smartquest'></a>**[SmartQuest](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/smartquest-1.7.1.zip>)** - gives you the ability to monitor your party members' quest progress and objectives in real time. It will also provide you with a series of distinctive sound alerts when various questing events occur.
 * <a id='smartres2'></a>**[SmartRes2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SmartRes2-Release_2.7.4.zip>)** - Co-ordinated targetless Party and Raid wipe recovery. Evolved
 * <a id='snowfa-rso-3p53'></a>**[SnowfallCursor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SnowfallCursor_1.0.zip>)** - Highlights the cursor when it is moving
 * <a id='sorha-questlog'></a>**[SorhaQuestLog](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SorhaQuestLog-r106.zip>)** - allows the display of quests and achievements on the screen in a configurable way
