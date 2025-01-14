@@ -492,6 +492,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [oUF_Lanerra](#ouf-lan-vrre)
 * [oUF_P3lim](#ouf-p3lim)
 * [PitBull4](#pitbull4)
+* [ResourcesOnTop](#resour-on-top)
 * **[ShadowedUnitFrames](#shadow-itf-upky)**
 * [ShestakUI](#shestakui) - whole user interface
 * [SpartanUI](#spartanui) - whole user interface
@@ -978,6 +979,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='reforg-e-0rlj'></a>**[ReforgeLite](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/ReforgeLite-v1.38.zip>)** - Calculates optimal reforging for given weights/caps.
 * <a id='reforgerade'></a>**[Reforgerade](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Reforgerade-r52.zip>)** - Reforges your gear to the results returned by reforging calculators.
 * <a id='rematch'></a>**[Rematch](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Rematch_3_0_14_MoP.zip>)** - An addon for managing battle pet teams and pets.
+* <a id='resour-on-top'></a>**[ResourcesOnTop](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/ResourcesOnTop.zip>)** - Moves the class resources to the top of the PlayerFrame, with a vertical inversion of the textures so they fit perfectly.
 * <a id='clcret'></a>**[Retribution FCFS helper (clcret)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CLCRet-v.1.5.40.002.zip>)** - Retribution paladin "rotation" helper.
 * <a id='rightclick'></a>**[RightClick](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RightClick-1.0.0-fondlez.zip>)** - Disables right click to attack enemy units
 * <a id='rightc-mod-4prh'></a>**[RightClickModifier](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RightClickModifier.zip>)** - allows you to modify the behavior of right clicking in game. You can enable or disable right click targeting, as well as double click targeting, in and out of combat. You can also set a value for the time between double clicks. This behavior affects units and objects.
