@@ -457,6 +457,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 
 ### <a name="quests-and-leveling"></a>Quests and Leveling <a href="#toc" class="goToc">⇧</a>
 * [BetterEXP](#betterexp)
+* [Blitz](#blitz)
 * [Daily Global Check](#daily-glo-che)
 * [Daily Global Check Plugins](#daily-glo-che-plu)
 * [Dugi Questing Essential](#dugi)
@@ -708,6 +709,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='bit-spe-war'></a>**[Bitten's SpellFlash: Warrior](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Warrior-50400.2.3.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash 1) a maximum dps rotation, or 2) a maximum survivability tanking rotation.
 * <a id='blizz-bug-suc'></a>**[BlizzBugsSuck](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/_BlizzBugsSuck-5.4.2.0.zip>)** - After every patch there are often a variety of bugs that crop up in the WoW UI. Many of them go largely unnoticed by users. AddOn authors have often made small addons to fix these problems. This addon intends to create a single installation for users that include whatever fixes the community can come up with for UI problems. As new issues and workarounds are discovered they will be added. As old issues get fixed they will be removed. Users benefit by having a single addon they can just keep updated to get the fixes. Blizzard benefits by having a single addon to look for our workarounds to their problems and hopefully things get fixed sooner.
 * <a id='blizzmove'></a>**[BlizzMove](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BlizzMove-v1.3.2.zip>)** - Move those blizzard windows
+* <a id='blitz'></a>**[Blitz](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Blitz_5.4.zip>)** - automatically accept and deliver quests for you. It is a no-nonsense and simple to configure solution to avoid going over quest intefaces over and over again. You can skip quests by holding a keybind or by selecting specific daily/repeatable quests to always automate.
 * <a id='block-chi'></a>**[BlockChinese](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BlockChinese-v0.8.zip>)** - Filters any Chinese, Korean and Japanese characters from chat
 * <a id='bloodh-2-2e0h'></a>**[Bloodhound2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/bloodhound2-r21.zip>)** -  If you have Find Herbs or Find Ore switched on, this add-on displays a red arrow on the minimap. Follow it and it will lead you to herb/ore nodes. Potential node locations show as red gems on the minimap. They're transparent so that you can see actual nodes.
 * <a id='blood-shi-tra'></a>**[BloodShieldTracker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BloodShieldTracker-0.29.zip>)** - track the value of the Death Knight Blood Shield 
