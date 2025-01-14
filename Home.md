@@ -217,6 +217,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [PetJournal Enhanced](#petjournal)
 * **[PetTracker](#pettracker)**
 * [PetTracker Carbonite](#pet-tra-car)
+* [Pokemon Trainer](#pokemo-tra)
 * **[Rarity](#rarity)**
 * **[Rematch](#rematch)**
 * [Yay Mounts](#yaymounts)
@@ -960,6 +961,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='platebuffs'></a>**[PlateBuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PlateBuffs-r228.zip>)** - Show buffs and debuffs on nameplates. Should work with most nameplates, including default Wow nameplates. FanUpd by Alea. 
 * <a id='pnameplates'></a>**[pNameplates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/pNameplates-v3.1.4.zip>)** - Lightweight Nameplate addon 
 * <a id='poisoner'></a>**[Poisoner](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Poisoner-5.4_rev510.zip>)** - Poison application helper for rogues. 
+* <a id='pokemo-tra'></a>**[Pokemon Trainer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PokemonTrainer-r129.zip>)** - the very first pet battle related addon for World of Warcraft and is your individual combat helper when it comes to pet battles. It is completely overhauled and rewritten. Choose between the next-generation or the old combat display and start duelling until your keyboard catchs fire.
 * <a id='postal'></a>**[Postal](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Postal-v3.5.2.zip>)** - Postal: Enhanced Mailbox support
 * <a id='power-aur-cla'></a>**[Power Auras Classic](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PowerAuras_4.26.3.zip>)** - Designed to give visual or audible cues to the user in response to in-game events, such as gaining buffs or debuffs. Types of cues range from simple texture displays to stack counters, timers to timer bars, and are fully user-configurable. Can be animated or have sounds attached as well.
 * <a id='prat-3-0'></a>**[Prat-3.0](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Prat-3.0-r935.zip>)** - A framework for chat ehancement modules.
