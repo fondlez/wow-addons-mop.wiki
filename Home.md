@@ -100,6 +100,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 ### <a name="boss-encounters-and-raids"></a>Boss Encounters and Raids <a href="#toc" class="goToc">⇧</a>
 * [Ailo](#ailo)
 * [Angry Assignments](#angry-assignments)
+* [BigBrother](#big-bro)
 * **[BigWigs](#bigwigs)**
 * [BossesKilled](#bosses-kil)
 * [DreadSprayVR](#dreads-vr-j8sy)
@@ -673,6 +674,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='bazooka'></a>**[Bazooka](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bazooka-r261.zip>)** - Data Broker Display similar to FuBar
 * <a id='betterexp'></a>**[BetterEXP](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BetterEXP.zip>)** - Advanced EXP bar - Was Maintained by Ture of Sister's of Elune, Updated for Cataclysm and MoP by Joelan of Terokkar
 * <a id='bgspy'></a>**[BG Spy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BGSpy-1.2.6.zip>)** - enemy team talent specialization reader and reporter for use in battlegrounds. Full team listing and specific role listing is supported.
+* <a id='big-bro'></a>**[BigBrother](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BigBrother-ace3dev-r359.zip>)** - Checks Raid Buffs, Flasks, Auras and Consumables, and displays them in a compact format. Provides tunable raid alerts to chat about taunts, threat misdirects, cc breakage, rezzes, dispells, and cast interrupts.
 * <a id='big-man'></a>**[BigDebuffs (ManneN1 backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BigDebuffs-MoP-main.zip>)** - Increases the debuff size of crowd control effects on the Blizzard raid frames
 * <a id='bigwigs'></a>**[BigWigs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bigwigs-r12023-release-tauriwigs.zip>)** - Modular, lightweight, non-intrusive approach to boss encounter warnings.
 * <a id='binder'></a>**[Binder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Binder.zip>)** - This addon lets you save your current keybinds as a profile, which you can name and optionally add a description to. These profiles are account-wide, allowing you to access them across any character on the same account. A particularly useful feature is the ability to auto-apply profiles based on your spec. If you name a profile after your spec (e.g., Shadow) or class-spec combination (e.g., Priest-Holy), that profile will automatically be applied when you switch to that spec.
