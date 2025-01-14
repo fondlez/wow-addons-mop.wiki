@@ -418,6 +418,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Vanas KoS](#vanas-kos)
 
 ### <a name="quality-of-life-qol"></a>Quality of Life (QoL) <a href="#toc" class="goToc">⇧</a>
+* [AltTabber](#alt-tab)
 * [Bazooka](#bazooka)
 * [Broker_Everything](#broker-eve-qdgy)
 * [ChocolateBar Broker Display](#chocol-bar)
@@ -597,6 +598,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='ailo'></a>**[Ailo](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Ailo-2.9.4.zip)** - Am I locked out? Remembers which of your chars are saved to which instance.
 * <a id='aloft'></a>**[Aloft](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Aloft-5.2.8-2574.zip)** - customize and enhance nameplates.
 * <a id='altoholic'></a>**[Altoholic](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Altoholic-5.4.001-r139.zip)** - provides information about your alts.
+* <a id='alt-tab'></a>**[AltTabber](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AltTabber-1.9.3.zip>)** - small addon which will play a notification for the following: Looking for group, Raid Ready Check, Battleground, World PVP Battleground (Wintergrasp and Tol'Barad), Brawler's Guild.
 * <a id='analyst'></a>**[Analyst](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Analyst-1.2.1.zip)** - collects, analyzes and presents information about the in-game economy.
 * <a id='annou-int'></a>**[Announce Interrupts](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AnnounceInterrupts-v1.4.zip)** -  announces in chat when you interrupt a spell. It is lightweight and fully configurable.
 * <a id='angry-assignments'></a>**[Angry Assignments](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AngryAssignments-v1.4.zip)** - store and share assignments for different raid bosses.
