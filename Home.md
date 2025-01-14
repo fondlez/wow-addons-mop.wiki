@@ -355,6 +355,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [BlizzMove](#blizzmove)
 * [CalendarKeyboardFixer](#calend-key-fix)
 * [ColorTools](#colortools)
+* [Higher HotKey](#higher-hot-key)
 * [Jamba](#jamba)
 * **[MoveAnything](#movean-ng-7ktq)**
 * [StrataFix](#stratafix)
@@ -812,6 +813,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='healium'></a>**[Healium](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Healium-v_2.1.13.zip>)** - A healing user-interface addon that provides up to 15 customizable buttons next to each party or raid members name. Based on FB Healbox.
 * <a id='hear-kitty'></a>**[Hear Kitty](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HearKitty-MoP-1.5.3.zip>)** - plays soothing and distinct orchestral sounds as you gain and spend your combat resources.  It's like having your own theme music!  You'll hear tones as you gain combo points or stacks of your buffs, and when you hear the final note played, you'll know it's time for a finishing move.  Never watch for little red dots or buff stacks again!
 * <a id='hekili'></a>**[Hekili Priority Helper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Hekili-r77.zip>)** - ability priority helper addon that recommends several steps into the future. It uses a SimulationCraft-like action priority list (APL) to recommend the next ability to use. Only currently supports: Elemental and Enhancement Shaman.
+* <a id='higher-hot-key'></a>**[Higher HotKey](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Higher_HotKey_1_0_1.zip>)** - raises the hotkey text above cooldowns, flashing borders and other stuff like OmniCC. The upshot is your hotkeys always appear topmost on action buttons.
 * <a id='holofriends'></a>**[HoloFriends (continued)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HoloFriends-v0.482b-5.4.8.zip>)** - implements an extended friends window in WoW to offer you a better management of your friends and ignores.
 * <a id='hotloot'></a>**[HotLoot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HotLoot-2.2.2.zip>)** - autoloot filter designed to streamline the looting process. This AddOn will allow you to automatically loot various items related to professions and quests. 
 
