@@ -41,7 +41,7 @@
     - [Transmogrification ⇧](#transmogrification)
     - [Unit Frames](#unit-frames)
     - [*Class* ⇧](#class)
-      - [Death Knight ⇧ ](#death-knight)
+      - [Death Knight ⇧ ](#deathknight)
       - [Druid ⇧ ](#druid)
       - [Hunter ⇧](#hunter)
       - [Mage ⇧ ](#mage)
