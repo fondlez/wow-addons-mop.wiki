@@ -274,6 +274,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 
 ### <a name="guild"></a>Guild <a href="#toc" class="goToc">⇧</a>
 * [Greenwall](#greenwall)
+* [Guild Bank Search](#guild-ban-sea)
 * [NoGuild](#noguild)
 
 ### <a name="healer"></a>Healer <a href="#toc" class="goToc">⇧</a>
@@ -806,6 +807,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='grindloot'></a>**[GrindLoot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GrindLoot-0912.zip>)** - This was intended as a quick way to loot cloth from mobs. It ended up autolooting quest items, money and green (or better) items. Prevents auto-loot from filling your bags with grey items. You can override if you want to loot a specific gray
 * <a id='grypho-mov-ncyl'></a>**[GryphonsRemover](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GryphonsRemover-v5.4-r13.zip>)** - Simply removes the Gryphons from your Buttonbar
 * <a id='gtfo'></a>**[GTFO](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GTFO-4.34.1.zip>)** - GTFO, you're dying!
+* <a id='guild-ban-sea'></a>**[Guild Bank Search](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GuildBankSearch-5.0.0.1.zip>)** - adds a filter to your guild bank window to easily find things in cluttered tabs.  It searches both the items in your bank and the log text quickly and intuitively.
 
 ### <a name="h"></a>H <a href="#toc" class="goToc">⇧</a>
 
