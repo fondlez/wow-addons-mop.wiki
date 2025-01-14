@@ -254,8 +254,10 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * **[Altoholic](#altoholic)**
 * [Analyst](#analyst)
 * [Armory](#armory)
+* [AutoLog](#autolog)
 * [Census Plus](#censusplus)
 * [FriendsShare](#friendsshare)
+* [LoggerHeadLite](#logger-hea-lit)
 * [Multishot](#multishot)
 * [Myslot](#myslot)
 
@@ -667,6 +669,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='auraframes'></a>**[AuraFrames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AuraFrames-1.3.6-Release.zip>)** - Managing your aura frames
 * <a id='autobar'></a>**[AutoBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoBar-6.0.2.00.zip>)** - Dynamic bars with buttons that automatically add potions, water, food and other items you specify into a button for use. Does not use action slots.
 * <a id='autoflood'></a>**[AutoFlood](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoFlood-v1.2.0.8.zip>)** - periodically sends a single-line message in a chat channel. It's designed for advertisement for guild recruitment, crafting, in-game events... Commands: `/flood`, `/floodmsg`, `/floodchan`, `/floodhelp`, `/floodinfo`, `/floodrate`.
+* <a id='autolog'></a>**[AutoLog](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoLog-v5.4.0.6.zip>)** - automatically turns on and off your combat log while going inside or outside raid or dungeon instances. Includes a data broker to show whether or not AutoLog is currently active.
 * <a id='autorole'></a>**[AutoRole](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoRole-5.4.1.zip>)** - sets your role based on your current specialization automatically any time you join a group or raid and updates it any time you change specializations.
 * <a id='auto-saf-hat'></a>**[Auto Safari Hat](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoSafariHat_v1.3.1.zip>)** - alerts you if your Safari Hat isn't active when fighting wild pets and activates it when battling Pet Tamers. Additionally, it automatically accepts quests, starts battles, completes quests, and switches pet teams when you right-click on a Pet Tamer.
 * <a id='autovendor'></a>**[AutoVendor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoVendor-v0.23.zip>)** - Automatically sells useless stuff and repairs your gear
@@ -896,6 +899,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='lightheaded'></a>**[LightHeaded](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LightHeaded-364.zip>)** - Allows you to view WoWHead comments for quests in-game
 * <a id='littlebuddha'></a>**[LittleBuddha](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LittleBuddha1-3-0.zip>)** - chat addon designed to do only one thing and do it well. It manages the flashing of the chat tabs when a new message is received. You can enable/disable tab flashing for a variety of channels. This comes in especially handy if you have multiple chat tabs to separate channels like I do. I have a tab called "Guild" just for guild chat and another called "Whispers" just for whispers and BattleNet chat. With flashing enabled I don't have to constantly check if something is typed. The tab will flash when I receive a message.
 * <a id='littlewigs'></a>**[LittleWigs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bigwigs-r12023-release-tauriwigs.zip>)** - Boss warnings for 5-man dungeons & scenarios. Depends on addon BigWigs (linked)
+* <a id='logger-hea-lit'></a>**[LoggerHeadLite](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LoggerHeadLite-r7.zip>)** - is a an automated combat logger for instances. It allows selecting specific instances. Commands: `/lh`, `/log`
 * <a id='loremaster'></a>**[Loremaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Loremaster-002.zip>)** - Identifies quests for the Loremaster achievements that haven't yet been completed and helps you find them
 * <a id='lorti-ui'></a>**[Lorti UI](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Lorti_UI.zip>)** - Darkens default UI
 * <a id='loseco-l-onmj'></a>**[LoseControl](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LoseControl-5.41.zip>)** - Displays the duration of CC effects on your character
