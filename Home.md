@@ -514,6 +514,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 
 #### <a name="deathknight"></a>Death Knight <a href="#toc" class="goToc">⇧</a> 
 * [Bitten's SpellFlash: DK](#bit-spe-dk)
+* [BloodShieldTracker](#blood-shi-tra)
 * [CLC DK](#clcdk)
 * [Magic Runes](#magicrunes)
 
@@ -526,12 +527,15 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 #### <a name="hunter"></a>Hunter <a href="#toc" class="goToc">⇧</a>
 * [Bitten's SpellFlash: Hunter](#bit-spe-hun)
 * [FloTotemBar](#flototembar)
+* [GFW_FeedOMatic](#feed-o-mat)
 * [JSHB 4 - Formerly JS' Hunter Bar](#jshb)
 * [Kharthus's Hunter Timers](#kht)
+* [Pet Selector](#pet-sel)
 
 #### <a name="mage"></a>Mage <a href="#toc" class="goToc">⇧</a> 
 * [Bitten's SpellFlash: Mage](#bit-spe-mag)
 * [Mage Nuggets](#magenuggets)
+* [SpellStealer](#spell-ste)
 
 #### <a name="monk"></a>Monk <a href="#toc" class="goToc">⇧</a> 
 * [Bitten's SpellFlash: Monk](#bit-spe-mon)
@@ -688,6 +692,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='blizzmove'></a>**[BlizzMove](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BlizzMove-v1.3.2.zip>)** - Move those blizzard windows
 * <a id='block-chi'></a>**[BlockChinese](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BlockChinese-v0.8.zip>)** - Filters any Chinese, Korean and Japanese characters from chat
 * <a id='bloodh-2-2e0h'></a>**[Bloodhound2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/bloodhound2-r21.zip>)** -  If you have Find Herbs or Find Ore switched on, this add-on displays a red arrow on the minimap. Follow it and it will lead you to herb/ore nodes. Potential node locations show as red gems on the minimap. They're transparent so that you can see actual nodes.
+* <a id='blood-shi-tra'></a>**[BloodShieldTracker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BloodShieldTracker-0.29.zip>)** - track the value of the Death Knight Blood Shield 
 * <a id='bonus-rol-pre'></a>**[BonusRollPreview](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BonusRollPreview-50400.20-Release-.zip>)** - allows you to see at a glance what the possible yields from a bonus roll would be. When the bonus roll window shows up, press the arrow button to show a quick preview of items. You can also change your spec priority right from the window, see the button in the top left corner.
 * <a id='bosses-kil'></a>**[BossesKilled](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/bosseskilled-v1.3.3.zip>)** - Creates a row of buttons showing you how many bosses you've cleared in each LFR wing, and the buttons light up if you're currently queueing for the corresponding raid.
 * <a id='broker-eve-qdgy'></a>**[Broker_Everything](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Broker_Everything_v5.4.3.final2.zip>)** - Broker plugins for: zone text, durability, calendar, tracking, bags, xp, dualspec, gold, clock, curency, location, fps, latency, memory usage, nameplates, guild and friends. You know, the bare essentials.
@@ -791,6 +796,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='geargrinder'></a>**[Gear Grinder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GearGrinder-r5.4.34.zip>)** - Keep track of your characters gearing progression by tracking the following in a compact tooltip: Bonus Roll tokens, Specific currencies, World Boss kills, and Raid completion progress
 * <a id='gemhelper'></a>**[GemHelper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GemHelper-5.4.2.zip>)** - Search, filter and craft gems in the game!
 * <a id='genie'></a>**[Genie](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Genie-4.3.zip>)** - Genie helps you organize your bags, bank and/or guildbank
+* <a id='feed-o-mat'></a>**[GFW_FeedOMatic](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GFW_FeedOMatic-v5.2.zip>)** - Helps a Hunter keep his pets well fed (and the food in his inventory under control).
 * <a id='ghettoframes'></a>**[GhettoFrames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GhettoFrames-2014-07-18.zip>)** - UnitFrames based on the standard blizzard frames. 
 * <a id='gladia-oss-pw0m'></a>**[GladiatorlosSA](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GladiatorlosSA-2.0.5b.zip>)** - PVP Spell Sound Alert
 * <a id='gladius'></a>**[Gladius 3.3.6](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gladius_3.3.6.zip>)** - Arena enemy unit frames. **Warning:** issue with detection of arena members. Alternatives: [GladiusEx](#gladius-ex), [Gladius 3.3.6 (Ay fix)](#gladius-ay)
@@ -941,6 +947,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='peggle'></a>**[Peggle](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/Peggle.zip>)** - The popular game Peggle, now for World of Warcraft!
 * <a id='petbat-tea'></a>**[PetBattle Teams](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetBattleTeams-3.2.6.zip>)** - Create unlimited teams of pets and quickly switch between them in the pet journal.
 * <a id='petjournal'></a>**[PetJournal Enhanced](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetJournalEnhanced_2.9.10.zip>)** - Displays the rarity of the enemies pets in their tooltip. 
+* <a id='pet-sel'></a>**[Pet Selector](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetSelector-v5.4.0.0.zip>)** - designed to help Hunters choose the best pet from the ones they have available when in a party or raid. Pet Selector scans the current party/raid (note: you must be within inspect range of all members for this to work properly) for buffs they could potentially provide, then, using a priority table, selects one of the Hunter's pet to fill a gap in the available buffs. If there is no gap, or if the Hunter does not have a suitable pet, Pet Selector will select a random pet. It can also be used outside a party/raid to select a random pet. It can also be used to call a specific pet or Pet Selector's choice using a key binding
 * <a id='pettracker'></a>**[PetTracker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetTracker_5.4.26.zip>)** - Tracking pets in and out of combat since 2012.
 * <a id='pet-tra-car'></a>**[PetTracker Carbonite](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PetTracker_Carbonite_5.4.1.zip>)** - Requires PetTracker and Carbonite! Displays PetTracker data on Carbonite.
 * <a id='phanxbuffs'></a>**[PhanxBuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/p/PhanxBuffs-5.4.8.161.zip>)** - Basic replacement for the player buff and debuff frames.
@@ -1036,6 +1043,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='sorha-questlog'></a>**[SorhaQuestLog](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SorhaQuestLog-r106.zip>)** - allows the display of quests and achievements on the screen in a configurable way
 * <a id='spartanui'></a>**[SpartanUI](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpartanUI-3.2.1.zip>)** - User Interface combining elegant artwork with well designed features.
 * <a id='spellflash'></a>**[SpellFlash](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpellFlash-6.10.zip>)** - makes suggestions of what spell you may want to cast next by flashing on top of the spell buttons. A type of rotation or action priority helper.
+* <a id='spell-ste'></a>**[SpellStealer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpellStealer-v1.83.zip>)** - pops up a small frame with a list of stealable buffs on your current target, it will only show up when the target is an enemy and has buffs you can steal. It will also print in your main chatframe a link to the spell you stole in the format of 'You have stolen [spell] from <target>.'
 * <a id='spew'></a>**[Spew](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/spew-3.0.3.5-Release.zip>)** - Spews out lua
 * <a id='spy'></a>**[Spy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Spy-3.1.6-release.zip>)** - Detects and alerts you to the presence of nearby enemy players.
 * <a id='stratafix'></a>**[StrataFix](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/StrataFix-3.4.2.zip>)** - Fixes strata bugs in UI windows
