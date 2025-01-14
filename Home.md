@@ -408,6 +408,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [H.H.T.D. (Healers-Have-To-Die)](#healer-ve--zo72)
 * [Juked](#juked)
 * [LoseControl](#loseco-l-onmj)
+* [MrTarget](#mrtarget)
 * [PVPSound](#pvpsound)
 * [SafeQueue](#safequeue)
 * [sArena](#sarena)
@@ -868,6 +869,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='mousel-and-0tzt'></a>**[MouselookHandler](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MouselookHandler-v1.3.4.zip>)** - Allows controlling when mouselook is started and stopped.
 * <a id='movean-ng-7ktq'></a>**[MoveAnything](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MoveAnything_14.0.8.zip>)** - Move, scale, hide and adjust transparency of just about any screen element in the game.
 * <a id='mrplow'></a>**[MrPlow](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MrPlow-v10.2.11-Beta.zip>)** - a fast and simple inventory sorter. Designed generally for Onebag style setups where it treats all bags as a single one, it will sort all the items in your inventory, bank or guild bank into item groups and types.
+* <a id='mrtarget'></a>**[MrTarget](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MrTarget-v1.1.1.zip>)** - provides advanced opponent unit frames during battlegrounds. Uses Pokemon names for Russian target calling. Console commands: `/mrtarget`, `/mrt hide`, `/mrt show`
 * <a id='multishot'></a>**[Multishot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Multishot-3.1.1.zip>)** - Takes screenshots of memorable events in your World of Warcraft career.
 * <a id='myslot'></a>**[Myslot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Myslot-v5.1.1.54-2-g35f1712.zip>)** - transfers settings between accounts. Myslot can export your ActionBar Layout, Macros and Key Bindings as a transfer-friendly text, which can be copy/paste into Notepad, sent via email, etc. Any character, even a different class, can use Myslot to import those settings from the 'Exported text'.
 
