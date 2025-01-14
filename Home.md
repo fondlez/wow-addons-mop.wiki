@@ -242,6 +242,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [TinyDPS](#tinydps)
 
 ### <a name="database"></a>Database <a href="#toc" class="goToc">⇧</a>
+* [ItemLinker](#item-lin)
 * [Ludwig](#ludwig)
 
 ### <a name="data-export"></a>Data Export <a href="#toc" class="goToc">⇧</a>
@@ -852,6 +853,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='ignoremore'></a>**[IgnoreMore](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/IgnoreMore-r59.zip>)** - Ignore more than 49 people, autoshared between your alts
 * <a id='ilvlr'></a>**[iLvLr](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/iLvLr-2.1.102.zip>)** - Tool to help gearing a character
 * <a id='immature'></a>**[Immature](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/Immature-[Jx+fondlez]-v1.0.1.zip>)** - This AddOn is a work-around solution to the persistent mature chat filter bug.
+* <a id='item-lin'></a>**[ItemLinker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/ItemLinker.zip>)** - allows you to link items in chat without having an item or looking through your inventory/bank. In addition, you can get the item tooltip for any item in the game. By using the search box of this minimalistic interface you can search through all the items in the game. Shift-Click if you want to post the link into chat. Left-Click to get a pop-up of the tooltip. Commands: `/il` or `/itemlinker'
 * <a id='itemrack'></a>**[ItemRack](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/ItemRack-2.88.zip>)** -  a mod to make swapping equipment easier through popout slot menus, equip slot buttons, gear sets and automated swaps.
 * <a id='itemle-isp-vapm'></a>**[ItemLevelDisplay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/ItemLevelDisplay-1.3.2.zip>)** - Useful automation routines
 
