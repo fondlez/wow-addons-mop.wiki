@@ -296,6 +296,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [EPGP Lootmaster](#epgp-loot)
 * [GrindLoot](#grindloot)
 * [HotLoot](#hotloot)
+* [Ouro Loot](#ouro-loot)
 * [Raid Roll](#raidroll)
 * **[RCLootCouncil](#rclootcouncil)**
 * [XLoot](#xloot)
@@ -918,6 +919,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='one-cli-enc'></a>**[One Click Enchant](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/OneClickEnchantScroll_5.4.1.0.zip>)** - provides a button in your tradeskill window to create enchantment scrolls with a single click. The button also displays the number of enchanting vellums in your inventory and shows the tooltip of the scroll that will be created. You may also link the scroll item by shift-clicking the button.
 * <a id='opie'></a>**[OPie](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/OPie-Mango1-2013-12-14.zip>)** - Group abilities into rings that appear when you hold down a binding.
 * <a id='ora3'></a>**[oRA3](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oRA3-r751-release.zip>)** - Raid and Party Assist
+* <a id='ouro-loot'></a>**[Ouro Loot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Ouro_Loot-2.20.3.zip>)** - tracks loot during a raid and then produces output formatted for pasting on a guild forum or similar place. Loot is optionally categorized by boss if you have Deadly Boss Mods installed. Loot can be annotated with notes (getting disenchanted, awarded for offspec, going to a guild vault, etcetera) and the forum output will be marked up appropriately. A longer-term history of loot is kept also. This addon specifically has nothing to do with the actual awarding of loot, only the tracking of it. So if your raids already have an addon to help with that (loot council, GDKP, whatever), you can continue using it without interference. Some stats on the raid roster are kept for attendance tracking, although this is not the main goal.
 * <a id='ouf'></a>**[oUF](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oUF-1.6.8.zip>)** - Unit frame framework. Does nothing by itself.
 * <a id='ouf-lan-vrre'></a>**[oUF_Lanerra](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oUF_Lanerra-1.5.4.zip>)** - oUF layout by Lanerra
 * <a id='ouf-p3lim'></a>**[oUF_P3lim](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oUF_P3lim-50400.20-Release.zip>)** - Minimalistic layout
