@@ -258,6 +258,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 
 ### <a name="gear"></a>Gear <a href="#toc" class="goToc">⇧</a>
 * [AskMrRobot](#askmrrobot)
+* [Examiner](#examiner)
 * [Fizzle](#fizzle)
 * [iLvLr](#ilvlr)
 * [!InspectFix](#inspectfix)
@@ -755,6 +756,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='epicmu-lay-u5xf'></a>**[EpicMusicPlayer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EpicMusicPlayer-r66-plus-PlaylistManager.zip>)** - Mp3Player
 * <a id='errorf-r-sbqn'></a>**[ErrorFilter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ErrorFilter-v2.10.zip>)** - Filters the errors dislayed in the UIErrorsFrame.
 * <a id='errorm-er-wqgp'></a>**[ErrorMonster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ErrorMonster-r96-release.zip>)** - Redirecter for errors, system messages and information messages.
+* <a id='examiner'></a>**[Examiner](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/Examiner14.05.24.zip>)** - check other players gear, talents, achievements, honor and arena team details. When you inspect someone, it will show a stat summery of all their equipped gear combined. Please note that these values are from gear alone, and will not include bonuses from buffs, talents or normal base stats.
 * <a id='ext-ven-ui'></a>**[Extended Vendor UI](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExtVendor_1-5-4.zip>)** - Extends the merchant interface for easier browsing.
 * <a id='exrt'></a>**[ExRT](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExRT2567.zip>)** - Exorsus Raid Tools
 * <a id='extrabar'></a>**[ExtraBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExtraBar_v0.7.16.zip>)** - Adds an extra moveable bar of buttons to the interface without changing the existing bars
