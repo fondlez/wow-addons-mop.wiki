@@ -56,6 +56,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [AuctionLite](#auctionlite)
 * [AuctionMaster](#auc-mas)
 * **[Auctionator](#auctio-r-ho75)**
+* [Market Watcher](#market-wat)
 * **[TradeSkillMaster](#trades-mas-ke78)**
 
 ### <a name="audio-and-video"></a>Audio and Video <a href="#toc" class="goToc">⇧</a>
@@ -887,6 +888,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='magicrunes'></a>**[Magic Runes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MagicRunes-r96.zip>)** - Deathknight Rune Display.
 * <a id='magic-tar'></a>**[Magic Targets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MagicTargets-r117.zip>)** - simple set of frames that shows the current targets of the members raid or party. It's meant primarily for use in raiding to keep track of all the mobs currently engaged in combat. Note: The bars are not clickable. Due to the secure templates added in WoW 2.0, this is no longer possible. PvP specific addons get around this limitation by making macros that target players by name. Since NPC names are not unique, this is not a viable solution for Magic Targets.
 * <a id='mailminder'></a>**[MailMinder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MailMinder-5.2.0-1.0-1-ge953615.zip>)** - Records mail when visiting the mailbox to make keeping track of mail and expiration dates easy.
+* <a id='market-wat'></a>**[Market Watcher](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MarketWatcher2.18.zip>)** - scans individual items or collection of items instead of the entire auction house at once. It also (optionally) records many snapshots of the auction house for user specified items. This allows charting of historical price data and more
 * <a id='mapcoords'></a>**[MapCoords](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MapCoords_0.17.zip>)** - shows the cursor & player coordinates on the worldmap, below you and your party members portrait, it can also show coords below your minimap (all optional).
 * <a id='mapofscars'></a>**[MapOfScars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MapOfScars-1.2.zip>)** - SkyCompass
 * <a id='mapster'></a>**[Mapster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Mapster_5.4.8.zip>)** - Simple Map Mod
