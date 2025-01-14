@@ -134,6 +134,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 ### <a name="chat-and-communications"></a>Chat and Communications <a href="#toc" class="goToc">⇧</a>
 * [Angry Assignments](#angry-assignments)
 * [BasicChatMods](#basicc-ods-989a)
+* [BlockChinese](#block-chi)
 * [Chatter](#chatter)
 * [Elephant](#elephant)
 * [GlobalIgnoreList](#global-rel-c1q1)
@@ -665,6 +666,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='bit-spe-war'></a>**[Bitten's SpellFlash: Warrior](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Warrior-50400.2.3.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash 1) a maximum dps rotation, or 2) a maximum survivability tanking rotation.
 * <a id='blizz-bug-suc'></a>**[BlizzBugsSuck](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/_BlizzBugsSuck-5.4.2.0.zip>)** - After every patch there are often a variety of bugs that crop up in the WoW UI. Many of them go largely unnoticed by users. AddOn authors have often made small addons to fix these problems. This addon intends to create a single installation for users that include whatever fixes the community can come up with for UI problems. As new issues and workarounds are discovered they will be added. As old issues get fixed they will be removed. Users benefit by having a single addon they can just keep updated to get the fixes. Blizzard benefits by having a single addon to look for our workarounds to their problems and hopefully things get fixed sooner.
 * <a id='blizzmove'></a>**[BlizzMove](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BlizzMove-v1.3.2.zip>)** - Move those blizzard windows
+* <a id='block-chi'></a>**[BlockChinese](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BlockChinese-v0.8.zip>)** - Filters any Chinese, Korean and Japanese characters from chat
 * <a id='bloodh-2-2e0h'></a>**[Bloodhound2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/bloodhound2-r21.zip>)** -  If you have Find Herbs or Find Ore switched on, this add-on displays a red arrow on the minimap. Follow it and it will lead you to herb/ore nodes. Potential node locations show as red gems on the minimap. They're transparent so that you can see actual nodes.
 * <a id='bonus-rol-pre'></a>**[BonusRollPreview](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BonusRollPreview-50400.20-Release-.zip>)** - allows you to see at a glance what the possible yields from a bonus roll would be. When the bonus roll window shows up, press the arrow button to show a quick preview of items. You can also change your spec priority right from the window, see the button in the top left corner.
 * <a id='bosses-kil'></a>**[BossesKilled](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/bosseskilled-v1.3.3.zip>)** - Creates a row of buttons showing you how many bosses you've cleared in each LFR wing, and the buttons light up if you're currently queueing for the corresponding raid.
