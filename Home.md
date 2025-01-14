@@ -174,6 +174,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * **[GTFO](#gtfo)**
 * [IceHUD](#icehud)
 * [KethoCombatLog](#ketho-com-log)
+* [KickAlert](#kick-alert)
 * [Killshot](#killshot)
 * [LittleBuddha](#littlebuddha)
 * [Magic Targets](#magic-tar)
@@ -845,6 +846,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 
 * <a id='kgpanels'></a>**[kgPanels](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/kgPanels-1.17.zip>)** - Create panels for customizing your UI, sucessor to eePanels
 * <a id='ketho-com-log'></a>**[KethoCombatLog](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/Ketho_CombatLog-v1.19.zip>)** - Shows Taunts, Interrupts, Dispels, Crowd Control, Deaths. Supports Combat Text output through Blizzard FCT / SCT / MSBT. Custom message formatting.
+* <a id='kick-alert'></a>**[KickAlert](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/KickAlertV305.zip>)** - doesn't spam everyone else with whether or not you interrupted, but keeps track of when it is your turn. Type `/kickalert` or `/kal` for options
 * <a id='kht'></a>**[Kharthus's Hunter Timers](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/KharthussHunterTimers-3.6.10.zip>)** - Hunter ability timers.
 * <a id='kibsit-vel-dsbw'></a>**[KibsItemLevel](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/KibsItemLevel_5.4.8.zip>)** - enhances Character and Inspection panes by adding item level next to each item, gems, relics, and enchants, or placeholders if missing, average item level.
 * <a id='killshot'></a>**[Killshot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/Killshot-v6.00.zip>)** - Killingblow notification for Raid, Party, Guild, BG and Arena.
