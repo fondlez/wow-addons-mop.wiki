@@ -470,6 +470,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Reforgerade](#reforgerade)
 
 ### <a name="tooltip"></a>Tooltip <a href="#toc" class="goToc">⇧</a>
+* [Have We Met?](#have-we-met)
 * [TinyTip](#tinytip)
 * [TinyTip Options](#tinytipoptions)
 * [TipTac](#tiptac)
@@ -810,6 +811,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='halopro'></a>**[HaloPro](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HaloPro_-_v2.6.0.zip>)** - Range indicator to ensure you are maxing the potential of Halo, like a Pro!
 * <a id='handynotes'></a>**[HandyNotes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HandyNotes-1.2.1.zip>)** - Handy notes for your maps
 * <a id='haveidonethat'></a>**[HaveIDoneThat](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HaveIDoneThat-v4.zip>)** - ...have I done that (probably achievement-related) thing?
+* <a id='have-we-met'></a>**[Have We Met?](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HaveWeMet_0_85.zip>)** - Have you ever thought, I've played with this player before... maybe it was on an alt or maybe it was months ago. Do you want to know who you have grouped with? Yes, then this add-on is for you. Fully integrated into the unit tool tip (i.e. show up when you point at another player)
 * <a id='healbot'></a>**[HealBot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HealBot_5.4.8.4.ALL.zip>)** - Adds a panel with skinable bars for healing, decursive, buffing, ressing, range checking and aggro tracking
 * <a id='healer-ve--zo72'></a>**[H.H.T.D. (Healers-Have-To-Die)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Healers-Have-To-Die-2.3-NamePlateHooker-fix.zip>)** - Spot those bloody healers instantly and help them accomplish their destiny! (PVP and PVE)
 * <a id='healium'></a>**[Healium](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Healium-v_2.1.13.zip>)** - A healing user-interface addon that provides up to 15 customizable buttons next to each party or raid members name. Based on FB Healbox.
