@@ -205,6 +205,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * [Auto Safari Hat (ASH)](#auto-saf-hat)
 * [Battle Pet BreedID](#bat-pet-bre)
 * [BattlePetCount](#bat-pet-cou)
+* [Battle Pet Daily Tamer](#bat-pet-dai-tam)
 * [CollectMe](#collectme)
 * [Collectinator](#collectinator)
 * [DailyTamerCheck](#daily-tam-che)
@@ -651,6 +652,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold)**.
 * <a id='basic-min-map'></a>**[BasicMinimap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BasicMinimap-v2.14.zip>)** - a basic solution to a clean, square minimap.
 * <a id='bat-pet-bre'></a>**[Battle Pet BreedID](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlePetBreedID_v1.1.1b.zip>)** - Battle Pet BreedID displays the BreedID of pets in your journal, in battle, in chat links, and in AH tooltips.
 * <a id='bat-pet-cou'></a>**[BattlePetCount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlePetCount-1.7.4.zip>)** - Indicate how many and what quality battle pets you have. 
+* <a id='bat-pet-dai-tam'></a>**[Battle Pet Daily Tamer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Battle_Pet_Daily_Tamer_1_4_2_MoP.zip>)** - puts a familiar paw on the world map to mark where daily pet tamers are that you have not completed for the day.
 * <a id='bat-tar'></a>**[BattlegroundTargets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BattlegroundTargets-r218.zip>)** - Shows all battleground enemies. A simple 'Enemy Unit Frame' for battlegrounds.
 * <a id='baud-man'></a>**[Baud Manifest](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BaudManifest-1.8.6.zip>)** - browse your inventory as a list, instead of the standard bag layout. Categories can be created to organize the list, allowing you to place items as well as other categories within them. You can also view manifests of other characters
 * <a id='bazooka'></a>**[Bazooka](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bazooka-r261.zip>)** - Data Broker Display similar to FuBar
