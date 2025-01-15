@@ -151,6 +151,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [BlockChinese](#block-chi)
 * [Chatter](#chatter)
 * [Elephant](#elephant)
+* [Friend List Colors](#friend-lis-col)
 * [GlobalIgnoreList](#global-rel-c1q1)
 * [HoloFriends(continued)](#holofriends)
 * [IgnoreMore](#ignoremore)
@@ -838,6 +839,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='flototembar'></a>**[FloTotemBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FloTotemBar-5.4.32.zip>)** - Add some bars for casting of totems/traps, with timers showing the remaining life time of the objects.
 * <a id='focus-int-sou'></a>**[FocusInterruptSounds](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FocusInterruptSounds-r87.zip>)** - makes a sound when your current target (or focus**) starts casting.  To configure settings type `/fis` (or go to Interface Options). Also has basic functionality to announce successful interrupts. Use with `[@focus]` macros for interrupts (Counterspell, Spell Lock, Wind Shear, ...
 * <a id='fortexorcist'></a>**[ForteXorcist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/ForteXorcist-v1.980.8.zip>)** - provides you with a lot of useful tools to make playing your character easier and more fun.
+* <a id='friend-lis-col'></a>**[Friend List Colors](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FriendsListColors.zip>)** - This addon does more than just coloring your friends by class. You can specify what kind of information is shown and how the text is colored. You may even use the note field to specify their alias and show that in the friend list - the possibilities are endless!
 * <a id='friendsshare'></a>**[FriendsShare Resurrection](https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FriendsShare-25.zip)** - an addOn that lets you keep the same friends list across characters, on a per server basis.
 
 ### <a name="g"></a>G <a href="#toc" class="goToc">⇧</a>
