@@ -137,10 +137,10 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Raven](#raven)
 * [SmartBuff](#smartbuff)
 * [TellMeWhen](#tellmewhen)
-* [WeakAuras (Maczuga backport)](#weakau-mac) - **Try This Version!**
+* [WeakAuras (Maczuga backport)](#weakau-mac)
     * contains a progress texture animation bug. If you need these textures, see Alternatives.
     * Alternatives: [WeakAuras (Maczuga backport + Inuk fix)](#weakau-inu)
-* [WeakAuras (Maczuga backport + Inuk fix)](#weakau-inu)
+* [WeakAuras (Maczuga backport + Inuk fix)](#weakau-inu) - **Try This Version!**
 * **[WeakAuras 2.0.8](#weakauras)**
 * [ZOMGBuffs](#zomgbuffs)
 
