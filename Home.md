@@ -145,6 +145,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [ZOMGBuffs](#zomgbuffs)
 
 ### <a name="chat-and-communications"></a>Chat and Communications <a href="#toc" class="goToc">⇧</a>
+* [AddEmote](#addemote)
 * [Angry Assignments](#angry-assignments)
 * [AutoFlood](#autoflood)
 * [BasicChatMods](#basicc-ods-989a)
@@ -160,6 +161,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [MatureLanguageFilterOFF](#mature-uag-is0v)
 * [npc-silencer](#npc-sil-n88g)
 * [Paste](#paste)
+* [Pet Emote](#pet-emote)
 * [PhanxChat](#phanxchat)
 * **[Prat-3.0](#prat-3-0)**
 * [TradeForwarder](#trade-for)
@@ -500,11 +502,9 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [XToLevel](#xtolevel)
 
 ### <a name="roleplay-rp"></a>Roleplay (RP) <a href="#toc" class="goToc">⇧</a>
-* [AddEmote](#addemote)
 * [Gryphonheart Items](#ghi)
 * [Misspelled](#misspelled)
 * [MyRolePlay](#myroleplay)
-* [Pet Emote](#pet-emote)
 * [TotalRP](#totalrp)
 
 ### <a name="talents-and-reforging"></a>Talents and Reforging <a href="#toc" class="goToc">⇧</a>
