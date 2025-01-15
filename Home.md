@@ -514,6 +514,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [TransmogSets](#transmog-sets)
 
 ### <a name="unit-frames"></a>Unit Frames <a href="#toc" class="goToc">⇧</a>
+* [Adapt: Almost-Default Animated Portraits](#adapt)
 * [CompactRaid](#compac-d-pt0i)
 * [Easy Frames](#easy-frames)
 * **[ElvUI](#elvui)** ${\textsf{\color{green}[external link]}}$ - whole user interface
@@ -636,6 +637,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='ackis'></a>**[Ackis Recipe List](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AckisRecipeList-3.0.5.zip)** - scan your trade skills and provide information on how to obtain recipes.
 * <a id='ackis-mod'></a>**[Ackis Recipe List Modules](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AckisRecipeList-Modules-5.4.8.zip>)** - Requires Ackis Recipe List! Includes modules: Alchemy, Blacksmithing, Cooking, Enchanting, Engineering, First Aid, Inscription, Jewelcrafting, Leatherworking, Smelting/Mining, Tailoring
 * <a id='abs'></a>**[Action Bar Saver](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ActionBarSaver-v2.3.2.zip)** - allows you to setup different profiles for your action bars. Mainly this is for hybrid classes that want to be able to respec without spending 10-20 minutes setting their action bars up. All you do is type `/abs save <name>` and it'll save the location of all your spells, macros and items.
+* <a id='adapt'></a>**[Adapt: Almost-Default Animated Portraits](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Adapt_2_0_11.zip>)** - animates the unit frames of (nearly) any UI. When the UI goes to draw a static portrait, this addon instead draws an animated model to the dimensions of the intended portrait.
 * <a id='addon-control-panel'></a>**[Addon Control Panel](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ACP-3.4.9.zip)** - ACP allows you to manage your addons in-game.
 * <a id='addon-usage'></a>**[Addon Usage](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AddonUsage_2_0_2.zip>)** - an addon to compare the memory and CPU usage of your addons.
 * <a id='adibags'></a>**[AdiBags](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AdiBags-v1.6.16-1-g0670368.zip)** - Adirelle's bag addon.
