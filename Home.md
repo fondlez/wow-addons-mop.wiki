@@ -165,6 +165,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Acheron](#acheron)
 * [ArcHUD3](#archud)
 * [Announce Interrupts](#annou-int)
+* [AzCastBar](#azcastbar)
 * [BadPet](#badpet)
 * [clcInfo](#clcinfo)
 * [Combo Points Redux](#com-poi-red)
@@ -685,6 +686,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='autorole'></a>**[AutoRole](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoRole-5.4.1.zip>)** - sets your role based on your current specialization automatically any time you join a group or raid and updates it any time you change specializations.
 * <a id='auto-saf-hat'></a>**[Auto Safari Hat](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoSafariHat_v1.3.1.zip>)** - alerts you if your Safari Hat isn't active when fighting wild pets and activates it when battling Pet Tamers. Additionally, it automatically accepts quests, starts battles, completes quests, and switches pet teams when you right-click on a Pet Tamer.
 * <a id='autovendor'></a>**[AutoVendor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AutoVendor-v0.23.zip>)** - Automatically sells useless stuff and repairs your gear
+* <a id='azcastbar'></a>**[AzCastBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AzCastbar15.02.16.zip>)** - A highly customizable and lightweight casting bar replacement addon, with support for saved profiles and plugins. The slash command for AzCastBar is `/acb`. Using it will open the the option dialog. You can clear all plugin settings and reset them to their defaults by using the slash command `/acb wipeconfig`. This does not affect the saved profiles.
 
 ### <a name="b"></a>B <a href="#toc" class="goToc">⇧</a>
 
