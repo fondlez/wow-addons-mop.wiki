@@ -380,6 +380,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * **[MoveAnything](#movean-ng-7ktq)**
 * [Notes](#notes)
 * [StrataFix](#stratafix)
+* [TinyPad](#tinypad)
 
 ### <a name="nameplates"></a>Nameplates <a href="#toc" class="goToc">⇧</a>
 * [Aloft](#aloft)
@@ -1102,6 +1103,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='tidypl-thr-o1st'></a>**[TidyPlates_ThreatPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_ThreatPlates_v6.008.zip>)** - Requires Tidy Plates! Revolutionary threat reactive nameplates by Suicidal Katt.
 * <a id='taxitimer'></a>**[TaxiTimer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TaxiTimer-1.0.2_release.zip>)** - adds flight time to the taxi map
 * <a id='tinydps'></a>**[TinyDPS](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TinyDPS-5.4.0.1.zip>)** - a lightweight damage and healing meter.
+* <a id='tinypad'></a>**[TinyPad](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TinyPad_2_0_1_MoP.zip>)** - a simple but powerful page-based, notepad addon that's easy to use. To summon: `/pad` or `/tinypad`, bind a key, or turn on a minimap button in the settings panel.
 * <a id='tinytip'></a>**[TinyTip](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TinyTip-r274.zip>)** - changes the look of your GameTooltip
 * <a id='tinytipoptions'></a>**[TinyTip Options](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TinyTipOptions-r50005.1.zip>)** - options for TinyTip
 * <a id='tiptac'></a>**[TipTac](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TipTac14.05.24.zip>)** - Highly Customizable Tooltip Enhancement Addon
