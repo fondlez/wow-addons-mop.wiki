@@ -423,6 +423,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 ### <a name="pvp"></a>PvP <a href="#toc" class="goToc">⇧</a>
 * [Ability Team Tracker (ATT)](#ATT) ${\textsf{\color{green}[external link]}}$
 * [Afflicted](#afflicted)
+* [ArenaSpy](#arena-spy)
 * [BattlegroundTargets](#bat-tar)
 * [BG Spy](#bgspy)
 * **[BigDebuffs (ManneN1 backport)](#big-man)**
@@ -647,6 +648,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='archud'></a>**[ArcHUD3](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ArcHUD3-v2.4.zip>)** - displays smooth arcs around your character in the middle of the screen to inform you about the health and power (mana, rage, ...) of you, your pet, and your target. In addition, it shows casts, combo points, holy power, soul shards, and a couple of other things. It discretely fades when you are out of combat and at full health/power.
 * <a id='archae-hel'></a>**[Archaeology Helper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Arh-1.3.0.zip>)** - accelerates your surveying by providing triangulation on a Heads-Up Display (HUD)
 * <a id='archy'></a>**[Archy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Archy-1.8.44.zip>)** - Archaeology Assistant.
+* <a id='arena-spy'></a>**[ArenaSpy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ArenaSpy-v3.0.zip>)** - will automatically detect your arena opponents during warmup if they are from the same server and faction. To manually add a player to this check list type: `/as add <name>`.  It is recommended that you have at least 10 friend slots available to efficiently detect players from your list.
 * <a id='ark'></a>**[ArkInventory](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ArkInventory-3.03.36.zip)** - bag addon showing items from all characters.
 * <a id='ark-aut-loo-bop'></a>**[ArkAutoLootBoP](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ArkAutoLootBoP-1.11.zip>)** - Allows you to loot BoP items without prompting when not in a group or raid.
 * <a id='armory'></a>**[Armory](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Armory-v11.2.1.zip)** - Provides an overview of equipment, stats, inventory, professions, quests, spells and more for all your characters
