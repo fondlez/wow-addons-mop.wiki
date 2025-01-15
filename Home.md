@@ -519,6 +519,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * **[ElvUI](#elvui)** ${\textsf{\color{green}[external link]}}$ - whole user interface
 * [GhettoFrames](#ghettoframes)
 * [Lorti UI](#lorti-ui)
+* [Mouseover Out of Range Pointer](#mouseo-out-of-ran-poi)
 * [nUI](#nui) - whole user interface
 * [oUF](#ouf)
 * [oUF_Lanerra](#ouf-lan-vrre)
@@ -943,6 +944,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='molinari'></a>**[Molinari](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Molinari-50400.30-Release.zip>)** - One-click Milling, Prospecting, Disenchanting and Lockpicking!
 * <a id='monktimers'></a>**[Monk Timers](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MonkTimers-1.25.zip>)** - Shows Cooldowns and Buffs for all Monk Specializations.
 * <a id='mousel-and-0tzt'></a>**[MouselookHandler](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MouselookHandler-v1.3.4.zip>)** - Allows controlling when mouselook is started and stopped.
+* <a id='mouseo-out-of-ran-poi'></a>**[Mouseover_Out_of_Range_Pointer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Mouseover_Out_of_Range_Pointer_1_0_3.zip>)** - When your grouped mouseover unit is out of range of spells, this addon displays an arrow beside your cursor pointing in their direction. There's an option in the Interface Options Panel to also show the arrow for units within the range of spells. The arrows are color coded. This will work with any raid frames, including the default raid frames.
 * <a id='movean-ng-7ktq'></a>**[MoveAnything](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MoveAnything_14.0.8.zip>)** - Move, scale, hide and adjust transparency of just about any screen element in the game.
 * <a id='mrplow'></a>**[MrPlow](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MrPlow-v10.2.11-Beta.zip>)** - a fast and simple inventory sorter. Designed generally for Onebag style setups where it treats all bags as a single one, it will sort all the items in your inventory, bank or guild bank into item groups and types.
 * <a id='mrtarget'></a>**[MrTarget](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MrTarget-v1.1.1.zip>)** - provides advanced opponent unit frames during battlegrounds. Uses Pokemon names for Russian target calling. Console commands: `/mrtarget`, `/mrt hide`, `/mrt show`
