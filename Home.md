@@ -164,6 +164,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Pet Emote](#pet-emote)
 * [PhanxChat](#phanxchat)
 * **[Prat-3.0](#prat-3-0)**
+* [Tongues](#tongues)
 * [TradeForwarder](#trade-for)
 * **[WIM (WoW Instant Messenger)](#wim)**
 
@@ -1153,6 +1154,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='titanfull'></a>**[Titan (full)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TitanPanel-5.2.3.50400-MOP-full.zip>)** - (All plugins!) Adds a display bar on the top and/or bottom of the screen. Allows users to show and control information/launcher plugins.
 * <a id='titan'></a>**[Titan](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TitanPanel-5.2.3.50400.zip>)** - Adds a display bar on the top and/or bottom of the screen. Allows users to show and control information/launcher plugins.
 * <a id='tomtom'></a>**[TomTom](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TomTom-v50400-1.0.0.zip>)** - Acts as your portable navigation assistant
+* <a id='tongues'></a>**[Tongues](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/Tongues156a.zip>)** - allows languages, dialects, affects on outgoing chat messages.
 * <a id='topfit'></a>**[TopFit](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TopFit-5.3v1.zip>)** - Gear Optimization made easy
 * <a id='totalrp'></a>**[TotalRP](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/totalRP3_build_5.zip>)** - aims to be the best way to customize, describe and drive your role-play interactions
 * <a id='totemt-s-y9qi'></a>**[TotemTimers](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TotemTimers-11.0.18.zip>)** - Show timers for totems and shaman spells (duration, cooldown).
