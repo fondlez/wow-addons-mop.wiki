@@ -282,7 +282,6 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [WowLua](#wow-lua)
 
 ### <a name="gear"></a>Gear <a href="#toc" class="goToc">⇧</a>
-* [AskMrRobot](#askmrrobot)
 * [Examiner](#examiner)
 * [Fizzle](#fizzle)
 * [iLvLr](#ilvlr)
@@ -666,7 +665,6 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='ark'></a>**[ArkInventory](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ArkInventory-3.03.36.zip)** - bag addon showing items from all characters.
 * <a id='ark-aut-loo-bop'></a>**[ArkAutoLootBoP](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ArkAutoLootBoP-1.11.zip>)** - Allows you to loot BoP items without prompting when not in a group or raid.
 * <a id='armory'></a>**[Armory](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Armory-v11.2.1.zip)** - Provides an overview of equipment, stats, inventory, professions, quests, spells and more for all your characters
-* <a id='askmrrobot'></a>**[AskMrRobot](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AskMrRobot-v1.2.16.0.zip)** - Exports/Imports data to/from askmrrobot.com.
 * <a id='atlas'></a>**[Atlas](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_v1.26.02.zip>)** - Instance Map Browser
 * <a id='atlasbattlegrounds'></a>**[Atlas Battlegrounds](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_Battlegrounds_v1.26.00.zip)** - battleground maps.
 * <a id='atlasbc'></a>**[Atlas Burning Crusade](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_BurningCrusade_v1.26.00.zip)** - Burning Crusade dungeon maps.
