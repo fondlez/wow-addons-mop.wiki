@@ -13,6 +13,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Achievements Reminder](#ach-rem)
 * [HaveIDoneThat](#haveidonethat)
 * [Overachiever](#overac-er-mesh)
+* [Reputation Bars](#reputa-bar)
 * [Tabard Addict](#tab-add)
 
 ### <a name="action-bars"></a>Action Bars <a href="#toc" class="goToc">⇧</a>
@@ -1037,6 +1038,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='reforg-e-0rlj'></a>**[ReforgeLite](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/ReforgeLite-v1.38.zip>)** - Calculates optimal reforging for given weights/caps.
 * <a id='reforgerade'></a>**[Reforgerade](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Reforgerade-r52.zip>)** - Reforges your gear to the results returned by reforging calculators.
 * <a id='rematch'></a>**[Rematch](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Rematch_3_0_14_MoP.zip>)** - An addon for managing battle pet teams and pets.
+* <a id='reputa-bar'></a>**[Reputation Bars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/ReputationBars-1.3.1.zip>)** - a modular addon that lets you watch one or more faction standings, i.e. the amount of reputation you have with them. It can be used to track specific factions or automatically track the ones you gain rep with. It is especially useful for those with custom UIs that no longer have the default Blizzard rep bar available.
 * <a id='resour-on-top'></a>**[ResourcesOnTop](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/ResourcesOnTop.zip>)** - Moves the class resources to the top of the PlayerFrame, with a vertical inversion of the textures so they fit perfectly.
 * <a id='clcret'></a>**[Retribution FCFS helper (clcret)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CLCRet-v.1.5.40.002.zip>)** - Retribution paladin "rotation" helper.
 * <a id='rightclick'></a>**[RightClick](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RightClick-1.0.0-fondlez.zip>)** - Disables right click to attack enemy units
