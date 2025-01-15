@@ -203,6 +203,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Parrot](#parrot)
 * [Ovale](#ovale)
 * [Quartz](#quartz)
+* [QuickMark](#quickmark)
 * [RangeDisplay](#ranged-ay-gd2z)
 * [RightClick](#rightclick)
 * [RightClickModifier](#rightc-mod-4prh)
@@ -1031,6 +1032,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='quest-ite-bar'></a>**[QuestItemBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestItemBar-0.8.5.4.zip>)** - Automatically shows a bar with buttons for the quest items you possess. It looks similar to a standard action bar.
 * <a id='questplates'></a>**[QuestPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestPlates.zip>)** - Shows your current quest progress directly on unit nameplates, with the number of mobs you have left to kill or items to collect.
 * <a id='questreward'></a>**[Quest Reward](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestReward_v1.3.4a.zip>)** - automatically select the best quest reward, based on vendor value. You can still look the other items over, in case one of them is an upgrade, so no need to worry about it giving you the wrong item!
+* <a id='quickmark'></a>**[QuickMark](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuickMark.zip>)** - allows you to set the raid target icon of units quickly rather than having to go through the right-click menu or create keybindings. Command: `/qm`
 * <a id='quickquest'></a>**[QuickQuest](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuickQuest-50400.14-Release.zip>)** - Quest automization wizardry
 
 ### <a name="r"></a>R <a href="#toc" class="goToc">⇧</a>
