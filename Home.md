@@ -151,6 +151,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [HoloFriends(continued)](#holofriends)
 * [IgnoreMore](#ignoremore)
 * [Immature](#immature)
+* [LFG Shout/Trade Shout](#lfgshout)
 * [MatureLanguageFilterOFF](#mature-uag-is0v)
 * [npc-silencer](#npc-sil-n88g)
 * [Paste](#paste)
@@ -900,6 +901,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='larger-oic-nds9'></a>**[LargerMacroIconSelection](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LargerMacroIconSelection-v1.0.2.zip>)** - Shows you a much bigger macro icon selection frame instead of the standard 5x4 one
 * <a id='last-sec'></a>**[Last Second Diminishing Returns Display](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LastSecond.zip>)** - show all relevant diminishing return timers on yourself, your party members, all arena opponents, your current target, and your focus. THIS ADDON WORKS OUTSIDE OF THE ARENA. Each display is individually movable, allowing maximum customization of your UI. You can also change the size of these displays. Each separate DR category is configurable, allowing you to customize the addon to only show certain spell groups. For example, if you were a rogue you would be able to turn off the "fear" DR category to avoid unnecessary clutter and information. You may also turn on and off all displays so that you see the ones you are interested in. For example, you can turn off the DR timer display on yourself and your party, and still see the DR timer displays on all 5 arena opponents if you wish.
 * <a id='leatri-plu-5rdh'></a>**[Leatrix_Plus](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LeatrixPlus_5.4.8.zip>)** - quality of life improvements to enhance the default user interface
+* <a id='lfgshout'></a>**[LFG Shout/Trade Shout](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LFGShout_2_00.zip>)** -  filters all general chat channels looking for typical LFG and trade chat text (LFG, LFM, LF2M, ICC, WTB etc). It uses and advance scoring system to rate chat messages and work out if they are suitable. Once it detects a chat advert it will log the request and shout it out to you in the middle of the screen (with a sound). The last 40 players to post an advert can be accessed via the DataBroker Menu
 * <a id='lfradvanced'></a>**[LFR Advanced](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LFRAdvanced-r20141009234536.zip>)** - Adds intormation tooltips into LFR browser
 * <a id='lib-shared-med'></a>**[LibSharedMedia-3.0](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LibSharedMedia-3.0-r87.zip>)** - library for shared handling of media data (fonts, sounds, textures, ...) between addons. Usually not required except by addon authors.
 * <a id='lightheaded'></a>**[LightHeaded](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LightHeaded-364.zip>)** - Allows you to view WoWHead comments for quests in-game
