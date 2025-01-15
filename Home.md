@@ -366,6 +366,8 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Coordinates](#coordinates)
 * [Accurate coordinates (DCoords)](#dcoords)
 * **[HandyNotes](#handynotes)**
+* [InFlight Taxi Timer (fondlez fix)](#inflight-fondlez)
+    * Fixed: flight timer now ends when a flight lands.
 * [MapCoords](#mapcoords)
 * [MapOfScars](#mapofscars)
 * **[Mapster](#mapster)**
@@ -905,6 +907,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='ilvlr'></a>**[iLvLr](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/iLvLr-2.1.102.zip>)** - Tool to help gearing a character
 * <a id='improv-sta-fra'></a>**[Improved Stable Frame](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/ImprovedStableFrame-3.1.zip>)** - puts all of your pets on a single page instead of the default layout of having tons of separate pages.
 * <a id='immature'></a>**[Immature](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/Immature-[Jx+fondlez]-v1.0.1.zip>)** - This AddOn is a work-around solution to the persistent mature chat filter bug.
+* <a id='inflight-fondlez'></a>**[Inflight Taxi Timer (fondlez fix)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/InFlight-Taxi-Timer-1.0.0-%5Bfondlez%5D.zip>)** - InFlight is a simple taxi flight timer mod that lets you know how long it will take to get to your destination. Other mods may provide a similar feature, however, InFlight is a lightweight alternative that, in most cases, is leaner, faster and uses a lot less memory (which is the main motivation behind InFlight). Fixed: flight timer now ends when a flight lands.
 * <a id='item-lin'></a>**[ItemLinker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/ItemLinker.zip>)** - allows you to link items in chat without having an item or looking through your inventory/bank. In addition, you can get the item tooltip for any item in the game. By using the search box of this minimalistic interface you can search through all the items in the game. Shift-Click if you want to post the link into chat. Left-Click to get a pop-up of the tooltip. Commands: `/il` or `/itemlinker'
 * <a id='itemrack'></a>**[ItemRack](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/ItemRack-2.88.zip>)** -  a mod to make swapping equipment easier through popout slot menus, equip slot buttons, gear sets and automated swaps.
 * <a id='itemle-isp-vapm'></a>**[ItemLevelDisplay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/ItemLevelDisplay-1.3.2.zip>)** - Useful automation routines
