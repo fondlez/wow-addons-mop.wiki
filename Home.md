@@ -83,6 +83,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [DropTheCheapestThing](#dropth-ape-u7xu)
 * [engbags](#engbags)
 * [Extended Vendor UI](#ext-ven-ui)
+* [Farmed](#farmed)
 * [FarmIt](#farmit)
 * [Genie](#genie)
 * [GnomishVendorShrinker](#gnomis-dor-cpk2)
@@ -829,6 +830,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 ### <a name="f"></a>F <a href="#toc" class="goToc">⇧</a>
 
 * <a id='factio-r-74y4'></a>**[Factionizer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/Factionizer_5.04.00.7.2_14.5.6.zip>)** - Tells you what you can do to improve your factions
+* <a id='farmed'></a>**[Farmed](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/Farmed0541.zip>)** - Requires [Ace3](#ace3)! Lists the items that are typically farmed and automatically provides a categorised count of those items in you bags. Command: `/farmed`
 * <a id='farmhud'></a>**[FarmHud](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FarmHud-5.0-Release1.zip>)** - Turns your minimap into a hud for gathering resources!
 * <a id='farmit'></a>**[FarmIt](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FarmIt2_v2-29.zip>)** - Actively monitor how much you have of any currency or item (including what's in your bank) with custom farming objectives. Receive notifications as you progress, and hear the familiar "quest completed" sound when you reach your goal amount. FarmIt is a "set it and forget it" farming tool.
 * <a id='fishin-dy-6tzy'></a>**[FishingBuddy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FishingBuddy-v1.4c.zip>)** - Help with fishing related tasks -- clothing, fish information, etc.
