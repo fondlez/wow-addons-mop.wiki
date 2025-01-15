@@ -160,6 +160,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 
 ### <a name="combat"></a>Combat <a href="#toc" class="goToc">⇧</a>
 * [Acheron](#acheron)
+* [ArcHUD3](#archud)
 * [Announce Interrupts](#annou-int)
 * [BadPet](#badpet)
 * [clcInfo](#clcinfo)
@@ -642,6 +643,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='analyst'></a>**[Analyst](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Analyst-1.2.1.zip)** - collects, analyzes and presents information about the in-game economy.
 * <a id='annou-int'></a>**[Announce Interrupts](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AnnounceInterrupts-v1.4.zip)** -  announces in chat when you interrupt a spell. It is lightweight and fully configurable.
 * <a id='angry-assignments'></a>**[Angry Assignments](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AngryAssignments-v1.4.zip)** - store and share assignments for different raid bosses.
+* <a id='archud'></a>**[ArcHUD3](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ArcHUD3-v2.4.zip>)** - displays smooth arcs around your character in the middle of the screen to inform you about the health and power (mana, rage, ...) of you, your pet, and your target. In addition, it shows casts, combo points, holy power, soul shards, and a couple of other things. It discretely fades when you are out of combat and at full health/power.
 * <a id='archae-hel'></a>**[Archaeology Helper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Arh-1.3.0.zip>)** - accelerates your surveying by providing triangulation on a Heads-Up Display (HUD)
 * <a id='archy'></a>**[Archy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Archy-1.8.44.zip>)** - Archaeology Assistant.
 * <a id='ark'></a>**[ArkInventory](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ArkInventory-3.03.36.zip)** - bag addon showing items from all characters.
