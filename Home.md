@@ -24,6 +24,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [BindPad](#bindpad)
 * [Button Forge](#button-e-cghx)
 * **[Dominos](#dominos)**
+* [Dominos_BuffTimes](#domino-buf-tim)
 * [ExtraBar](#extrabar)
 * [jButtonFlash](#jbuttonflash)
 * [OPie](#opie)
@@ -779,6 +780,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='details'></a>**[Details (r236)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Details-r236.zip>)** - Essential tool to impress that chick in your raid. Original version v1.29.3 r236 (2014-10-11) when Retail was Mists of Pandaria 5.4.8.
 * <a id='details-vaniron'></a>**[Details (vaniron backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Details_Backported_5.4.8.zip>)** - Essential tool to impress that chick in your raid. Backport from Details 8.3.0.7269.140 (2020-02-10) when Retail was Battle for Azeroth 8.3.0.
 * <a id='dominos'></a>**[Dominos](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Dominos_5.4.12.zip>)** - A main actionbar replacement
+* <a id='domino-buf-tim'></a>**[Dominos_BuffTimes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Dominos_Bufftimes-v1.2.59.zip>)** - shows buff/debuff times (for spells that you cast) on action buttons as a cooldown (in addition to coloring the borders of the buttons). When used with [OmniCC](#omnicc), this should show the countdown until a buff/debuff expires as a number on the button. Dominos_BuffTimes was originally born as modification of Dominos_Buff (found with Dominos). Despite the name, it does not require Dominos to function, nor is it affiliated with Dominos.
 * <a id='dontcast'></a>**[DontCast](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DontCast-v1.1.4.zip>)** - Warns a player when their current target has buffs or debuffs that eliminate (or significantly mitigate) incoming damage. The default buff/debuff list will switch modes (between magical and physical) depending on the current spec of the player (healers will see both magical and physical buffs/debuffs). Displays the name and icon of the buff/debuff, as well as a timer displaying a countdown of time remaining until the effect expires. Buffs and debuffs can be added and removed with the appropriate slash commands: `/dontcast`
 * <a id='doom-coo-2ddv'></a>**[Doom_CooldownPulse](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Doom_CooldownPulse-MoP.zip>)** - Flash an ability's icon in the middle of the screen when it comes off cooldown.
 * <a id='dreads-vr-j8sy'></a>**[DreadSprayVR](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DreadSprayVR-r5.zip>)** - VR HUD for Dread Spray sequences in the Sha of Fear encounter
