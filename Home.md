@@ -381,6 +381,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [BlizzBugsSuck](#blizz-bug-suc)
 * [BlizzMove](#blizzmove)
 * [CalendarKeyboardFixer](#calend-key-fix)
+* [Character Notes](#charac-not)
 * [ColorTools](#colortools)
 * [Higher HotKey](#higher-hot-key)
 * [Jamba](#jamba)
@@ -751,6 +752,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='carbonite-542a1'></a>**[Carbonite BETA (542a1)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CarboniteBETA-542a1.zip>)** - a google style map replacement for world of World of Warcraft. Supports extra features like more map icons in Pandaria, but may show errors
 * <a id='cargbags'></a>**[cargBags Nivaya](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/cargBags_Nivaya-r13.zip>)** - a fan update of cargBags_Nivaya for Mists of Pandaria. This is an inventory addon featuring item filters, new items, support for item sets, empty bagspace compression and alot more. It is a layout for cargBags. However, cargBags is included, so you don't need to download it separately. 
 * <a id='censusplus'></a>**[Census Plus](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CensusPlus-V6.1.2.A-Toc_50400.zip>)** -  Collects and displays census information.
+* <a id='charac-not'></a>**[Character Notes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CharacterNotes-2.2.zip>)** - allows you to set and manage notes on other player's characters. Notes are stored per realm so notes are shared across your characters on a realm. Notes can be set on any character name. The notes are simple and generic and are not tied to a friend, an ignored character, etc. Notes can be set and managed in many ways, including clicking frames or chat. Commands: `/notes`, `/searchnote`
 * <a id='chatter'></a>**[Chatter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Chatter-1.4.4-7-g8355e08.zip>)** - Lightweight Chat Improvements
 * <a id='chinchilla'></a>**[Chinchilla](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Chinchilla-v2.6.zip>)** - Minimap addon of awesomeness. *chewing sound*. It'll nibble your hay pellets.
 * <a id='chocol-bar'></a>**[ChocolateBar Broker Display](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/ChocolateBar-v2.4.2.zip>)** - create a bar on top or bottom of your screen where other addons called Broker plugins can display stuff like your fps. Usage: right click the bar or type `/chocolatebar` to open the options menu.
