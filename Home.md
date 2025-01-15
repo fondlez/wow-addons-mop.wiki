@@ -299,7 +299,9 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 ### <a name="guild"></a>Guild <a href="#toc" class="goToc">⇧</a>
 * [Greenwall](#greenwall)
 * [Guild Bank Search](#guild-ban-sea)
+* [GuildMemberInfo - TradeSkills](#guild-mem-inf-tra)
 * [NoGuild](#noguild)
+* [WhichRankDoesWhat](#wrdw)
 
 ### <a name="healer"></a>Healer <a href="#toc" class="goToc">⇧</a>
 * **[Clique](#clique)**
@@ -866,6 +868,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='grypho-mov-ncyl'></a>**[GryphonsRemover](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GryphonsRemover-v5.4-r13.zip>)** - Simply removes the Gryphons from your Buttonbar
 * <a id='gtfo'></a>**[GTFO](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GTFO-4.34.1.zip>)** - GTFO, you're dying!
 * <a id='guild-ban-sea'></a>**[Guild Bank Search](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GuildBankSearch-5.0.0.1.zip>)** - adds a filter to your guild bank window to easily find things in cluttered tabs.  It searches both the items in your bank and the log text quickly and intuitively.
+* <a id='guild-mem-inf-tra'></a>**[GuildMemberInfo - TradeSkills](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GuildMemberInfo_TradeSkills-0.4.4.zip>)** - a simple addon that displays guild member professions on the Guild Member Detail frame and gives a quick link to there book. It is designed to make it quick and easy to what someones professions are.
 
 ### <a name="h"></a>H <a href="#toc" class="goToc">⇧</a>
 
@@ -1180,6 +1183,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='world-bos-sta'></a>**[World Boss Status](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WorldBossStatus-v3.1.zip>)** - tracks and displays the world bosses defeated by all your characters on the same realm
 * <a id='wowpro'></a>**[WowPro](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WoWPro_v2.7.0T.zip>)** - Guides created by the WoW-Pro Community. You will need either TomTom or Carbonite installed for full functionality.
 * <a id='wowvid'></a>**[WoWVid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WoWVid-1.6-50400.zip>)** - (WoW Video) allows the user to watch movies inside WoW while doing dailies or grinding.
+* <a id='wrdw'></a>**[WhichRankDoesWhat](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WhichRankDoesWhat-1.4.1.zip>)** - Displays a grid of guild ranks versus guild permissions, including permissions for each tab in the guild vault. This information is primarily displayed by Blizzard's builtin Guild Control button on the guild window's Info tab, but that button is only clickable if you are the guildmaster. D'oh! This addon is intended for the rest of us. Commands: `/wrdw`
 
 ### <a name="x"></a>X <a href="#toc" class="goToc">⇧</a>
 
