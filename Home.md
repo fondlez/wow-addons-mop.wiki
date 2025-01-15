@@ -356,6 +356,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Carbonite BETA (542a1)](#carbonite-542a1 "Supports extra features like more map icons in Pandaria, but may show errors")
 * [Chinchilla](#chinchilla)
 * [Coordinates](#coordinates)
+* [Accurate coordinates (DCoords)](#dcoords)
 * **[HandyNotes](#handynotes)**
 * [MapCoords](#mapcoords)
 * [MapOfScars](#mapofscars)
@@ -784,6 +785,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='daily-glo-che-plu'></a>**[Daily Global Check Plugins](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DailyGlobalCheck-Plugins-MoP.zip>)** - Requires Daily Global Check! Includes plugins: Isle Of Thunder, Pet Tamers, Timeless Isle and World Bosses.
 * <a id='daily-tam-che'></a>**[DailyTamerCheck](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DailyTamerCheck.zip>)** - Tracks the completion of daily tamer quests. Type `/dtc` or `/dtcheck` to show the frame.
 * <a id='xct-'></a>**[Dandruff xCT+](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/dandruff-xCT_3.7.1_5.4.8_.zip>)** - An Add-On that enhances and out-performs the default Floating Combat Text!
+* <a id='dcoords'></a>**[DCoords](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DCoords_TOK50001.zip>)** - a lightweight location & coordinates addon. Supports user interface, minimap, world map, mouse pointer coordinates. Commands: `/dc`
 * <a id='deathnote'></a>**[DeathNote](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DeathNote-v1.8b.zip>)** - Death analysis tool
 * <a id='decursive'></a>**[Decursive](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Decursive-2.7.3.2.zip>)** - Afflictions display and cleaning for solo, group and raid with advanced filtering and priority system.
 * <a id='deep-dow-bel'></a>**[DeepDownBelow](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DeepDownBelow.zip>)** - Type `/ddb` to open the main frame. Roguelike pve mini game based on wow's "kill - loot - wear" style. You can use your character model and class to kill mobs and drop wow armor pieces going from greys to epics! With 5 basic spells/abilities for each class and 15 levels, it's a great way to relax while waiting for bgs / lfd / raid etc. Each wow character has a unique ddb character that starts at level 1 using the wow character's model / class. Press the Esc key to hide the frame and then just type `/ddb` to open it again. No need to save your progress manually, when you close the game or `/reload` it saves your progress automatically. If you don't like how your character's progressing, you can reset it and start over!
