@@ -280,7 +280,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Addon Usage](#addon-usage)
 * **[BugSack](#bugsack)**
 * **[!BugGrabber](#buggrabber)**
-* [EventTracker](#event-tra)
+* [EventTracker (fondlez port)](#event-tra-fondlez)
 * [LibSharedMedia-3.0](#lib-shared-med)
 * [Spew](#spew)
 * [WowLua](#wow-lua)
@@ -830,7 +830,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='epicmu-lay-u5xf'></a>**[EpicMusicPlayer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EpicMusicPlayer-r66-plus-PlaylistManager.zip>)** - Mp3Player
 * <a id='errorf-r-sbqn'></a>**[ErrorFilter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ErrorFilter-v2.10.zip>)** - Filters the errors dislayed in the UIErrorsFrame.
 * <a id='errorm-er-wqgp'></a>**[ErrorMonster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ErrorMonster-r96-release.zip>)** - Redirecter for errors, system messages and information messages.
-* <a id='event-tra'></a>**[EventTracker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EventTracker-1.1.0-fondlez.zip>)** - allows you to view detailed information on tracked (programming) events. Command: `/et`
+* <a id='event-tra-fondlez'></a>**[EventTracker (fondlez port)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EventTracker-1.1.0-fondlez.zip>)** - allows you to view detailed information on tracked (programming) events. Command: `/et`
 * <a id='examiner'></a>**[Examiner](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/Examiner14.05.24.zip>)** - check other players gear, talents, achievements, honor and arena team details. When you inspect someone, it will show a stat summery of all their equipped gear combined. Please note that these values are from gear alone, and will not include bonuses from buffs, talents or normal base stats.
 * <a id='ext-ven-ui'></a>**[Extended Vendor UI](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExtVendor_1-5-4.zip>)** - Extends the merchant interface for easier browsing.
 * <a id='exrt'></a>**[ExRT](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExRT2567.zip>)** - Exorsus Raid Tools
