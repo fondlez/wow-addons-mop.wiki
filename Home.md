@@ -387,11 +387,11 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 
 ### <a name="minigames"></a>Minigames <a href="#toc" class="goToc">⇧</a>
 * [DeepDownBelow](#deep-dow-bel)
-* [Four Rocks In A Row](#friar)
+* [Four Rocks In A Row](#friar) - group only
 * [Peggle](#peggle)
 * [Sudoku](#sudoku)
 * [Tetra](#tetra)
-* [WoW Texas Holdem](#wow-tex-hol)
+* [WoW Texas Holdem](#wow-tex-hol) - group only
 
 ### <a name="miscellaneous"></a>Miscellaneous <a href="#toc" class="goToc">⇧</a>
 * [BlizzBugsSuck](#blizz-bug-suc)
