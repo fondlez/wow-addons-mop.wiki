@@ -387,9 +387,11 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 
 ### <a name="minigames"></a>Minigames <a href="#toc" class="goToc">⇧</a>
 * [DeepDownBelow](#deep-dow-bel)
+* [Four Rocks In A Row](#friar)
 * [Peggle](#peggle)
 * [Sudoku](#sudoku)
 * [Tetra](#tetra)
+* [WoW Texas Holdem](#wow-tex-hol)
 
 ### <a name="miscellaneous"></a>Miscellaneous <a href="#toc" class="goToc">⇧</a>
 * [BlizzBugsSuck](#blizz-bug-suc)
@@ -854,6 +856,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='flototembar'></a>**[FloTotemBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FloTotemBar-5.4.32.zip>)** - Add some bars for casting of totems/traps, with timers showing the remaining life time of the objects.
 * <a id='focus-int-sou'></a>**[FocusInterruptSounds](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FocusInterruptSounds-r87.zip>)** - makes a sound when your current target (or focus**) starts casting.  To configure settings type `/fis` (or go to Interface Options). Also has basic functionality to announce successful interrupts. Use with `[@focus]` macros for interrupts (Counterspell, Spell Lock, Wind Shear, ...
 * <a id='fortexorcist'></a>**[ForteXorcist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/ForteXorcist-v1.980.8.zip>)** - provides you with a lot of useful tools to make playing your character easier and more fun.
+* <a id='friar'></a>**[Four Rocks In A Row](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FourRocksInARow.zip>)** - It's kind of like Connect 4 but not enough to bother involving lawyers. Play against anyone else on your realm who also has Four Rocks In A Row installed. Solo play not yet supported. Commands: `/friar`, `/4riar`, `/c4`
 * <a id='friend-lis-col'></a>**[Friend List Colors](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FriendsListColors.zip>)** - This addon does more than just coloring your friends by class. You can specify what kind of information is shown and how the text is colored. You may even use the note field to specify their alias and show that in the friend list - the possibilities are endless!
 * <a id='friendsshare'></a>**[FriendsShare Resurrection](https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FriendsShare-25.zip)** - an addOn that lets you keep the same friends list across characters, on a per server basis.
 
@@ -1207,6 +1210,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='wmarker'></a>**[wMarker - Raid Controls / Marker Controls](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/wMarker-v2.5.3.zip>)** - Raid Markers, World Markers, and party controls always easily accessible! Also, adds keybinds for them into WoW keybinds. Bug: clearing world markers does not work. Alternatives: [DArcBinds](#darcbinds) (keybinds only)
 * <a id='world-bos-sta'></a>**[World Boss Status](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WorldBossStatus-v3.1.zip>)** - tracks and displays the world bosses defeated by all your characters on the same realm
 * <a id='wowpro'></a>**[WowPro](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WoWPro_v2.7.0T.zip>)** - Guides created by the WoW-Pro Community. You will need either TomTom or Carbonite installed for full functionality.
+* <a id='wow-tex-hol'></a>**[WoW Texas Holdem](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WoWTexasHoldem-v4.1.0.zip>)** - a fully functional Texas Holdem Poker Mod that allows World of Warcraft players to play texas holdem with each other while in World of Warcraft. This mod provides users something to do while waiting for spawns, raiding, and while looking for a group. We do not suggest playing for real money, or world of warcraft gold.
 * <a id='wowvid'></a>**[WoWVid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WoWVid-1.6-50400.zip>)** - (WoW Video) allows the user to watch movies inside WoW while doing dailies or grinding.
 * <a id='wrdw'></a>**[WhichRankDoesWhat](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WhichRankDoesWhat-1.4.1.zip>)** - Displays a grid of guild ranks versus guild permissions, including permissions for each tab in the guild vault. This information is primarily displayed by Blizzard's builtin Guild Control button on the guild window's Info tab, but that button is only clickable if you are the guildmaster. D'oh! This addon is intended for the rest of us. Commands: `/wrdw`
 
