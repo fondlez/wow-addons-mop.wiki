@@ -9,6 +9,8 @@
 3. After login, exit the game completely. In future, to add new addons you will still need to exit the game to see them.
 4. Download the addon that you want.
 5. Extract it into the WoW `Interface\AddOns` folder, e.g. C:\GAMES\World of Warcraft\Interface\AddOns
+    * [Tutorial: How to unzip a Zip file](<https://www.wikihow.com/Unzip-a-File#Windows>)
+    * [Video Tutorial: How to unzip a Zip file](<https://www.youtube.com/watch?v=XAFwU2BQwHE>)
 6. Double click WoW.exe or otherwise launch WoW.
 7. At the Character Select screen, look in the lower left corner for the "AddOns" button.
 8. If button is there, click it and make sure all the addons you installed are listed and make sure "Load out of date AddOns" is checked.
