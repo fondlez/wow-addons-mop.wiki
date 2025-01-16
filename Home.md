@@ -398,7 +398,6 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Character Notes](#charac-not)
 * [ColorTools](#colortools)
 * [Higher HotKey](#higher-hot-key)
-* [Jamba](#jamba)
 * **[MoveAnything](#movean-ng-7ktq)**
 * [Notes](#notes)
 * [StrataFix](#stratafix)
@@ -491,7 +490,9 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Dugi Questing Essential](#dugi)
 * [Factionizer](#factio-r-74y4)
 * [Grail](#grail)
+* [Hydra](#hydra)
 * [Immersion](#immersion) ${\textsf{\color{green}[external link]}}$
+* [Jamba](#jamba)
 * [LightHeaded](#lightheaded)
 * [Loremaster](#loremaster)
 * [QuestAnnouncer4](#questa-nce-hxcz)
@@ -902,6 +903,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='higher-hot-key'></a>**[Higher HotKey](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Higher_HotKey_1_0_1.zip>)** - raises the hotkey text above cooldowns, flashing borders and other stuff like OmniCC. The upshot is your hotkeys always appear topmost on action buttons.
 * <a id='holofriends'></a>**[HoloFriends (continued)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HoloFriends-v0.482b-5.4.8.zip>)** - implements an extended friends window in WoW to offer you a better management of your friends and ignores.
 * <a id='hotloot'></a>**[HotLoot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HotLoot-2.2.2.zip>)** - autoloot filter designed to streamline the looting process. This AddOn will allow you to automatically loot various items related to professions and quests. 
+* <a id='hydra'></a>**[Hydra](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Hydra-5.4.8.187.zip>)** - Multiboxing and group leveling helper that aims to minimize the number of times you need to actively control secondary characters. Hydra is not a replacement for key cloning software - addons can’t cast spells, target units, or perform many other actions, so you will still need some way to send your key strokes and mouse clicks to your secondary characters’ instances of WoW. Type `/hydra` for options
 
 ### <a name="i"></a>I <a href="#toc" class="goToc">⇧</a>
 
