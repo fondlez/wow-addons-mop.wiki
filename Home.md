@@ -337,8 +337,11 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [MacroToolkit](#macrot-it-3xwd)
 
 ### <a name="mail"></a>Mail <a href="#toc" class="goToc">⇧</a>
+* [Bulk Mail](#bulk-mail)
+* [Bulk Mail Inbox](#bulk-mai-inb)
 * [EasyMail](#easymail)
 * [MailMinder](#mailminder)
+* [Mail Outbox](#mail-out)
 * **[Postal](#postal)**
 
 ### <a name="map-and-minimap"></a>Map and Minimap <a href="#toc" class="goToc">⇧</a>
@@ -754,6 +757,8 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='breakables'></a>**[Breakables](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Breakables-r20130910145026.zip>)** - Displays a bar on screen that allows quick access to enchanting, jewelcrafting, and inscription professions by presenting a Disenchant/Prospect/Mill button and all of the breakable items you have for that profession next to it. Also displays a bar for any locked junkboxes in your inventory if you're a Rogue. This allows one-click access for breaking down items instead of finding the item in your bag, clicking the appropriate profession/skill button, and clicking the item for each and every item you want to break. For prospecting and milling, you will see the number of items you have alongside the number of times you can break it. Typing `/brk` opens configuration
 * <a id='broker-eve-qdgy'></a>**[Broker_Everything](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Broker_Everything_v5.4.3.final2.zip>)** - Broker plugins for: zone text, durability, calendar, tracking, bags, xp, dualspec, gold, clock, curency, location, fps, latency, memory usage, nameplates, guild and friends. You know, the bare essentials.
 * <a id='bugsack'></a>**[BugSack](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BugSack-r278-release.zip>)** - Toss those bugs inna sack.
+* <a id='bulk-mail'></a>**[Bulk Mail](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BulkMail2-r337.zip>)** - offers the unique ability to automatically send emails based on rules you configure. This is very useful and powerful if you have bank alts that for specific resources. With a few clicks you can now send all collected items to the right alt simply by opening the send mail page. 
+* <a id='bulk-mai-inb'></a>**[Bulk Mail Inbox](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BulkMail2Inbox-r135.zip>)** - allows you to selectively pick mails to open from the inbox, open all mails with money or open all items. 
 * <a id='buttonbin'></a>**[ButtonBin](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/ButtonBin-r86.zip>)** - A bin for all your LibDataBroker buttons
 * <a id='button-e-cghx'></a>**[Button Forge](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/ButtonForge_v0.9.32.zip>)** - Add as many or few extra Action Bars and Buttons to your user interface to complement the standard (or other) Action Bars
 * <a id='buyemall'></a>**[BuyEmAll](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BuyEmAll-5.4.8.zip>)** - Enhances shift-click interface at vendors.
@@ -953,6 +958,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='magicrunes'></a>**[Magic Runes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MagicRunes-r96.zip>)** - Deathknight Rune Display.
 * <a id='magic-tar'></a>**[Magic Targets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MagicTargets-r117.zip>)** - simple set of frames that shows the current targets of the members raid or party. It's meant primarily for use in raiding to keep track of all the mobs currently engaged in combat. Note: The bars are not clickable. Due to the secure templates added in WoW 2.0, this is no longer possible. PvP specific addons get around this limitation by making macros that target players by name. Since NPC names are not unique, this is not a viable solution for Magic Targets.
 * <a id='mailminder'></a>**[MailMinder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MailMinder-5.2.0-1.0-1-ge953615.zip>)** - Records mail when visiting the mailbox to make keeping track of mail and expiration dates easy.
+* <a id='mail-out'></a>**[Mail Outbox](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/mailoutbox-1.4.1.release.zip>)** - links sent mail info into chat frame (with item summary, subject, etc..) and keeps history which you can show by `/mailoutbox` history command (yeah you can open many and compare, check, sort..each separately). You can click column headers to sort view a bit. And there is a config page with a bit of settings
 * <a id='market-wat'></a>**[Market Watcher](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MarketWatcher2.18.zip>)** - scans individual items or collection of items instead of the entire auction house at once. It also (optionally) records many snapshots of the auction house for user specified items. This allows charting of historical price data and more
 * <a id='markin-bar'></a>**[MarkingBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MarkingBar_v2.1.7.zip>)** - an addon to help players use raid markers in parties and raids. It is designed to be simple and easy to use, while offering a wide variety of options without taking up a lot of memory. Command: `/mb`
 * <a id='mapcoords'></a>**[MapCoords](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MapCoords_0.17.zip>)** - shows the cursor & player coordinates on the worldmap, below you and your party members portrait, it can also show coords below your minimap (all optional).
