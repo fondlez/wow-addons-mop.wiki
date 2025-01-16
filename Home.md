@@ -306,11 +306,21 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 ### <a name="development-tools"></a>Development Tools <a href="#toc" class="goToc">⇧</a>
 * **[Ace3](#ace3)**
 * [Addon Usage](#addon-usage)
+* [Arbitrary Commands](#arbitr-com)
 * **[BugSack](#bugsack)**
 * **[!BugGrabber](#buggrabber)**
 * [EventTracker (fondlez port)](#event-tra-fondlez)
+* [Interface Usage](#interf-usa)
 * [LibSharedMedia-3.0](#lib-shared-med)
+* [Lua Browser](#lua-bro)
+* [Reload](#reload)
+* [SlashIn](#slash-in)
+* [SlashList](#slash-lis)
+* [Spamalyzer](#spamal)
+* [SpellSpy](#spell-spy)
 * [Spew](#spew)
+* [Texture Browser](#textur-bro)
+* [watch](#watch)
 * [WowLua](#wow-lua)
 
 ### <a name="gear"></a>Gear <a href="#toc" class="goToc">⇧</a>
@@ -704,6 +714,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='analyst'></a>**[Analyst](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Analyst-1.2.1.zip)** - collects, analyzes and presents information about the in-game economy.
 * <a id='annou-int'></a>**[Announce Interrupts](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AnnounceInterrupts-v1.4.zip)** -  announces in chat when you interrupt a spell. It is lightweight and fully configurable.
 * <a id='angry-assignments'></a>**[Angry Assignments](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AngryAssignments-v1.4.zip)** - store and share assignments for different raid bosses.
+* <a id='arbitr-com'></a>**[Arbitrary Commands](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ArbitraryCommands-0.7.5.zip>)** - provides a popup menu containing player-programmable scripts or slash commands. The menu can be shown by any LDB launcher; by default a minimap-pimple icon is used. The scripts are gathered in nested menus, arranged by the player. The scripts can be either slash commands or snippets of Lua code, just like a long '/script'. Commands: `/arbit` or the LDB/minimap launcher to open the main menu. From the Player Scripts tab, click the top left menu named Instructions. Submenus under Instructions describe specific details.
 * <a id='archud'></a>**[ArcHUD3](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ArcHUD3-v2.4.zip>)** - displays smooth arcs around your character in the middle of the screen to inform you about the health and power (mana, rage, ...) of you, your pet, and your target. In addition, it shows casts, combo points, holy power, soul shards, and a couple of other things. It discretely fades when you are out of combat and at full health/power.
 * <a id='archae-hel'></a>**[Archaeology Helper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Arh-1.3.0.zip>)** - accelerates your surveying by providing triangulation on a Heads-Up Display (HUD)
 * <a id='archy'></a>**[Archy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Archy-1.8.44.zip>)** - Archaeology Assistant.
@@ -946,6 +957,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='improv-sta-fra'></a>**[Improved Stable Frame](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/ImprovedStableFrame-3.1.zip>)** - puts all of your pets on a single page instead of the default layout of having tons of separate pages.
 * <a id='immature'></a>**[Immature](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/Immature-[Jx+fondlez]-v1.0.1.zip>)** - This AddOn is a work-around solution to the persistent mature chat filter bug.
 * <a id='inflight-fondlez'></a>**[Inflight Taxi Timer (fondlez fix)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/InFlight-Taxi-Timer-1.0.0-%5Bfondlez%5D.zip>)** - InFlight is a simple taxi flight timer mod that lets you know how long it will take to get to your destination. Other mods may provide a similar feature, however, InFlight is a lightweight alternative that, in most cases, is leaner, faster and uses a lot less memory (which is the main motivation behind InFlight). Fixed: flight timer now ends when a flight lands.
+* <a id='interf-usa'></a>**[Interface Usage](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/InterfaceUsage10.02.27.zip>)** - Using this tool, you can find culprits in your World of Warcraft interface, that are slowing down the overall performance. Commands: `/iu`
 * <a id='item-lin'></a>**[ItemLinker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/ItemLinker.zip>)** - allows you to link items in chat without having an item or looking through your inventory/bank. In addition, you can get the item tooltip for any item in the game. By using the search box of this minimalistic interface you can search through all the items in the game. Shift-Click if you want to post the link into chat. Left-Click to get a pop-up of the tooltip. Commands: `/il` or `/itemlinker'
 * <a id='itemrack'></a>**[ItemRack](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/ItemRack-2.88.zip>)** -  a mod to make swapping equipment easier through popout slot menus, equip slot buttons, gear sets and automated swaps.
 * <a id='itemle-isp-vapm'></a>**[ItemLevelDisplay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/ItemLevelDisplay-1.3.2.zip>)** - Useful automation routines
@@ -982,6 +994,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='loremaster'></a>**[Loremaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Loremaster-002.zip>)** - Identifies quests for the Loremaster achievements that haven't yet been completed and helps you find them
 * <a id='lorti-ui'></a>**[Lorti UI](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Lorti_UI.zip>)** - Darkens default UI
 * <a id='loseco-l-onmj'></a>**[LoseControl](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LoseControl-5.41.zip>)** - Displays the duration of CC effects on your character
+* <a id='lua-bro'></a>**[Lua Browser](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LuaBrowser10.11.10.zip>)** - Using Lua Browser allows you to easily browse through the Lua environment, tables, widgets and other values. This can be quite useful when developing addons.
 * <a id='ludwig'></a>**[Ludwig](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Ludwig_6.0.0.zip>)** - Item Database
 
 ### <a name="m"></a>M <a href="#toc" class="goToc">⇧</a>
@@ -1121,6 +1134,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='recount'></a>**[Recount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Recount-2014-09-06-r1269.zip>)** - Records Damage and Healing for Graph Based Display.
 * <a id='reforg-e-0rlj'></a>**[ReforgeLite](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/ReforgeLite-v1.38.zip>)** - Calculates optimal reforging for given weights/caps.
 * <a id='reforgerade'></a>**[Reforgerade](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Reforgerade-r52.zip>)** - Reforges your gear to the results returned by reforging calculators.
+* <a id='reload'></a>**[Reload](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Reload-1.1.2.zip>)** - Reload adds slash commands and customizable key bindings to reload your ui. Commands: `/rl`, `/reload`, `/reloadui`
 * <a id='rematch'></a>**[Rematch](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Rematch_3_0_14_MoP.zip>)** - An addon for managing battle pet teams and pets.
 * <a id='reputa-bar'></a>**[Reputation Bars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/ReputationBars-1.3.1.zip>)** - a modular addon that lets you watch one or more faction standings, i.e. the amount of reputation you have with them. It can be used to track specific factions or automatically track the ones you gain rep with. It is especially useful for those with custom UIs that no longer have the default Blizzard rep bar available.
 * <a id='resour-on-top'></a>**[ResourcesOnTop](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/ResourcesOnTop.zip>)** - Moves the class resources to the top of the PlayerFrame, with a vertical inversion of the textures so they fit perfectly.
@@ -1156,17 +1170,21 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='silver-on-9dfp'></a>**[SilverDragon](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SilverDragon-mysticaldragon-r214.zip>)** - Remember where rares were
 * <a id='simple-el-u74g'></a>**[SimpleILevel](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SimpleILevel-3.2.13.zip>)** - Adds the Average iLevel (AiL) to the tooltip of other players
 * <a id='simple-tar-h7qf'></a>**[SimpleRaidTargetIcons](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SimpleRaidTargetIcons-1.21-50400.zip>)** - Displays a widget on modifier + left click or double click on a unit to let a player assign Raid Target Icons.
+* <a id='slash-in'></a>**[SlashIn](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SlashIn-v1.0.7.zip>)** - Provides the `/in` command for delayed execution. Also provides `/slashin`, in case of conflicts with other addons providing `/in`. Also provides the `/int` command for throttled actions, when you like to spam click macros but only want the action to happen once.
 * <a id='skada'></a>**[Skada](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skada-r569.zip>)** - Modular damage meter.
 * <a id='skinner'></a>**[Skinner](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skinner-b5.18414.5.zip>)** - changes the look of the default UI by reskinning.
 * <a id='skillet'></a>**[Skillet](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skillet-2.45.zip>)** -  A replacement tradeskill window
+* <a id='slash-lis'></a>**[SlashList](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/slashlist-1.3.2.zip>)** - Prints out all the usable slash commands, sorted alphabetically, in a window. Commands: `/slashlist`, `/cmdlist`, `/cmds`
 * <a id='slice-adm'></a>**[Slice Admiral](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SliceAdmiral-haghala-1.0.14C-14-ga56d951.zip>)** - Info-center for maximizing Rogue DPS.
 * <a id='smartbuff'></a>**[SmartBuff](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SmartBuff_v54b.zip>)** - Cast the most important buffs on you or party/raid members/pets. Use /sbm  for options menu.
 * <a id='smartquest'></a>**[SmartQuest](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/smartquest-1.7.1.zip>)** - gives you the ability to monitor your party members' quest progress and objectives in real time. It will also provide you with a series of distinctive sound alerts when various questing events occur.
 * <a id='smartres2'></a>**[SmartRes2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SmartRes2-Release_2.7.4.zip>)** - Co-ordinated targetless Party and Raid wipe recovery. Evolved
 * <a id='snowfa-rso-3p53'></a>**[SnowfallCursor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SnowfallCursor_1.0.zip>)** - Highlights the cursor when it is moving
 * <a id='sorha-questlog'></a>**[SorhaQuestLog](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SorhaQuestLog-r106.zip>)** - allows the display of quests and achievements on the screen in a configurable way
+* <a id='spamal'></a>**[Spamalyzer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Spamalyzer-5.4.1.1-2-g80eb116.zip>)** - monitors and collects data for traffic on the AddOn communication channels in order to help identify AddOns which are sending unnecessary or excessive traffic.
 * <a id='spartanui'></a>**[SpartanUI](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpartanUI-3.2.1.zip>)** - User Interface combining elegant artwork with well designed features.
 * <a id='spellflash'></a>**[SpellFlash](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpellFlash-6.10.zip>)** - makes suggestions of what spell you may want to cast next by flashing on top of the spell buttons. A type of rotation or action priority helper.
+* <a id='spell-spy'></a>**[SpellSpy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpellSpy10.10.26.zip>)** - A Spell Brower Addon. With this addon you can lookup and browse all spells in World of Warcraft. Commands: `/ss`
 * <a id='spell-ste'></a>**[SpellStealer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpellStealer-v1.83.zip>)** - pops up a small frame with a list of stealable buffs on your current target, it will only show up when the target is an enemy and has buffs you can steal. It will also print in your main chatframe a link to the spell you stole in the format of 'You have stolen [spell] from <target>.'
 * <a id='spew'></a>**[Spew](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/spew-3.0.3.5-Release.zip>)** - Spews out lua
 * <a id='spy'></a>**[Spy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Spy-3.1.6-release.zip>)** - Detects and alerts you to the presence of nearby enemy players.
@@ -1186,6 +1204,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='tbag-shefki'></a>**[TBag-Shefki](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TBag-r441.zip>)** - an alternative bag and bank interface. It was built by modifying Engbags. The last bag addon you'll ever need.  Autosorting, viewable anywhere, easy to use yet amazingly configurable.
 * <a id='tellmewhen'></a>**[TellMeWhen](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TellMeWhen-7.0.2.zip>)** - Provides visual, auditory, and textual notifications about cooldowns, buffs, and pretty much every other element of combat.
 * <a id='tetra'></a>**[Tetra](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/Tetra.zip>)** - a puzzle game using tetrominoes. A tetromino is a grouping of four blocks, of which there are only 7 distinct combinations. These tetrominos are thrown into the top of a 10x20 grid one at a time and fall to the bottom of the play area. The purpose of the game is to line up 10 in a row, which makes the row disappear. You get more points per row if you eliminate multiple rows at a time. You also get points for landing a tetromino. For every 10 lines you clear you go to the next level where the tetrominoes fall faster and are worth more points. Try to get as many lines and the highest score that you can. 
+* <a id='textur-bro'></a>**[Texture Browser](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TextureBrowser13.07.20.zip>)** - a developer tool which allows you to browse all icons within WoW's interface. It should probably have been named "Icon Browser" instead. You can shift click on a texture entry to paste the path into the chat box, and then copy it from there to insert into your code. Commands: `/tb` or `/texturebrowser`
 * <a id='tidyplates'></a>**[TidyPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_6_13_4.zip>)** - enhances World of Warcraft's nameplates.
 * <a id='tidypl-the'></a>**[TidyPlates Themes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates-Themes-5.4.0.zip>)** - Requires Tidy Plates! Includes themes: CleanPlates, Renaitre, Simple, and Slim.
 * <a id='tidypl-thr-o1st'></a>**[TidyPlates_ThreatPlates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TidyPlates_ThreatPlates_v6.008.zip>)** - Requires Tidy Plates! Revolutionary threat reactive nameplates by Suicidal Katt.
@@ -1227,6 +1246,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 ### <a name="w"></a>W <a href="#toc" class="goToc">⇧</a>
 
 * <a id='warloc-rem'></a>**[WarlockReminder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WarlockReminder-r20141016145931.zip>)** - Helpful reminders for Warlocks
+* <a id='watch'></a>**[watch](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/Watch-r33.zip>)** - a development addon that lets you display contents of variables and continually updates the result. Commands: `/rewatch`
 * <a id='weakau-mac'></a>**[WeakAuras (Maczuga backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-MoP-1.2.14.zip>)** - A powerful, comprehensive utility for displaying graphics and information based on buffs, debuffs, and other triggers. Bug: progress texture animation bug. Alternatives: [WeakAuras (Maczuga backport + Inuk fix)](#weakau-inu)
 * <a id='weakau-inu'></a>**[WeakAuras (Maczuga backport + Inuk fix)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-MoP-1.2.14-%5BInuk%5D.zip>)** - A powerful, comprehensive utility for displaying graphics and information based on buffs, debuffs, and other triggers. Fixed: progress texture animations.
 * <a id='weakauras'></a>**[WeakAuras 2.0.8](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-2.0.8.zip>)** - A powerful, comprehensive utilty for displaying graphics and information based on buffs, debuffs, and other triggers.
