@@ -1,8 +1,8 @@
 # <a name="world-of-warcraft--mists-of-pandaria-548-addons"></a>World of Warcraft  Mists of Pandaria 5.4.8 Addons <a href="#toc" class="goToc">⇧</a>
 
 ## <a name="faq"></a>Frequently Asked Questions (FAQ)</a>
-* [How to install a WoW addon](</wow-addons-mop#how-to-install-a-wow-addon>)
-* [Have you installed an addon and it is not showing up in WoW?](</wow-addons-mop#have-you-installed-an-addon-and-it-is-not-showing-up-in-wow>)
+* [How to install a WoW addon](<../#how-to-install-a-wow-addon>)
+* [Have you installed an addon and it is not showing up in WoW?](<../#have-you-installed-an-addon-and-it-is-not-showing-up-in-wow>)
 
 <!-- ToC begin -->
 <a name="toc"></a>
