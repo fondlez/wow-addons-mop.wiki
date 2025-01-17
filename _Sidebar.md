@@ -38,7 +38,7 @@
     - [Roleplay (RP)](#roleplay-rp)
     - [Talents and Reforging](#talents-and-reforging)
     - [Tooltip](#tooltip)
-    - [Transmogrification ⇧](#transmogrification)
+    - [Transmogrification ⇧](#transmog)
     - [Unit Frames](#unit-frames)
     - [*Class* ⇧](#class)
       - [Death Knight ⇧ ](#deathknight)
