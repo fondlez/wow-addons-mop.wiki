@@ -480,7 +480,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [xanMortarPestle](#xan-mor-pes)
 
 ### <a name="pvp"></a>PvP <a href="#toc" class="goToc">⇧</a>
-* [Ability Team Tracker (ATT)](#ATT) ${\textsf{\color{green}[external link]}}$
+* [Ability Team Tracker (ATT) (SushiWoW backport)](#abilit-tea-tra-sushiwow)
 * [Afflicted](#afflicted)
 * [ArenaSpy](#arena-spy)
 * [BattlegroundTargets](#bat-tar)
@@ -566,7 +566,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [TipTac](#tiptac)
 
 ### <a name="transmog"></a>Transmogrification <a href="#toc" class="goToc">⇧</a>
-* **[All The Things](#all-the-thi-maczuga)** 
+* **[All The Things (Maczuga backport)](#all-the-thi-maczuga)** 
 * [Cosplay](#cosplay)
 * **[MogIt (all modules)](#mogit-full)**
 * [MogIt](#mogit)
@@ -692,6 +692,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 
 ### <a name="a"></a>A <a href="#toc" class="goToc">⇧</a>
 
+* <a id='abilit-tea-tra-sushiwow'></a>**[Ability Team Tracker (ATT) (SushiWoW backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ATT-25-%5BSushiWoW%5D.zip>)** - Track the cooldowns of your party members. Intended for PvP but can also be used in PvE, inspired by the old Party Ability Bars (PAB) (Arena Team Tracker has been renamed to Ability Team Tracker starting with version v8.88). Typing `/att` - Opens the option tab with settings and ability editor.
 * <a id='acc-clas'></a>**[Accountant Classic](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Accountant_Classic-v2.5.20.zip)** - basic tool to track your monetary incoming and outgoings within WoW. It logs per-session and running totals of how much money you have spent and earned from vendors / loot / quests etc...
 * <a id='ace3'></a>**[Ace3](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Ace3-r1112.zip>)** - a comprehensive framework for WoW AddOn development to streamline many of the common tasks in developing addons. This includes many shared libraries, including lifecycles, saved variables, configuration, event handling, network communications, and more.
 * <a id='acheron'></a>**[Acheron](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Acheron-v2.0.1.zip)** - death reports.
