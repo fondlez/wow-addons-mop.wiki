@@ -675,6 +675,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * All The Things (Maczuga backport) - https://github.com/Maczuga/AllTheThings-MoP
 * BigDebuffs (ManneN1 backport) - https://github.com/ManneN1/BigDebuffs-MoP
 * Details (vaniron backport) - https://github.com/vaniron/MoP-Details
+* <a id='elvui'></a>**[ElvUI (Apollyonn backport)](https://github.com/ElvUI-MoP/ElvUI-5.4.8)** - a user interface designed around user-friendliness with extra features that are not included in the standard UI. Consistently by far the most popular whole user interface addon replacement for World of Warcraft, supporting many plugins and saved configurations (profiles).
 * Immersion (SushiWoW backport) - https://github.com/SushiWoW/MoP-Immersion
 * <a id='kiwifarm-mop'></a>**[KiwiFarm-MOP (kiwiibg backport)](https://github.com/kiwiibg/KiwiFarm-MOP)** - a small window which tracks gold & items looted and determines items values based upon pricing sources selected. Useful for farming and determining gold per hour earned. The addon can use Auctionator, TradeSkillMaster4, Aux and RECrystallize as price sources. Also tracks and displays instance resets & lock time.
 * <a id='masque-skins'></a>**[Masque Skins](https://github.com/SFX-WoW/Masque/wiki/Skin-List)** - in-progress list of skins that are available for [Masque](#masque)
