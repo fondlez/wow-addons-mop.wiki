@@ -566,7 +566,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [TipTac](#tiptac)
 
 ### <a name="transmog"></a>Transmogrification <a href="#toc" class="goToc">⇧</a>
-* **[All The Things](#all-the-things)** ${\textsf{\color{green}[external link]}}$
+* **[All The Things](#all-the-thi-maczuga)** 
 * [Cosplay](#cosplay)
 * **[MogIt (all modules)](#mogit-full)**
 * [MogIt](#mogit)
@@ -708,6 +708,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='affdots'></a>**[AffDots](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AffDots-v1.3.5-1-gdf63ba4.zip)** - DoT power tracker for Warlocks.
 * <a id='afflicted'></a>**[Afflicted](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Afflicted-2.3.4.zip)** - PvP timer and cool down tracking mod.
 * <a id='ailo'></a>**[Ailo](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Ailo-2.9.4.zip)** - Am I locked out? Remembers which of your chars are saved to which instance.
+* <a id='all-the-thi-maczuga'></a>**[All The Things (Maczuga backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AllTheThings-1.8.7-%5BMaczuga%5D.zip>)** - Do you find yourself completing old content just so that you can get literally everything for your Collections? Say no more! ALL THE THINGS will help you with your endeavor by giving you the ability to track your completion for everything. Supports tracking of Appearances, Illusions, Mounts, Pets, Toys, Music Rolls, and Titles.
 * <a id='aloft'></a>**[Aloft](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Aloft-5.2.8-2574.zip)** - customize and enhance nameplates.
 * <a id='altoholic'></a>**[Altoholic](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Altoholic-5.4.001-r139.zip)** - provides information about your alts.
 * <a id='alt-tab'></a>**[AltTabber](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/AltTabber-1.9.3.zip>)** - small addon which will play a notification for the following: Looking for group, Raid Ready Check, Battleground, World PVP Battleground (Wintergrasp and Tol'Barad), Brawler's Guild.
