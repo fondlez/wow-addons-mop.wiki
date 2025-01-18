@@ -336,6 +336,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * **[Pawn](#pawn)**
 * [RatingBuster](#rating-er-4cde)
 * [SimpleILevel](#simple-el-u74g)
+* [Simulation Craft addon (kennipj backport)](#simula-kennipj)
 * [TopFit](#topfit)
 
 ### <a name="guild"></a>Guild <a href="#toc" class="goToc">⇧</a>
@@ -1174,6 +1175,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='silver-on-9dfp'></a>**[SilverDragon](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SilverDragon-mysticaldragon-r214.zip>)** - Remember where rares were
 * <a id='simple-el-u74g'></a>**[SimpleILevel](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SimpleILevel-3.2.13.zip>)** - Adds the Average iLevel (AiL) to the tooltip of other players
 * <a id='simple-tar-h7qf'></a>**[SimpleRaidTargetIcons](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SimpleRaidTargetIcons-1.21-50400.zip>)** - Displays a widget on modifier + left click or double click on a unit to let a player assign Raid Target Icons.
+* <a id='simula-kennipj'></a>**[Simulation Craft addon (kennipj backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/simulationcraft-1.1.1-%5Bkennipj%5D.zip>)** - a small addon that simplifies the process of generating a Simulationcraft profile for your character. Typing the chat command `/simc` will bring up a text box containing an exported profile for your character. This profile can be copy/pasted into SimC's "Simulate" window or into any text editor and saved as a .simc file.
 * <a id='slash-in'></a>**[SlashIn](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SlashIn-v1.0.7.zip>)** - Provides the `/in` command for delayed execution. Also provides `/slashin`, in case of conflicts with other addons providing `/in`. Also provides the `/int` command for throttled actions, when you like to spam click macros but only want the action to happen once.
 * <a id='skada'></a>**[Skada](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skada-r569.zip>)** - Modular damage meter.
 * <a id='skinner'></a>**[Skinner](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skinner-b5.18414.5.zip>)** - changes the look of the default UI by reskinning.
