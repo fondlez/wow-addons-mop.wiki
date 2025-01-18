@@ -233,7 +233,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [NugComboBar](#nugcom-r-zkjy)
 * [NugRunning](#nugrunning)
 * **[Omen Threat Meter](#omen)**
-* **[OmniBar](#omnibar)** ${\textsf{\color{green}[external link]}}$
+* **[OmniBar (ManneN1 backport)](#omniba-mannen1)**
 * **[OmniCC](#omnicc)**
 * [Parrot](#parrot)
 * [Ovale](#ovale)
@@ -1055,6 +1055,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 
 * <a id='ogear'></a>**[oGear](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oGear-0.1.8.zip>)** - Check your gear at a glance. With one look you can see which piece you've forgotten to enchant or gem up. You can do the same with any friendly target.. just control-click and you'll see their gems, enchants and average item level in the lower right. Shift-clicking any gems or enchants will also insert the link into your current chat or auction window.
 * <a id='omen'></a>**[Omen](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Omen-v3.1.8.zip>)** - A lightweight, flexible, multi-target threat meter.
+* <a id='omniba-mannen1'></a>**[OmniBar (ManneN1 backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/OmniBar-v12.10-%5BManneN1%5D.zip>)** - an extremely lightweight addon that tracks enemy cooldowns. Now for MoP! To open the options panel, type `/ob`
 * <a id='omnicc'></a>**[OmniCC](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/OmniCC_5.4.3.zip>)** - Cooldown count for everything
 * <a id='onebag'></a>**[OneBag3](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/OneBag3-v3.5.0.zip>)** - part of a long line of bag replacements for the default game bags that will combine all of your bags into one frame.
 * <a id='onebank'></a>**[OneBank3](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/OneBank3-v3.4.0.zip>)** - the latest in a long line of bank bag replacements for the default bank bags that will combine all of your bags into one frame.
