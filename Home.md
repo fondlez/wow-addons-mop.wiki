@@ -284,7 +284,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Recap](#recap)
 * **[Recount](#recount)**
 * **[Skada](#skada)**
-* [Skada for MoP Revisited](#skada-bkader) ${\textsf{\color{green}[external link]}}$ - **Get This Version!**
+* [Skada for MoP Revisited](#skada-bkader) - **Get This Version!**
 * [TinyDPS](#tinydps)
 
 ### <a name="database"></a>Database <a href="#toc" class="goToc">⇧</a>
@@ -1178,6 +1178,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='simula-kennipj'></a>**[Simulation Craft addon (kennipj backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/simulationcraft-1.1.1-%5Bkennipj%5D.zip>)** - a small addon that simplifies the process of generating a Simulationcraft profile for your character. Typing the chat command `/simc` will bring up a text box containing an exported profile for your character. This profile can be copy/pasted into SimC's "Simulate" window or into any text editor and saved as a .simc file.
 * <a id='slash-in'></a>**[SlashIn](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SlashIn-v1.0.7.zip>)** - Provides the `/in` command for delayed execution. Also provides `/slashin`, in case of conflicts with other addons providing `/in`. Also provides the `/int` command for throttled actions, when you like to spam click macros but only want the action to happen once.
 * <a id='skada'></a>**[Skada](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skada-r569.zip>)** - Modular damage meter.
+* <a id='skada-bkader'></a>**[Skada for MoP Revisited](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skada-MoP-1.8.87-with-all-%5Bbkader%5D.zip>)** - a modular damage meter with various viewing modes, segmented fights and customizable windows. It aims to be highly efficient with memory and CPU. This is total rewrite of the original Skada addon, it all started from version r301 for 3.3.5 and built up to the current state.
 * <a id='skinner'></a>**[Skinner](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skinner-b5.18414.5.zip>)** - changes the look of the default UI by reskinning.
 * <a id='skillet'></a>**[Skillet](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Skillet-2.45.zip>)** -  A replacement tradeskill window
 * <a id='slash-lis'></a>**[SlashList](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/slashlist-1.3.2.zip>)** - Prints out all the usable slash commands, sorted alphabetically, in a window. Commands: `/slashlist`, `/cmdlist`, `/cmds`
