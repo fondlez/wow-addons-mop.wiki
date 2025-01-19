@@ -580,7 +580,8 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Adapt: Almost-Default Animated Portraits](#adapt)
 * [CompactRaid](#compac-d-pt0i)
 * [Easy Frames](#easy-frames)
-* **[ElvUI](#elvui)** ${\textsf{\color{green}[external link]}}$ - whole user interface
+* **[ElvUI](#elvui-apollyonn)** - whole user interface
+* [ElvUI Plugins (Apollyonn backport)](#elvui-plugins-apollyonn)
 * [GhettoFrames](#ghettoframes)
 * [HideParty](#hide-party)
 * [Lorti UI](#lorti-ui)
@@ -877,6 +878,9 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='elephant'></a>**[Elephant](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/Elephant-3.3.6.zip>)** - A friendly companion that remembers the chat.
 * <a id='elkbuf-s-ezxo'></a>**[ElkBuffBars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ElkBuffBars-r172.zip>)** - EBB adds groups of bars to your screen showing you which (de)buffs currently affect your toon or some other units.
 * <a id='ellipsis'></a>**[Ellipsis](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/Ellipsis_v3.0.5.zip>)** - A full-featured, multi-target Aura (DoTs and HoTs) timer and Cooldown tracker.
+* <a id='elvui-apollyonn'></a>**[ElvUI (Apollyonn backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ElvUI-5.4.8-v2.76-%5BApollyonn%5D.zip>)** - backported version of ElvUI for World of Warcraft - Mists of Pandaria (5.4.8)
+ElvUI is a full UI replacement. It completely replaces the default Blizzard UI at every level with a new and better interface. As such, you'll only ever have to update ElvUI and not worry too much about its individual components. This UI will arrange your interface to be more flexible and practical. Recommended additional addons: [ElvUI Plugins](#elvui-plugins-apollyonn), [InspectFix](#inspectfix). Shared ElvUI profiles: https://wa.stormforge.gg/
+* <a id='elvui-plugins-apollyonn'></a>**[ElvUI Profiles (Apollyonn backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ElvUI-Plugins-5.4.8-%5BApollyonn%5D.zip>)** - Requires [ElvUI (Apollyonn backport)](#elvui-apollyonn) addon! Plugins for ElvUI, includes: ElvUI_AddOnSkins, ElvUI_Enhanced, ElvUI_EnhancedFriendsList, ElvUI_MicrobarEnhancement.
 * <a id='engbags'></a>**[engbags](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EngBags-5.1.zip>)** - AutoSorting Bags
 * <a id='ensidi-fai'></a>**[EnsidiaFails](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EnsidiaFails-r330.zip>)** - Reports in raid chat whenever a raid member "fails."  Type `/EnsidiaFails` to configure.
 * <a id='epgp-loot'></a>**[EPGP Lootmaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/epgp_lootmaster-0.6.52.zip>)** - Full loot distributing system for EPGP.
