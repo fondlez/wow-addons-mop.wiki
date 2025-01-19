@@ -182,6 +182,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Elephant](#elephant)
 * [Friend List Colors](#friend-lis-col)
 * [GlobalIgnoreList](#global-rel-c1q1)
+* [Have We Met?](#have-we-met)
 * [HoloFriends(continued)](#holofriends)
 * [IgnoreMore](#ignoremore)
 * [Immature](#immature)
@@ -561,7 +562,6 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Reforgerade](#reforgerade)
 
 ### <a name="tooltip"></a>Tooltip <a href="#toc" class="goToc">⇧</a>
-* [Have We Met?](#have-we-met)
 * [TinyTip](#tinytip)
 * [TinyTip Options](#tinytipoptions)
 * [TipTac](#tiptac)
