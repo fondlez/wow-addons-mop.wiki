@@ -186,7 +186,6 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [HoloFriends(continued)](#holofriends)
 * [IgnoreMore](#ignoremore)
 * [Immature](#immature)
-* [LFG Shout/Trade Shout](#lfgshout)
 * [MatureLanguageFilterOFF](#mature-uag-is0v)
 * [npc-silencer](#npc-sil-n88g)
 * [Paste](#paste)
@@ -358,6 +357,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 
 ### <a name="looking-for-group"></a>Looking for Group <a href="#toc" class="goToc">⇧</a>
 * [AutoRole](#autorole)
+* [LFG Shout/Trade Shout](#lfgshout)
 * **[LFR Advanced](#lfradvanced)**
 * [SafeQueue](#safequeue)
 
