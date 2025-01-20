@@ -601,6 +601,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Target Portrait Percent Health (Portrait Health)](#target-por-hea)
 * [UnitFramesImproved](#unitfr-imp-ne3z)
 * **[XPerl](#xperl)**
+* **[Z-Perl Unit Frames](#zperl)**
 
 ### <a name="class"></a>*Class* <a href="#toc" class="goToc">⇧</a>
 
@@ -1289,3 +1290,4 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 ### <a name="z"></a>Z <a href="#toc" class="goToc">⇧</a>
 
 * <a id='zomgbuffs'></a>**[ZOMGBuffs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/z/ZOMGBuffs-r217.zip>)** - All in one buffing mod for all classes.
+* <a id='zperl'></a>**[Z-Perl Unit Frames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/z/ZPerl_4.0.0.zip>)** - Perl, with Extra stuff. Much enchanced from Nymbia's Perl UnitFrames, and a complete replacement for Blizzard's default unit frames, including raid frames and raid tools, with little remaining of the original Nymbia code.
