@@ -537,7 +537,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Jamba](#jamba)
 * [LightHeaded](#lightheaded)
 * [Loremaster](#loremaster)
-* [QuestAnnouncer4](#questa-nce-hxcz)
+* [Quest Announce](#quest-ann)
 * [QuestCompletist](#questc-eti-msgk)
 * [QuestGuru](#questguru)
 * [QuestItemBar](#quest-ite-bar)
@@ -1115,7 +1115,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 ### <a name="q"></a>Q <a href="#toc" class="goToc">⇧</a>
 
 * <a id='quartz'></a>**[Quartz](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/Quartz-3.1.4-1-gd02546c.zip>)** - Modular casting bar.
-* <a id='questa-nce-hxcz'></a>**[QuestAnnouncer4](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestAnnouncer4.zip>)** - Sends a party message as you advance in a quest.
+* <a id='quest-ann'></a>**[Quest Announce](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestAnnounce-v5.4.2.zip>)** - designed to keep most anyone informed on the progression of your quests. It can be configured to announce to Say, Party, Guild, Officer, or /whisper someone directly via the default chat frame. It can also announce to the UIErrorsFrame and/or the RaidWarning frame for solo announcements. All of the configuration options can be set via Blizzard's standard options menu (command shortcut: `/qa`).
 * <a id='questc-eti-msgk'></a>**[QuestCompletist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestCompletist_v1.00.zip>)** - Enables you to see what quests you have completed, and what ones you have left to do.
 * <a id='questguru'></a>**[QuestGuru](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestGuru2.2.18-50400.zip>)** - Quest Log Enhancement
 * <a id='quest-ite-bar'></a>**[QuestItemBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/q/QuestItemBar-0.8.5.4.zip>)** - Automatically shows a bar with buttons for the quest items you possess. It looks similar to a standard action bar.
