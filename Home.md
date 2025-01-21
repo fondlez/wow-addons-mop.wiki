@@ -367,6 +367,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [EPGP Lootmaster](#epgp-loot)
 * [GrindLoot](#grindloot)
 * [HotLoot](#hotloot)
+* [Lootster](#lootster)
 * [Ouro Loot](#ouro-loot)
 * [Raid Roll](#raidroll)
 * **[RCLootCouncil](#rclootcouncil)**
@@ -1003,6 +1004,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='littlebuddha'></a>**[LittleBuddha](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LittleBuddha1-3-0.zip>)** - chat addon designed to do only one thing and do it well. It manages the flashing of the chat tabs when a new message is received. You can enable/disable tab flashing for a variety of channels. This comes in especially handy if you have multiple chat tabs to separate channels like I do. I have a tab called "Guild" just for guild chat and another called "Whispers" just for whispers and BattleNet chat. With flashing enabled I don't have to constantly check if something is typed. The tab will flash when I receive a message.
 * <a id='littlewigs'></a>**[LittleWigs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bigwigs-r12023-release-tauriwigs.zip>)** - Boss warnings for 5-man dungeons & scenarios. Depends on addon BigWigs (linked)
 * <a id='logger-hea-lit'></a>**[LoggerHeadLite](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LoggerHeadLite-r7.zip>)** - is a an automated combat logger for instances. It allows selecting specific instances. Commands: `/lh`, `/log`
+* <a id='lootster'></a>**[Lootster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Lootster-v3.3.2.zip>)** - a loot rolling interface that allows you to call for and capture loot roll, arbitrate ties and announce winner(s). In addition to managing simple rolls, it also manges various DKP styles, including the ability to automatically record points credited for attendance and debited for loot. For more information see the FAQ that is at the end of ##readme.htm## in the Lootster download. Commands: `/ls`
 * <a id='loremaster'></a>**[Loremaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Loremaster-002.zip>)** - Identifies quests for the Loremaster achievements that haven't yet been completed and helps you find them
 * <a id='lorti-ui'></a>**[Lorti UI](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Lorti_UI.zip>)** - Darkens default UI
 * <a id='loseco-l-onmj'></a>**[LoseControl](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LoseControl-5.41.zip>)** - Displays the duration of CC effects on your character
