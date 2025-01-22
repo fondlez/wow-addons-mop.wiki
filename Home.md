@@ -22,7 +22,7 @@
 8. If button is there, click it and make sure all the addons you installed are listed and make sure "Load out of date AddOns" is checked.
 9. If the button is NOT there, this means you did not install any addons properly.
 
-Common issue: if you downloaded your addon from a Github site, then you may need to rename the extracted folder and remove "-master" from it.
+Common issue: if you downloaded your addon from a Github site, then you may need to rename the extracted folder to remove the ending "-main" or "-master" from it.
 
 ### <a name="faq-addon-rules"></a>Have you installed an addon and it is not showing up in WoW?
 
