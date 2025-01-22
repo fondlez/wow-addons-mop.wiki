@@ -462,6 +462,8 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Advanced Trade Skill Window](#atsw)
 * [Archaeology Helper](#archae-hel)
 * **[Archy](#archy)**
+    * may sometimes cause performance drops or addon compatibility issues
+    * Alternatives: [Minimal Archeology](#min-arch)
 * [Bloodhound2](#bloodh-2-2e0h)
 * [Breakables](#breakables)
 * [FarmHud](#farmhud)
