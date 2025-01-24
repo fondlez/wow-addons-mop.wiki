@@ -24,7 +24,7 @@
 
 #### Common Issue
 
-If you downloaded your addon from a Github site usually via the green Code button instead of Releases, then you may need to move the **subfolders** of the extracted folder out into `\Interface\AddOns` or very occasionally to remove the ending "-main" or "-master" of the extracted folder. See below why:
+If you downloaded your addon from a Github site - usually via the green Code button instead of Releases - then you may need to move the **subfolders** of the extracted folder out into `\Interface\AddOns` or very occasionally to remove the ending "-main" or "-master" of the extracted folder. See below why:
 
 ### <a name="faq-addon-rules"></a>Have you installed an addon and it is not showing up in WoW?
 
