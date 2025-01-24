@@ -28,7 +28,7 @@ If you downloaded your addon from a Github site - usually via the green Code but
 
 ### <a name="faq-addon-rules"></a>Have you installed an addon and it is not showing up in WoW?
 
-**Rule 1:** Make sure that in each folder immediately below `Interface\AddOns` there already exists a `.toc` file in it. This is the addon folder.  
+**Rule 1:** Make sure that in each folder immediately below `Interface\AddOns` already exists a `.toc` file in it. This is the addon folder.  
 **Rule 2:** Make sure that this addon folder matches the name of the `.toc` file.
 
 <ins>Example</ins>
