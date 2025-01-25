@@ -410,6 +410,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Carbonite BETA (542a1)](#carbonite-542a1 "Supports extra features like more map icons in Pandaria, but may show errors")
 * [Chinchilla](#chinchilla)
 * [Coordinates](#coordinates)
+* [Cromulent](#cromulent)
 * [Accurate coordinates (DCoords)](#dcoords)
 * **[HandyNotes](#handynotes)**
 * [InFlight Taxi Timer (fondlez fix)](#inflight-fondlez)
@@ -849,6 +850,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='coordinates'></a>**[Coordinates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Coordinates-MoP5.4.2.zip>)** - Adds coordinates to the minimap and the world map
 * <a id='cosplay'></a>**[Cosplay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Cosplay-50400-1.zip>)** - Adds a button to undress the model in the Dressing room, which makes viewing some items easier (eg. Checking out some new pants if you wear a robe).
 * <a id='critline'></a>**[Critline](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Critline-r92.zip>)** - Saves your normal and critical records and flashes a message if you break the record.
+* <a id='cromulent'></a>**[Cromulent](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Cromulent-50400-1.zip>)** - Shows ZoneInfo on the World Map in a perfectly cromulent fashion.
 * <a id='ct-core'></a>**[CT_Mod](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CTMod-2014-05-16-v5.4.7.0.zip>)** - customizes your interface to include hotbars, buff timers, statistics recording, and much more. Includes: CT_BarMod, CT_BottomBar, CT_BuffMod, CT_Core, CT_ExpenseHistory, CT_Library, CT_MailMod, CT_MapMod, CT_PartyBuffs, CT_RaidAssist, CT_RaidAssist_MTPlayers, CT_Timer, CT_UnitFrames, CT_Viewport.
 * <a id='cursor-bar-0z4o'></a>**[CursorCastbar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CursorCastbar_2.5b.zip>)** - adds circular cast bar(s) to your mouse cursor.
 * <a id='cursor'></a>**[_Cursor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/_Cursor-5.4.8.4.zip>)** - Adds custom effects to your cursor.
