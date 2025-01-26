@@ -292,6 +292,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 ### <a name="database"></a>Database <a href="#toc" class="goToc">⇧</a>
 * [ItemLinker](#item-lin)
 * [Ludwig](#ludwig)
+* [MobInfo2](#mobinfo2)
 
 ### <a name="data-export"></a>Data Export <a href="#toc" class="goToc">⇧</a>
 * [Accountant Classic](#acc-clas)
@@ -1041,6 +1042,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='misspelled'></a>**[Misspelled](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Misspelled-r68.zip>)** - Watches your chat, flagging missplled words, and offering correctly spelled suggestions.
 * <a id='mistra-blo-q4bo'></a>**[MistrasDiabloOrbs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MistrasDiabloOrbs.zip>)** - Fully customizable Diablo Orbs, for WoW!
 * <a id='mizus-raid-tra'></a>**[Mizus RaidTracker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MizusRaidTracker-v0.54.18.zip>)** -  easy to use addon for tracking raids, loot and attendance. It provides solid automatic tracking functions, a simple to use GUI for modifying tracked data and a CTRaidTracker compatible data export.
+* <a id='mobinfo2'></a>**[MobInfo2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MobInfo2-r73.zip>)** - provides you with useful additional information about Mobs (ie. opponents/monsters). It adds new information to the game's Tooltip whenever you hover with your mouse over a mob. It also adds a numeric display of the Mobs health and mana (current and max) to the Mob target frame. It can also track kill counts and loot stats per mob and many other features.
 * <a id='mogit-full'></a>**[MogIt (all modules)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt-full-%5BAelobin%2BLombra%5D-3.3.2.zip>)** - Transmogrification Assistant. Modules: Accessories, Boutique, Cloth, Highlighter, Leather, Mail, OneHanded, Other, Plate, Ranged, TwoHanded, Wardrobe, WowHead.
 * <a id='mogit'></a>**[MogIt](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt-3.3.2.zip>)** - Transmogrification Assistant. Modules: Accessories, Cloth, Leather, Mail, OneHanded, Other, Plate, Ranged, TwoHanded.
 * <a id='mogit-bou'></a>**[MogIt Boutique](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt_Boutique.zip>)** - Requires MogIt! Shows all transmog sets!
