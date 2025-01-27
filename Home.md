@@ -93,6 +93,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 
 ### <a name="audio-and-video"></a>Audio and Video <a href="#toc" class="goToc">⇧</a>
 * [AudioX II](#audioxii)
+* [CameraPlus](#camera-plu)
 * [EpicMusicPlayer](#epicmu-lay-u5xf)
 * [Hear Kitty](#hear-kitty)
 * [WoWVid](#wowvid)
@@ -825,6 +826,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 ### <a name="c"></a>C <a href="#toc" class="goToc">⇧</a>
 
 * <a id='calend-key-fix'></a>**[CalendarKeyboardFixer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CalendarKeyboardFixer-1.1.4.zip>)** - Bug fix for the Blizzard calendar: prevents unexpected window closure while editing events
+* <a id='camera-plu'></a>**[CameraPlus](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CameraPlus_317.zip>)** - dedicated to all movie makers. It is a simple but powerful WoW addOn to make accurate and smoothy WoW movies! With CameraPlus you can switch into 'Movie mode' by selecting a binded key. When this movie mode is engaged, user defined specific WoW UI parts - like names, chat bubbles, combat texts... - can be shown or hidden and camera movements speed can be adjusted, so soft panoramic camera movements can be created at the desired speed. It also has full control over the max camera distance, increasing it from 15y to 25y base and up to distance max factor 3.
 * <a id='capping'></a>**[Capping](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Capping-5.4.003.zip>)** - Battleground timers and other goodies.
 * <a id='carbonite'></a>**[Carbonite (5106)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Carbonite-5106.zip>)** - a google style map replacement for world of World of Warcraft. Older, but safer version. It should have less errors, but may also have less features than later versions. Bug: Points of Interest like Inn, bank, Repair and others may not work on Pandaria map. Alternatives: [Carbonite BETA (542a1)](#carbonite-542a1)
 * <a id='carbonite-542a1'></a>**[Carbonite BETA (542a1)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CarboniteBETA-542a1.zip>)** - a google style map replacement for world of World of Warcraft. Supports extra features like more map icons in Pandaria, but may show errors
