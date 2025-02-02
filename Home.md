@@ -477,6 +477,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Gatherer](#gatherer)
 * **[GatherMate2](#gather-2-tio6)**
 * **[GatherMate2 Data](#gather-dat)**
+* [GathererMate2_Data - Carbonite Edition](#gather-dat-car)
 * [GatherNow](#gathernow)
 * [GemHelper](#gemhelper)
 * [Minimal Archeology](#min-arch)
@@ -928,6 +929,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='gatherer'></a>**[Gatherer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gatherer-4.4.1.zip>)** - Gatherer is an addon that allows you to remember your gathering locations and view them on either or all of your main map, your minimap, or in an onscreen display HUD. It also allows you to share your finds with your guild, raid or your friends.
 * <a id='gather-2-tio6'></a>**[GatherMate2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherMate2-1.27.zip>)** - Collects Herbs, Mines, Gas Clouds, Archaeology, Treasure and Fishing locations and adds them to the worldmap and minimap
 * <a id='gather-dat'></a>**[GatherMate2 Data](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherMate2_Data-v23.2.zip>)** - Requires GatherMate2! Database for gathering locations
+* <a id='gather-dat-car'></a>**[GathererMate2_Data - Carbonite Edition](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherMate2_Data_Carbonite-r1.zip>)** - 99% The original GatherMate2_Data. Only changes made were the removal of Gathermate2.lua, and changing the toc to require Carbonite instead of Gathermate2. Works with Carbonite for Node Imports (Herb/Mining)
 * <a id='gathernow'></a>**[GatherNow](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherNow-r60.zip>)** - Give logical progression of Mining, Herbalism & Skinning
 * <a id='geargrinder'></a>**[Gear Grinder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GearGrinder-r5.4.34.zip>)** - Keep track of your characters gearing progression by tracking the following in a compact tooltip: Bonus Roll tokens, Specific currencies, World Boss kills, and Raid completion progress
 * <a id='gemhelper'></a>**[GemHelper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GemHelper-5.4.2.zip>)** - Search, filter and craft gems in the game!
