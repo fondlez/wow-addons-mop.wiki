@@ -550,6 +550,9 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Jamba](#jamba)
 * [LightHeaded](#lightheaded)
 * [Loremaster](#loremaster)
+* [Loremaster](#loremaster)
+* [MonkeyBuddy](#monkey-bud)
+* [MonkeyQuest](#monkey-que)
 * [Quest Announce](#quest-ann)
 * [QuestCompletist](#questc-eti-msgk)
 * [QuestGuru](#questguru)
@@ -1057,6 +1060,8 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='mogit-hig'></a>**[MogIt Highlighter](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt_Highlighter-v1.1.zip>)** - will place a bright glowy border over items in your MogIt wishlist, making them easier to find.
 * <a id='mogit-set'></a>**[MogIt: SetTransmog](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MogIt_SetTransmog-1.2.0.zip>)** - Requires MogIt! Allows you to transmogrify your MogIt wishlist sets in one go, using the transmogrification UI. Adds MogIt sets to the existing outfit menu.
 * <a id='molinari'></a>**[Molinari](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Molinari-50400.30-Release.zip>)** - One-click Milling, Prospecting, Disenchanting and Lockpicking!
+* <a id='monkey-bud'></a>**[MonkeyBuddy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MonkeyBuddy_v2.9.17.zip>)** - allows you to easily configure your [MonkeyQuest](#monkey-que) with a nice config window instead of nasty slash commands. Just click on the little Monkey in the bottom right corner of the mini-map to open the window.
+* <a id='monkey-que'></a>**[MonkeyQuest](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MonkeyQuest_v2.9.24.zip>)** - displays quests and their objectives in a nice drag able frame in a very customizable way. For easy configuration, download [MonkeyBuddy](#monkey-bud)!
 * <a id='monktimers'></a>**[Monk Timers](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MonkTimers-1.25.zip>)** - Shows Cooldowns and Buffs for all Monk Specializations.
 * <a id='mousel-and-0tzt'></a>**[MouselookHandler](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MouselookHandler-v1.3.4.zip>)** - Allows controlling when mouselook is started and stopped.
 * <a id='mouseo-out-of-ran-poi'></a>**[Mouseover_Out_of_Range_Pointer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Mouseover_Out_of_Range_Pointer_1_0_3.zip>)** - When your grouped mouseover unit is out of range of spells, this addon displays an arrow beside your cursor pointing in their direction. There's an option in the Interface Options Panel to also show the arrow for units within the range of spells. The arrows are color coded. This will work with any raid frames, including the default raid frames.
