@@ -531,6 +531,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [ChocolateBar Broker Display](#chocol-bar)
 * [CT_Mod](#ct-core)
 * [eAlign Updated](#ealign-ted-lyho)
+* [Kong Automatic UI Hider](#kong-aut-ui-hid)
 * **[Leatrix_Plus](#leatri-plu-5rdh)**
 * [Minimalist](#minimalist)
 * [Titan](#titan)
@@ -1004,6 +1005,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='kibsit-vel-dsbw'></a>**[KibsItemLevel](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/KibsItemLevel_5.4.8.zip>)** - enhances Character and Inspection panes by adding item level next to each item, gems, relics, and enchants, or placeholders if missing, average item level.
 * <a id='killshot'></a>**[Killshot](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/Killshot-v6.00.zip>)** - Killingblow notification for Raid, Party, Guild, BG and Arena.
 * <a id='kkonfersk'></a>**[KKonferSK](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/KKonferSK-r544.zip>)** - Suicide Kings loot distribution system.
+* <a id='kong-aut-ui-hid'></a>**[Kong Automatic UI Hider](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/Kong_v1.6a.zip>)** - can fade out pieces of the user interface (Minimap, PlayerFrame, Recount, etc.) and then automatically show them again when moused-over, entering combat, or any of several other user-specified conditions are met. Commands: `/kong`.
 * <a id='kui-nam-6u34'></a>**[Kui_Nameplates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/k/Kui_Nameplates-242.zip>)** - Prettier, lightweight, configurable nameplates.
 
 ### <a name="l"></a>L <a href="#toc" class="goToc">⇧</a>
