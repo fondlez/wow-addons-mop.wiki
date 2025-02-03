@@ -550,7 +550,6 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Jamba](#jamba)
 * [LightHeaded](#lightheaded)
 * [Loremaster](#loremaster)
-* [Loremaster](#loremaster)
 * [MonkeyBuddy](#monkey-bud)
 * [MonkeyQuest](#monkey-que)
 * [Quest Announce](#quest-ann)
