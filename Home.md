@@ -576,6 +576,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 ### <a name="talents-and-reforging"></a>Talents and Reforging <a href="#toc" class="goToc">⇧</a>
 * [ReforgeLite](#reforg-e-0rlj)
 * [Reforgerade](#reforgerade)
+* [TalentMacros](#talent-mac)
 
 ### <a name="tooltip"></a>Tooltip <a href="#toc" class="goToc">⇧</a>
 * [TinyTip](#tinytip)
@@ -1238,6 +1239,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 ### <a name="t"></a>T <a href="#toc" class="goToc">⇧</a>
 
 * <a id='tab-add'></a>**[Tabard Addict](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TabardAddict-2.21.zip>)** - Shows which tabards you have equipped on your way to meeting the various tabard collection achievements.
+* <a id='talent-mac'></a>**[TalentMacros](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TalentMacros-r16.zip>)** - automagical macros for each talent tier. Commands: `/talentmacros`.
 * <a id='targetcharms'></a>**[Target Charms](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TargetCharms.zip>)** - places a floating frame for easy and quick access to assigning charms/raid icons to targets.
 * <a id='target-cla-ico'></a>**[Target Class Icon](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TargetClassIcon-5.4-1.1.zip>)** - Adds class, spec, creature type and faction info to the target frame.
 * <a id='target-per'></a>**[Target Percent](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TargetPercent-v3.12.zip>)** - Adds a health percentage to the Blizzard target, focus target & boss target frames.
