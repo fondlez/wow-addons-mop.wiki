@@ -240,7 +240,6 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [NugComboBar](#nugcom-r-zkjy)
 * [NugRunning](#nugrunning)
 * **[Omen Threat Meter](#omen)**
-* **[OmniBar (ManneN1 backport)](#omniba-mannen1)**
 * **[OmniCC](#omnicc)**
 * [Parrot](#parrot)
 * [Ovale](#ovale)
@@ -518,7 +517,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [LoseControl](#loseco-l-onmj)
 * [MrTarget](#mrtarget)
 * [NameplateCooldowns](#namepl-ool-b7vs)
-* [OmniBar-MOP](#omnibar-mop) ${\textsf{\color{green}[external link]}}$
+* [OmniBar-MoP (ManneN1 backport)](#omniba-mannen1)
 * [PvP Score Board](#pvp-sco-boa)
 * [PVPSound](#pvpsound)
 * [SafeQueue](#safequeue)
@@ -706,8 +705,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
     * a small window which tracks gold & items looted and determines items values based upon pricing sources selected. Useful for farming and determining gold per hour earned. The addon can use Auctionator, TradeSkillMaster4, and Aux as price sources. Also tracks and displays instance resets & lock time.
 * <a id='masque-skins'></a>Masque Skins: https://github.com/SFX-WoW/Masque/wiki/Skin-List
     * in-progress list of skins that are available for [Masque](#masque)
-* <a id='omnibar-mop'></a>OmniBar-MoP (ManneN1 backport) - https://github.com/ManneN1/OmniBar-MoP
-    * an extremely lightweight addon that tracks enemy cooldowns. Now for MoP! Commands: `/ob`
+* OmniBar-MoP (ManneN1 backport) - https://github.com/ManneN1/OmniBar-MoP
 * Simulation Craft addon (kennipj backport) - https://github.com/kennipj/SimulationCraft-Addon-5.4.8
 * Skada for MoP Revisited - https://github.com/bkader/Skada-MoP/
 * WeakAuras2 (Maczuga backport) - https://github.com/Maczuga/WeakAuras2-MoP
