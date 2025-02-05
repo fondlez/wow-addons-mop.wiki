@@ -138,8 +138,10 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Ailo](#ailo)
 * [Angry Assignments](#angry-assignments)
 * [BigBrother](#big-bro)
-* **[BigWigs](#bigwigs)**
+* **[BigWigs](#bigwigs)** - **Get This One!**
 * [BossesKilled](#bosses-kil)
+* [DBM - Deadly Boss Mods (core + Webby fix)](#dbm-core-webby)
+* [DBM - Deadly Boss Mods (pack + Webby fix)](#dbm-pack-webby)
 * [DreadSprayVR](#dreads-vr-j8sy)
 * [DXE](#dxe)
 * [ExRT](#exrt)
@@ -500,6 +502,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [BG Spy](#bgspy)
 * **[BigDebuffs (ManneN1 backport)](#big-deb-mannen1)**
 * [Capping](#capping)
+* [DBM - PvP Mods (Requires Deadly Boss Mods)](#dbm-pvp)
 * [DontCast](#dontcast)
 * [DRTracker (Standalone)](#drtracker)
 * [FocusInterruptSounds](#focus-int-sou)
@@ -800,7 +803,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='bgspy'></a>**[BG Spy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BGSpy-1.2.6.zip>)** - enemy team talent specialization reader and reporter for use in battlegrounds. Full team listing and specific role listing is supported.
 * <a id='big-bro'></a>**[BigBrother](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BigBrother-ace3dev-r359.zip>)** - Checks Raid Buffs, Flasks, Auras and Consumables, and displays them in a compact format. Provides tunable raid alerts to chat about taunts, threat misdirects, cc breakage, rezzes, dispells, and cast interrupts.
 * <a id='big-deb-mannen1'></a>**[BigDebuffs (ManneN1 backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BigDebuffs-v6.4-%5BManneN1%5D.zip>)** - an extremely lightweight addon that hooks the Blizzard raid frames to increase the debuff size of crowd control effects. Additionally, it replaces unit frame portraits with debuff durations when important debuffs are present.
-* <a id='bigwigs'></a>**[BigWigs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bigwigs-r12023-release-tauriwigs.zip>)** - Modular, lightweight, non-intrusive approach to boss encounter warnings.
+* <a id='bigwigs'></a>**[BigWigs (TauriWigs)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bigwigs-r12023-release-tauriwigs.zip>)** - **Get This One!** Modular, lightweight, non-intrusive approach to boss encounter warnings. Includes LittleWigs addon
 * <a id='binder'></a>**[Binder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Binder.zip>)** - This addon lets you save your current keybinds as a profile, which you can name and optionally add a description to. These profiles are account-wide, allowing you to access them across any character on the same account. A particularly useful feature is the ability to auto-apply profiles based on your spec. If you name a profile after your spec (e.g., Shadow) or class-spec combination (e.g., Priest-Holy), that profile will automatically be applied when you switch to that spec.
 * <a id='bindpad'></a>**[BindPad](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BindPad_2.6.8.zip>)** - BindPad - Keybinding UI for Items, Spells and Macroes. Drag anything into BindPad's slot and click it to bind a key.
 * <a id='bit-spe-ato'></a>**[Bitten's SpellFlash: Atonement](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Atonement-50400.1.6.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash an atonement healer's rotation.
@@ -875,6 +878,9 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='daily-tam-che'></a>**[DailyTamerCheck](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DailyTamerCheck.zip>)** - Tracks the completion of daily tamer quests. Type `/dtc` or `/dtcheck` to show the frame.
 * <a id='xct-'></a>**[Dandruff xCT+](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/dandruff-xCT_3.7.1_5.4.8_.zip>)** - An Add-On that enhances and out-performs the default Floating Combat Text!
 * <a id='dcoords'></a>**[DCoords](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DCoords_TOK50001.zip>)** - a lightweight location & coordinates addon. Supports user interface, minimap, world map, mouse pointer coordinates. Commands: `/dc`
+* <a id='dbm-core-webby'></a>**[DBM - Deadly Boss Mods (core + Webby fix)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DBM-Core-5.4.19-33-g860edf6-%5Bwebby%5D.zip>)** - fight encounter helper for PvE, especially bosses in raids and dungeons. This is just the core addon and modules included with the core for Mists of Pandaria: Brawlers, DefaultSkin, DBM, Heart of Fear, MogushanVaults, Pandaria, Party-MoP, Scenario-MoP, SiegeOfOrgrimmar, TerraceOfEndlessSpring, ThroneOfThunder, WorldEvents. Fixed (by Webby): unit spell casting detection bug in DBM-HeartofFear.
+* <a id='dbm-pack-webby'></a>**[DBM - Deadly Boss Mods (pack + Webby fix)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DeadlyBossMods-5.4.19-33-g860edf6-%5Bwebby%5D.zip>)** - fight encounter helper for PvE, especially bosses in raids and dungeons. Includes the core addon and many additional modules: AQ20, AQ40, BaradinHold, BastionTwilight, BlackTemple, BlackwingDescent, Brawlers, BWL, ChamberOfAspects, Coliseum, DMF, DragonSoul, EyeOfEternity, FireLands, HeartOfFear, Hyjal, Icecrown, Karazhan, MoltenCore, MogushanVaults, Naxx, Onyxia, Outlands, Pandaria, Party-BC, Party-Cataclysm, Party-MoP, Party-WotLK, PvP, Scenario-MOP, Serpentshrine, SiegeOfOrgrimmar, Sunwell, TerraceOfEndlessSpring, TheEye, ThroneFourWinds, ThroneOfThunder, Ulduar, VoA, WorldEvents. Fixed (by Webby): unit spell casting detection bug in DBM-HeartofFear.
+* <a id='dbm-pvp'></a>**[DBM - PvP Mods (Requires Deadly Boss Mods)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DBM-PvP-r35.zip>)** - **Requires [DBM - Deadly Boss Mods](#dbm-core-webby)!** Adds support for PvP battlegrounds and arena to Deadly Boss Mods (DBM).
 * <a id='deathnote'></a>**[DeathNote](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DeathNote-v1.8b.zip>)** - Death analysis tool
 * <a id='decursive'></a>**[Decursive](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/Decursive-2.7.3.2.zip>)** - Afflictions display and cleaning for solo, group and raid with advanced filtering and priority system.
 * <a id='deep-dow-bel'></a>**[DeepDownBelow](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/d/DeepDownBelow.zip>)** - Type `/ddb` to open the main frame. Roguelike pve mini game based on wow's "kill - loot - wear" style. You can use your character model and class to kill mobs and drop wow armor pieces going from greys to epics! With 5 basic spells/abilities for each class and 15 levels, it's a great way to relax while waiting for bgs / lfd / raid etc. Each wow character has a unique ddb character that starts at level 1 using the wow character's model / class. Press the Esc key to hide the frame and then just type `/ddb` to open it again. No need to save your progress manually, when you close the game or `/reload` it saves your progress automatically. If you don't like how your character's progressing, you can reset it and start over!
