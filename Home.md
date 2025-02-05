@@ -1283,7 +1283,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 ### <a name="v"></a>V <a href="#toc" class="goToc">⇧</a>
 
 * <a id='vanas-kos'></a>**[Vanas KoS](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/v/VanasKoS-4.45.zip>)** - Kill-on-Sight notifier, that uses every possibility, to detect nearby KoS targets, and notifies the user in different ways. Additionally it records PvP-Stats in outdoor PvP and shows these in the tooltip (configurable). 
-* <a id='vexpower'></a>**[Vex Power](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/v/vexpower-v1.17.zip>)** - shows every powertype as an energybar. It also shows ComboPoints or similar important and trackable class/spec specific alternative-power and buffs.
+* <a id='vexpower'></a>**[Vex Power](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/v/vexpower-v1.17.zip>)** - shows every powertype as an energybar. It also shows combo points or similar important and trackable class/spec specific alternative-power and buffs.
 * <a id='vial'></a>**[VialCooldowns](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/v/VialCooldowns_1.5.3.zip>)** - show all the cooldowns of an enemy above their nameplates. The addon has a small config near the top of Vial.lua for changing iconsize, x y offsets and the font.
 * <a id='vuhdo'></a>**[VuhDo](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/v/VuhDo_3.53.zip>)** - Raid Frames providing click-heal functionality, buff and debuff control, main tank management and much more
 
