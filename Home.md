@@ -496,6 +496,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Ability Team Tracker (ATT) (SushiWoW backport)](#abilit-tea-tra-sushiwow)
 * [Afflicted](#afflicted)
 * [ArenaSpy](#arena-spy)
+* [Atemi](#atemi)
 * [BattlegroundTargets](#bat-tar)
 * [BG Spy](#bgspy)
 * **[BigDebuffs (ManneN1 backport)](#big-deb-mannen1)**
@@ -512,6 +513,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * **[GladiusEx](#gladius-ex)**
 * [GladiusMoP](#gladius-mop)
 * [H.H.T.D. (Healers-Have-To-Die)](#healer-ve--zo72)
+* [Icicle (rainbowdashx port)](#icicle-rai)
 * [Juked](#juked)
 * [Last Second Diminishing Returns Display](#last-sec)
 * [LoseControl](#loseco-l-onmj)
@@ -752,6 +754,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='ark'></a>**[ArkInventory](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ArkInventory-3.03.36.zip)** - bag addon showing items from all characters.
 * <a id='ark-aut-loo-bop'></a>**[ArkAutoLootBoP](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/ArkAutoLootBoP-1.11.zip>)** - Allows you to loot BoP items without prompting when not in a group or raid.
 * <a id='armory'></a>**[Armory](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Armory-v11.2.1.zip)** - Provides an overview of equipment, stats, inventory, professions, quests, spells and more for all your characters
+* <a id='atemi'></a>**[Atemi](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atemi-0.5.0.zip>)** - a flexible enemy cooldown tracker atop of their nameplates. Though, while there are already some addons achieving the same, Atemi is configurable and more modular for future work and inventions.
 * <a id='atlas'></a>**[Atlas](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_v1.26.02.zip>)** - Instance Map Browser
 * <a id='atlasbattlegrounds'></a>**[Atlas Battlegrounds](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_Battlegrounds_v1.26.00.zip)** - battleground maps.
 * <a id='atlasbc'></a>**[Atlas Burning Crusade](https://github.com/fondlez/wow-addons-mop/raw/main/addons/a/Atlas_BurningCrusade_v1.26.00.zip)** - Burning Crusade dungeon maps.
@@ -990,6 +993,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 
 * <a id='inspectfix'></a>**[!InspectFix](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/_InspectFix-4.4.2.zip>)** - Fixes some bugs that arise in the Blizzard UI while inspecting characters
 * <a id='icehud'></a>**[IceHUD](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/IceHUD-r20140428233844.zip>)** - Another HUD addon
+* <a id='icicle-rai'></a>**[Icicle (rainbowdashx port)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/Icicle-1.0-%5Brainbowdashx%5D.zip>)** - Adds enemy cooldowns to their nameplates! In cases where spells have variable cooldown times I've used the lowest possible that I'm aware of, So please remember that in some cases the cooldown shown is a guideline not concrete. Icicle uses the combat log so if cooldowns are used out of its range or are otherwise hidden from it they will not show up. Commands: `/icicle`
 * <a id='idtip'></a>**[idTip](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/idTip-6.1.3.zip>)** - Adds IDs to the ingame tooltips.
 * <a id='ignoremore'></a>**[IgnoreMore](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/IgnoreMore-r59.zip>)** - Ignore more than 49 people, autoshared between your alts
 * <a id='ilvlr'></a>**[iLvLr](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/i/iLvLr-2.1.102.zip>)** - Tool to help gearing a character
