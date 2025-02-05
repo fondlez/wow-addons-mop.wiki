@@ -458,7 +458,6 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 ### <a name="nameplates"></a>Nameplates <a href="#toc" class="goToc">⇧</a>
 * [Aloft](#aloft)
 * [Kui_Nameplates](#kui-nam-6u34)
-* [NameplateCooldowns](#namepl-ool-b7vs)
 * [PlateBuffs](#platebuffs)
 * [pNameplates](#pnameplates)
 * **[TidyPlates](#tidyplates)**
@@ -518,6 +517,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Last Second Diminishing Returns Display](#last-sec)
 * [LoseControl](#loseco-l-onmj)
 * [MrTarget](#mrtarget)
+* [NameplateCooldowns](#namepl-ool-b7vs)
 * [PvP Score Board](#pvp-sco-boa)
 * [PVPSound](#pvpsound)
 * [SafeQueue](#safequeue)
