@@ -519,6 +519,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [SafeQueue](#safequeue)
 * [sArena](#sarena)
 * [SaySapped](#saysapped)
+* [SpellAlerter (5.1)](#spell-ale-51)
 * [Spy](#spy)
 * [Vanas KoS](#vanas-kos)
 * [VialCooldowns](#vial)
@@ -1225,6 +1226,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='sorha-questlog'></a>**[SorhaQuestLog](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SorhaQuestLog-r106.zip>)** - allows the display of quests and achievements on the screen in a configurable way
 * <a id='spamal'></a>**[Spamalyzer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Spamalyzer-5.4.1.1-2-g80eb116.zip>)** - monitors and collects data for traffic on the AddOn communication channels in order to help identify AddOns which are sending unnecessary or excessive traffic.
 * <a id='spartanui'></a>**[SpartanUI](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpartanUI-3.2.1.zip>)** - User Interface combining elegant artwork with well designed features.
+* <a id='spell-ale-51'></a>**[SpellAlerter (5.1)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpellAlerter-v2.15a.zip>)** - a basic spell alert mod based off the original SpellAlert mod. Features: Add any spell and ability you want to be alerted to; Three filters: Enemy Spellcasts, Enemy Buffs, and Friendly Debuffs; Additional filtering for players only (reduces spam from things such as Mirror Image); Each alert can have its own sound play. It's similar to making triggers in MSBT but a lot more simplified. Commands: `/sa` or `/spellalerter`. 
 * <a id='spellflash'></a>**[SpellFlash](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpellFlash-6.10.zip>)** - makes suggestions of what spell you may want to cast next by flashing on top of the spell buttons. A type of rotation or action priority helper.
 * <a id='spell-spy'></a>**[SpellSpy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpellSpy10.10.26.zip>)** - A Spell Brower Addon. With this addon you can lookup and browse all spells in World of Warcraft. Commands: `/ss`
 * <a id='spell-ste'></a>**[SpellStealer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpellStealer-v1.83.zip>)** - pops up a small frame with a list of stealable buffs on your current target, it will only show up when the target is an enemy and has buffs you can steal. It will also print in your main chatframe a link to the spell you stole in the format of 'You have stolen [spell] from <target>.'
