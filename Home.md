@@ -222,6 +222,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [ErrorMonster](#errorm-er-wqgp)
 * [ExtraCD](#extracd)
 * [ForteXorcist](#fortexorcist)
+* [Galvin's UnitBars](#galvin-uni)
 * [Gnosis](#gnosis)
 * **[GTFO](#gtfo)**
 * [IceHUD](#icehud)
@@ -931,7 +932,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='friendsshare'></a>**[FriendsShare Resurrection](https://github.com/fondlez/wow-addons-mop/raw/main/addons/f/FriendsShare-25.zip)** - an addOn that lets you keep the same friends list across characters, on a per server basis.
 
 ### <a name="g"></a>G <a href="#toc" class="goToc">⇧</a>
-
+* <a id='galvin-uni'></a>**[Galvin's UnitBars](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GalvinUnitBars-3.01_beta.zip>)** - a resource tracking addon. Tracks things like mana, combo points, chi, etc. 
 * <a id='gatherer'></a>**[Gatherer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/Gatherer-4.4.1.zip>)** - Gatherer is an addon that allows you to remember your gathering locations and view them on either or all of your main map, your minimap, or in an onscreen display HUD. It also allows you to share your finds with your guild, raid or your friends.
 * <a id='gather-2-tio6'></a>**[GatherMate2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherMate2-1.27.zip>)** - Collects Herbs, Mines, Gas Clouds, Archaeology, Treasure and Fishing locations and adds them to the worldmap and minimap
 * <a id='gather-dat'></a>**[GatherMate2 Data](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/g/GatherMate2_Data-v23.2.zip>)** - Requires GatherMate2! Database for gathering locations
