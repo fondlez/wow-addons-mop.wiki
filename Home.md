@@ -144,7 +144,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [DBM - Deadly Boss Mods (pack + Webby fix)](#dbm-pack)
 * [DreadSprayVR](#dreads-vr-j8sy)
 * [DXE](#dxe)
-* [ExRT](#exrt)
+* [ExRT (fondlez fix)](#exrt)
 * [Gear Grinder](#geargrinder)
 * [KKonferSK](#kkonfersk)
 * [LittleWigs](#littlewigs)
@@ -921,7 +921,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='event-tra-fondlez'></a>**[EventTracker (fondlez port)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/EventTracker-1.1.0-fondlez.zip>)** - allows you to view detailed information on tracked (programming) events. Command: `/et`
 * <a id='examiner'></a>**[Examiner](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/Examiner14.05.24.zip>)** - check other players gear, talents, achievements, honor and arena team details. When you inspect someone, it will show a stat summery of all their equipped gear combined. Please note that these values are from gear alone, and will not include bonuses from buffs, talents or normal base stats.
 * <a id='ext-ven-ui'></a>**[Extended Vendor UI](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExtVendor_1-5-4.zip>)** - Extends the merchant interface for easier browsing.
-* <a id='exrt'></a>**[ExRT](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExRT2567.zip>)** - Exorsus Raid Tools, later known as Method Raid Tools (MRT). Modules: Raid cooldowns, Fight log (damage, healing, auras, spells, power, segments, combat time), Raid Inspect (equipment, talents and glyphs, other info), Notes (send to players, draft support, marks, class icons and colors), Raid Check (ready check, check food, check flask), Invite tools, Marks Bar (raid target marks, world markers), Timers (pull, afk, custom and combat start), Bonus loot, Raid loot, Classes (chat spell links), Bossmods, Encounter statistics.
+* <a id='exrt'></a>**[ExRT (fondlez fix)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExRT-2838-%5Bfondlez%5D.zip>)** - Exorsus Raid Tools, later known as Method Raid Tools (MRT). Modules: Raid cooldowns, Fight log (damage, healing, auras, spells, power, segments, combat time), Raid Inspect (equipment, talents and glyphs, other info), Notes (send to players, draft support, marks, class icons and colors), Raid Check (ready check, check food, check flask), Invite tools, Marks Bar (raid target marks, world markers), Timers (pull, afk, custom and combat start), Bonus loot, Raid loot, Classes (chat spell links), Bossmods, Encounter statistics. Fixed: LibSharedMedia-3.0 optional dependency load error.
 * <a id='extrabar'></a>**[ExtraBar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExtraBar_v0.7.16.zip>)** - Adds an extra moveable bar of buttons to the interface without changing the existing bars
 * <a id='extracd'></a>**[ExtraCD](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/e/ExtraCD-1.2.3.zip>)** - Internal Cooldowns (ICD) of talents, items (especially trinkets) and enchants.
 
