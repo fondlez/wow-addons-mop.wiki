@@ -164,6 +164,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [SavedInstances](#savedi-nce-bzno)
 * [ShaOfFearAssist](#shaoff-ssi-z5ps)
 * [SimpleRaidTargetIcons](#simple-tar-h7qf)
+* [Track Cooldowns](#track-coo)
 * [World Boss Status](#world-bos-sta)
 
 ### <a name="buffs-and-debuffs"></a>Buffs and Debuffs <a href="#toc" class="goToc">⇧</a>
@@ -1287,6 +1288,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='topfit'></a>**[TopFit](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TopFit-5.3v1.zip>)** - Gear Optimization made easy
 * <a id='totalrp'></a>**[TotalRP](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/totalRP3_build_5.zip>)** - aims to be the best way to customize, describe and drive your role-play interactions
 * <a id='totemt-s-y9qi'></a>**[TotemTimers](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TotemTimers-11.0.18.zip>)** - Show timers for totems and shaman spells (duration, cooldown).
+* <a id='track-coo'></a>**[Track Cooldowns](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TrackCooldowns-v2.6.5.zip>)** - tracks and displays raid/party cooldowns. Commands: `tc`
 * <a id='trade-for'></a>**[TradeForwarder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TradeForwarder-2.21.zip>)** - The trade channel version of LFGForwarder, which will let you see trade channel wherever you are.
 * <a id='trade-ski-dw'></a>**[TradeSkillDW](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TradeSkillDW1.94.zip>)** - Lightweight tradeskill double wide window with profession's tabs.
 * <a id='trade-ski-inf'></a>**[TradeSkillInfo](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/t/TradeSkillInfo-r664.zip>)** - gives you all the information that you need about tradeskills, including the ones that your character cannot craft.
