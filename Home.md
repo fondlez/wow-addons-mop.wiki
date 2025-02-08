@@ -142,6 +142,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Blood Legion Cooldown](#blood-leg-coo)
 * [BLT Raid Cooldowns](#blt-rai-coo)
 * [BossesKilled](#bosses-kil)
+* [Cooldown Used](#cool-use)
 * [DBM - Deadly Boss Mods (core + Webby fix)](#dbm-core)
 * [DBM - Deadly Boss Mods (pack + Webby fix)](#dbm-pack)
 * [DBM - SpellTimers (Requires Deadly Boss Mods)](#dbm-spe-tim)
@@ -869,6 +870,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='compac-d-pt0i'></a>**[CompactRaid](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CompactRaid_3.83.zip>)** - an addon that simply answers "Yes" to your question, it greatly improves the Blizzard's default raid frame UI to make it become compatitive with, if not better than, any other third-party raid frame UI.
 * <a id='cooldo-but'></a>**[CooldownButtons](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CooldownButtons-3.1.1.zip>)** - Shows simple Buttons for your Cooldowns. Monitor all active Item or Spell(incl. Pet) Cooldowns as Buttons. 
 * <a id='cooldo-unt-gehb'></a>**[CooldownCount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CooldownCount-v5.2.zip>)** - Display Cooldown Count of Spell Icon and Item
+* <a id='cool-use'></a>**[Cooldown Used](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CDUsed-v5.2.zip>)** - an addon that monitors many spell casts from your party/raid members (mostly, special spells with long cooldown), like Shield Wall, Rebirth, Guardian Spirit... Commands: `/cu`
 * <a id='coolline'></a>**[CoolLine](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/CoolLine-5.4.001.zip>)** - Shows cooldowns on a single bar.
 * <a id='coordinates'></a>**[Coordinates](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Coordinates-MoP5.4.2.zip>)** - Adds coordinates to the minimap and the world map
 * <a id='cosplay'></a>**[Cosplay](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/c/Cosplay-50400-1.zip>)** - Adds a button to undress the model in the Dressing room, which makes viewing some items easier (eg. Checking out some new pants if you wear a robe).
