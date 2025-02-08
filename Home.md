@@ -150,6 +150,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [DXE](#dxe)
 * [ExRT (fondlez fix)](#exrt)
 * [Gear Grinder](#geargrinder)
+* [Hermes](#hermes)
 * [KKonferSK](#kkonfersk)
 * [LittleWigs](#littlewigs)
 * [Mizus RaidTracker](#mizus-raid-tra)
@@ -991,6 +992,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='healium'></a>**[Healium](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Healium-v_2.1.13.zip>)** - A healing user-interface addon that provides up to 15 customizable buttons next to each party or raid members name. Based on FB Healbox.
 * <a id='hear-kitty'></a>**[Hear Kitty](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HearKitty-MoP-1.5.3.zip>)** - plays soothing and distinct orchestral sounds as you gain and spend your combat resources.  It's like having your own theme music!  You'll hear tones as you gain combo points or stacks of your buffs, and when you hear the final note played, you'll know it's time for a finishing move.  Never watch for little red dots or buff stacks again!
 * <a id='hekili'></a>**[Hekili Priority Helper](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Hekili-r77.zip>)** - ability priority helper addon that recommends several steps into the future. It uses a SimulationCraft-like action priority list (APL) to recommend the next ability to use. Only currently supports: Elemental and Enhancement Shaman.
+* <a id='hermes'></a>**[Hermes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/hermes-v2.5.8.zip>)** - tracks your raid's cooldowns, and displays them using configurable buttons or bars. What's unique about Hermes is it's ability to tell you who "does" and "does not" have a particular cooldown available. If you're a raid leader, healer, tank or anyone who has to coordinate cooldowns, you'll appreciate the approach Hermes takes. Also tracks cooldowns of non-Hermes users using its Spell Monitor.
 * <a id='hide-party'></a>**[HideParty](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HideParty-5.4.2.zip>)** - allows a user to hide various parts of the default WoW user interface. HideParty has an interface options menu. Type `/hp` options to open the options menu. 
 * <a id='higher-hot-key'></a>**[Higher HotKey](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/Higher_HotKey_1_0_1.zip>)** - raises the hotkey text above cooldowns, flashing borders and other stuff like OmniCC. The upshot is your hotkeys always appear topmost on action buttons.
 * <a id='holofriends'></a>**[HoloFriends (continued)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/h/HoloFriends-v0.482b-5.4.8.zip>)** - implements an extended friends window in WoW to offer you a better management of your friends and ignores.
