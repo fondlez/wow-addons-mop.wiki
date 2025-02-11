@@ -156,6 +156,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Hermes](#hermes)
 * [KKonferSK](#kkonfersk)
 * [LittleWigs](#littlewigs)
+* [MagicMarker (fondlez fix)](#magic-mar)
 * [Magic Targets](#magic-tar)
 * [MarkingBar](#markin-bar)
 * [Mizus RaidTracker](#mizus-raid-tra)
@@ -1058,6 +1059,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 
 * <a id='macrot-it-3xwd'></a>**[MacroToolkit](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MacroToolkit-v5.4.0.4.zip>)** - Enhanced macro frame with additional tools
 * <a id='magenuggets'></a>**[Mage Nuggets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MageNuggets-3.42.zip>)** - Mage Nuggets is a mage utility with many useful nuggets to make the lives of mages easier.
+* <a id='magic-mar'></a>**[MagicMarker (fondlez fix)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MagicMarker-1.0.193-%5Bfondlez%5D.zip>)** -  lets you easily classify and mark mobs simply by moving the mouse over them while pressing a modifier key. This allows incredibly fast marking of trash groups. Although not necessary for the addon to function, you can configure the priority and crowd control methods you wish to use on a per mob basis. You can also customize the marks to use for tank targets and each crowd control method. This allows for consistent marking of targets to tank and crowd control in raid and party situations. Fixed: UI and library errors for MoP.
 * <a id='magicrunes'></a>**[Magic Runes](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MagicRunes-r96.zip>)** - Deathknight Rune Display.
 * <a id='magic-tar'></a>**[Magic Targets](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MagicTargets-r117.zip>)** - simple set of frames that shows the current targets of the members raid or party. It's meant primarily for use in raiding to keep track of all the mobs currently engaged in combat. Note: The bars are not clickable. Due to the secure templates added in WoW 2.0, this is no longer possible. PvP specific addons get around this limitation by making macros that target players by name. Since NPC names are not unique, this is not a viable solution for Magic Targets.
 * <a id='mailminder'></a>**[MailMinder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MailMinder-5.2.0-1.0-1-ge953615.zip>)** - Records mail when visiting the mailbox to make keeping track of mail and expiration dates easy.
