@@ -1,7 +1,7 @@
 <!-- ToC begin -->
 <a name="toc"></a>
 
-- [World of Warcraft  Mists of Pandaria 5.4.8 Addons](#world-of-warcraft--mists-of-pandaria-548-addons)
+- [World of Warcraft  Mists of Pandaria 5.4.8 Addons](#world-of-warcraft-mists-of-pandaria-548-addons)
   - [Browse by Category](#browse-by-category)
     - [Achievements](#achievements)
     - [Action Bars](#action-bars)
