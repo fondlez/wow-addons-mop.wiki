@@ -3,7 +3,7 @@
 ## <a name="action-bars"></a>Action Bars
 
 ### Addons: Omnicc and WeakAuras cooldown text conflict resolution
-#### *How can I see Omnicc's cooldown text everywhere, except when in WeakAuras where I want full control?*
+#### *How can I disable Omnicc cooldown text in WeakAuras, but keep its animation sweep?*
 
 1. Enter Omnicc addon settings, Display tab and disable/uncheck the Default group's `Enable cooldown text` option.
 2. Create a new group, e.g. called "ActionBars".
