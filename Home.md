@@ -1,4 +1,4 @@
-# <a name="world-of-warcraft--mists-of-pandaria-548-addons"></a>World of Warcraft Mists of Pandaria 5.4.8 Addons <a href="#toc" class="goToc">⇧</a>
+# <a name="world-of-warcraft-mists-of-pandaria-548-addons"></a>World of Warcraft Mists of Pandaria 5.4.8 Addons <a href="#toc" class="goToc">⇧</a>
 
 <!-- ToC begin -->
 <a name="toc"></a>
