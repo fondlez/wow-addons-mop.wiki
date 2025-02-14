@@ -17,6 +17,4 @@ BT4Button
 ```
 This will show Omnicc cooldown text on all Blizzard action bars and anything directly compatible with Blizzard action bar naming, e.g. the Dominos addon, plus the Bartender4 addon.
 
-##### Images
-* [Screenshot 1](https://github.com/user-attachments/assets/c8066b16-97ab-4278-bf59-ffca20218056)
-* [Screenshot 2](https://github.com/user-attachments/assets/20bfde81-af87-451c-aceb-edc7a3b95a63)
+##### Images: [1](https://github.com/user-attachments/assets/c8066b16-97ab-4278-bf59-ffca20218056) [2](https://github.com/user-attachments/assets/20bfde81-af87-451c-aceb-edc7a3b95a63)
