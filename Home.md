@@ -139,7 +139,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Ailo](#ailo)
 * [Angry Assignments](#angry-assignments)
 * [BigBrother](#big-bro)
-* **[BigWigs](#bigwigs)** - **Get This One!**
+* **[BigWigs (TauriWigs edition)](#bigwigs)** - **Get This One!**
 * [Blood Legion Cooldown](#blood-leg-coo)
 * [BLT Raid Cooldowns](#blt-rai-coo)
 * [BossesKilled](#bosses-kil)
@@ -709,6 +709,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * Ability Team Tracker(ATT) (SushiWoW backport) - https://github.com/SushiWoW/MoP-ATT
 * All The Things (Maczuga backport) - https://github.com/Maczuga/AllTheThings-MoP
 * BigDebuffs (ManneN1 backport) - https://github.com/ManneN1/BigDebuffs-MoP
+* BigWigs (TauriWigs edition) - https://github.com/Tauri-WoW-Community-Devs/tauriwigs
 * Details (vaniron backport) - https://github.com/vaniron/MoP-Details
 * ElvUI (Apollyonn backport): https://github.com/ElvUI-MoP/ElvUI-5.4.8
 * Immersion (SushiWoW backport) - https://github.com/SushiWoW/MoP-Immersion
@@ -815,7 +816,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * <a id='bgspy'></a>**[BG Spy](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BGSpy-1.2.6.zip>)** - enemy team talent specialization reader and reporter for use in battlegrounds. Full team listing and specific role listing is supported.
 * <a id='big-bro'></a>**[BigBrother](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BigBrother-ace3dev-r359.zip>)** - Checks Raid Buffs, Flasks, Auras and Consumables, and displays them in a compact format. Provides tunable raid alerts to chat about taunts, threat misdirects, cc breakage, rezzes, dispells, and cast interrupts.
 * <a id='big-deb-mannen1'></a>**[BigDebuffs (ManneN1 backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BigDebuffs-v6.4-%5BManneN1%5D.zip>)** - an extremely lightweight addon that hooks the Blizzard raid frames to increase the debuff size of crowd control effects. Additionally, it replaces unit frame portraits with debuff durations when important debuffs are present.
-* <a id='bigwigs'></a>**[BigWigs (TauriWigs)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bigwigs-r12023-release-tauriwigs.zip>)** - **Get This One!** Modular, lightweight, non-intrusive approach to boss encounter warnings. Includes LittleWigs addon
+* <a id='bigwigs'></a>**[BigWigs (TauriWigs edition)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bigwigs-r12023-release-tauriwigs.zip>)** - **Get This One!** Modular, lightweight, non-intrusive approach to boss encounter warnings. Includes LittleWigs addon
 * <a id='binder'></a>**[Binder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Binder.zip>)** - This addon lets you save your current keybinds as a profile, which you can name and optionally add a description to. These profiles are account-wide, allowing you to access them across any character on the same account. A particularly useful feature is the ability to auto-apply profiles based on your spec. If you name a profile after your spec (e.g., Shadow) or class-spec combination (e.g., Priest-Holy), that profile will automatically be applied when you switch to that spec.
 * <a id='bindpad'></a>**[BindPad](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BindPad_2.6.8.zip>)** - BindPad - Keybinding UI for Items, Spells and Macroes. Drag anything into BindPad's slot and click it to bind a key.
 * <a id='bit-spe-ato'></a>**[Bitten's SpellFlash: Atonement](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/BittensSpellFlash_Atonement-50400.1.6.zip>)** - Requires Spellflash addon! Replaces Blizzard's default proc highlighting to flash an atonement healer's rotation.
@@ -1048,7 +1049,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='lib-shared-med'></a>**[LibSharedMedia-3.0](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LibSharedMedia-3.0-r87.zip>)** - library for shared handling of media data (fonts, sounds, textures, ...) between addons. Usually not required except by addon authors.
 * <a id='lightheaded'></a>**[LightHeaded](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LightHeaded-364.zip>)** - Allows you to view WoWHead comments for quests in-game
 * <a id='littlebuddha'></a>**[LittleBuddha](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LittleBuddha1-3-0.zip>)** - chat addon designed to do only one thing and do it well. It manages the flashing of the chat tabs when a new message is received. You can enable/disable tab flashing for a variety of channels. This comes in especially handy if you have multiple chat tabs to separate channels like I do. I have a tab called "Guild" just for guild chat and another called "Whispers" just for whispers and BattleNet chat. With flashing enabled I don't have to constantly check if something is typed. The tab will flash when I receive a message.
-* <a id='littlewigs'></a>**[LittleWigs](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bigwigs-r12023-release-tauriwigs.zip>)** - Boss warnings for 5-man dungeons & scenarios. Depends on addon BigWigs (linked)
+* <a id='littlewigs'></a>**[LittleWigs (TauriWigs edition)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/b/Bigwigs-r12023-release-tauriwigs.zip>)** - Boss warnings for 5-man dungeons & scenarios. Depends on addon BigWigs (linked)
 * <a id='logger-hea-lit'></a>**[LoggerHeadLite](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LoggerHeadLite-r7.zip>)** - is a an automated combat logger for instances. It allows selecting specific instances. Commands: `/lh`, `/log`
 * <a id='lootster'></a>**[Lootster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Lootster-v3.3.2.zip>)** - a loot rolling interface that allows you to call for and capture loot roll, arbitrate ties and announce winner(s). In addition to managing simple rolls, it also manges various DKP styles, including the ability to automatically record points credited for attendance and debited for loot. For more information see the FAQ that is at the end of ##readme.htm## in the Lootster download. Commands: `/ls`
 * <a id='loremaster'></a>**[Loremaster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/Loremaster-002.zip>)** - Identifies quests for the Loremaster achievements that haven't yet been completed and helps you find them
