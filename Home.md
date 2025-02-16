@@ -57,6 +57,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [Dominos_BuffTimes](#domino-buf-tim)
 * [ExtraBar](#extrabar)
 * [jButtonFlash](#jbuttonflash)
+* [ncHoverBind](#nchoverbind)
 * [OPie](#opie)
 * [Profiles: Action bars](#profil-act-bar)
 * [Profiles: Keyboard binds](#profil-key-bin)
@@ -1101,6 +1102,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 ### <a name="n"></a>N <a href="#toc" class="goToc">⇧</a>
 
 * <a id='namepl-ool-b7vs'></a>**[NameplateCooldowns](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/n/NameplateCooldowns-50400.17.zip>)** - Shows the cooldowns of an enemy player above their nameplates
+* <a id='nchoverbind'></a>**[ncHoverBind](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/n/ncHoverBind.zip>)** - a simple addon that does one thing: binding buttons on mouseover. You can mouse over actionbuttons, spells in the spellbook and macro's in the macro pane and bind them while hovering. You can bind keys, mousebuttons 4 and 5 and the scrollwheel with this addon. If you made a mistake in binding, you can just press "Discard" and your old bindings are loaded. Real simple! Usage: Download and install. To start use either `/hb` or `/hoverbind`. Hover over buttons, spells or macro's and press a key, scroll with the mouse or press mousebutton 4 or 5. After you've bound your spell/items/macro's press "Save bindings" and your done! Due to request, HealBot users now use `/hvb`, instead of `/hb`. Sorry for any inconveniences.
 * <a id='needtoknow'></a>**[NeedToKnow](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/n/NeedToKnow_4_0_17.zip>)** - Track specific buffs, debuffs, and cooldowns with bars that always appear in the same place in the same color. NeedToKnow is great for short buffs and debuffs you use a lot. For example, a rogue could show bars for Slice and Dice, Rupture, and Garrote.
 * <a id='nicedamage'></a>**[NiceDamage](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/n/NiceDamage.zip>)** - Changes Damage and Healing Font
 * <a id='noguild'></a>**[NoGuild](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/n/NoGuild-f838fcb79d3b7eabb91180332a2045ffdab7717d.zip>)** - Block guild advertisements in whispers and public chat channels.
