@@ -251,7 +251,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [LittleBuddha](#littlebuddha)
 * **[MikScrollingBattleText](#mikscr-ngb-pdpb)**
     * contains a font save bug, if you change fonts. 
-    * Alternatives: [Dandruff xCT+](#xct-), [Parrot](#parrot), [sct](#sct)
+    * Alternatives: [Dandruff xCT+](#xct-), [Parrot](#parrot), [ScrollingCombatText (SCT)](#sct)
 * [NugComboBar](#nugcom-r-zkjy)
 * [NugRunning](#nugrunning)
 * **[Omen Threat Meter](#omen)**
@@ -263,7 +263,8 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [RightClick](#rightclick)
 * [RightClickModifier](#rightc-mod-4prh)
 * [Raeli's Spell Announcer (RSA)](#rsa)
-* [sct](#sct)
+* [ScrollingCombatText (SCT)](#sct)
+* [SCT - Damage](#sctd)
 * **[SpellFlash](#spellflash)**
 * [TrinketMenu](#trinke-u-7lbv)
 * [Vex Power](#vexpower)
@@ -1083,7 +1084,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='mapster'></a>**[Mapster](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Mapster_5.4.8.zip>)** - Simple Map Mod
 * <a id='masque'></a>**[Masque](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Masque-5.4.396.zip>)** - A dynamic button skinning add-on.
 * <a id='mature-uag-is0v'></a>**[MatureLanguageFilterOFF](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/maturelanguagefilteroff-4.3.0.7-mop.zip>)** - Turn the filter off and KEEP it off because it keeps getting turned on, even in-game sometimes.
-* <a id='mikscr-ngb-pdpb'></a>**[MikScrollingBattleText](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MikScrollingBattleText-5.7.131.zip>)** - Scrolls battle information around the character model. Bug: contains a font saving bug, if you change fonts. Alternatives: [Dandruff xCT+](#xct-), [Parrot](#parrot), [sct](#sct)
+* <a id='mikscr-ngb-pdpb'></a>**[MikScrollingBattleText](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MikScrollingBattleText-5.7.131.zip>)** - Scrolls battle information around the character model. Bug: contains a font saving bug, if you change fonts. Alternatives: [Dandruff xCT+](#xct-), [Parrot](#parrot), [ScrollingCombatText (SCT)](#sct)
 * <a id='min-arch'></a>**[Minimal Archaeology](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MinimalArchaeology-v5.4.0.zip>)** - Archaeology UI replacement, Archaeology History and more... 
 * <a id='minimalist'></a>**[Minimalist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/Minimalist-r125.zip>)** - A Collection of Automations and Interface Tweaks.
 * <a id='mbf'></a>**[Minimap Button Frame](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/m/MinimapButtonFrame_3_1_10c.zip>)** - Collects the minimap buttons and puts them into a moveable frame.
@@ -1230,7 +1231,8 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='saysapped'></a>**[SaySapped](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SaySapped131001.zip>)** - Says "Sapped" to alert those around you whenever a rogue saps you. Great for Arenas, Battlegrounds and World PvP!
 * <a id='scrap'></a>**[Scrap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Scrap_12.13.zip>)** - Sells all your junk at the merchant.
 * <a id='scrap-cleaner'></a>**[Scrap Cleaner](https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Scrap_Cleaner_9.zip)** - Deletes your cheapest Scrap when your bags get full, keeping them ready for more loot.
-* <a id='sct'></a>**[sct](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/sct-v6.65.zip>)** - Adds Scrolling Combat Text above your character
+* <a id='sct'></a>**[ScrollingCombatText (SCT)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/sct-v6.65.zip>)** - Adds Scrolling Combat Text above your character
+* <a id='sctd'></a>**[SCT - Damage](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/sctd-v6.65.zip>)** - Adds your damage to Scrolling Combat Text. It provides a way for you to see your damage in a static location. This can be useful against large mobs like those in MC, Bosses, etc... Can use SCT animations or its on built in style. Commands: `/sctdmenu` or click the SCTD button on the SCT options menu.
 * <a id='select'></a>**[Select](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Select_2_3_3_MoP.zip>)** - adds the /select macro command you can use instead of /use or /cast to use an item or spell among a list. Right-clicking your macro from the bars will pop out a menu where you can change the item or spell to use.
 * <a id='selljunk'></a>**[SellJunk](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SellJunk-3.0.10.zip>)** - Sells all junk in your inventory at once.
 * <a id='sexymap'></a>**[SexyMap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SexyMap-v2.4.15.zip>)** - Spice up your minimap with some sexy options.
