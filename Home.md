@@ -168,6 +168,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [RaidAchievement](#raidac-eme-94by)
 * [RaidBrowserMassInvite](#raid-bro-mas-inv)
 * [RaidBuffStatus](#raidbu-atu-bap4)
+* [RaidChecklist](#raid-che-lis)
 * [RaidSlackCheck](#raid-sla-che)
 * [Raid Tracker](#raid-tra)
 * [SavedInstances](#savedi-nce-bzno)
@@ -1214,6 +1215,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='reagen-toc-m4d6'></a>**[ReagentRestocker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/ReagentRestocker-v8.2.zip>)** - Automatically restocks your reagents, arrows, etc. when you visit the appropriate vendors or your bank.
 * <a id='recap'></a>**[Recap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Recap_4dot773.zip>)** - Displays the damage and healing of all participants in combat
 * <a id='recount'></a>**[Recount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Recount-2014-09-06-r1269.zip>)** - Records Damage and Healing for Graph Based Display.
+* <a id='raid-che-lis'></a>**[RaidChecklist](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/RaidChecklist-5.4.0.1.zip>)** - provides an at-a-glance overview of which core buffs, debuffs, dispels and crowd control abilities are available in the raid at the moment, and what class/spec/pet could bring each. It doesn't try to be a full-featured raid planner, but is instead targeted at those who want a more casual add-on which can assist them in putting together a balanced raid on the fly. It is also very useful for hunters wanting to pick a pet to fill a void in the abilities otherwise brought by the group. It comes with a plethora of different checklists, and has checklists for each and every class, with multiple options on what to include. Check out the configuration screen for the full list.
 * <a id='reforg-e-0rlj'></a>**[ReforgeLite](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/ReforgeLite-v1.38.zip>)** - Calculates optimal reforging for given weights/caps.
 * <a id='reforgerade'></a>**[Reforgerade](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Reforgerade-r52.zip>)** - Reforges your gear to the results returned by reforging calculators.
 * <a id='reload'></a>**[Reload](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Reload-1.1.2.zip>)** - Reload adds slash commands and customizable key bindings to reload your ui. Commands: `/rl`, `/reload`, `/reloadui`
