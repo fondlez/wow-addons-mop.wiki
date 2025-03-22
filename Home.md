@@ -1029,7 +1029,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 
 ### <a name="j"></a>J <a href="#toc" class="goToc">⇧</a>
 * <a id='jamba'></a>**[Jamba](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/j/JambaMoP5.4.2.zip>)** - designed specifically with Multiboxers in mind. It includes many tools that multiboxers will find indispensable when it comes to ease of interaction between your entire team. Jamba is not a key broadcaster. While it does communicate between multiple toons, you will still need a broadcasting option.
-* <a id='jbuttonflash'></a>**[jButtonFlash](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/j/jButtonFlash-1.0.0-fondlez.zip>)** - Add flash animation to pressed action button
+* <a id='jbuttonflash'></a>**[jButtonFlash](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/j/jButtonFlash-1.1.0-fondlez.zip>)** - Add flash animation to pressed action button
 * <a id='jshb'></a>**[JSHB 4 - Formerly JS' Hunter Bar](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/j/JSHB-v4.31.zip>)** - Configurable Hunter bar addon.
 * <a id='juked'></a>**[Juked](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/j/Juked-1.4.3.zip>)** - Tracks interrupts and important cooldowns.
 
