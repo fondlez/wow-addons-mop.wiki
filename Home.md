@@ -270,6 +270,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * **[SpellFlash](#spellflash)**
 * [TrinketMenu](#trinke-u-7lbv)
 * [Vex Power](#vexpower)
+* [WakeSpams](#wakespams)
 
 ### <a name="companions"></a>Companions <a href="#toc" class="goToc">⇧</a>
 * [Auto Safari Hat (ASH)](#auto-saf-hat)
@@ -1338,6 +1339,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 
 ### <a name="w"></a>W <a href="#toc" class="goToc">⇧</a>
 
+* <a id='wakespams'></a>**[WakeSpams](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WakeSpams-2.1.82-release.zip>)** - simple addon used to announce your usage of important abilities, such as mitigation cooldowns, powerups or interrupts, dispels, dispel resists, pet cooldowns, to your raid, party or in whisper to specific players.
 * <a id='warloc-rem'></a>**[WarlockReminder](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WarlockReminder-r20141016145931.zip>)** - Helpful reminders for Warlocks
 * <a id='watch'></a>**[watch](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/Watch-r33.zip>)** - a development addon that lets you display contents of variables and continually updates the result. Commands: `/rewatch`
 * <a id='weakau-mac'></a>**[WeakAuras (Maczuga backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/w/WeakAuras-MoP-1.2.14.zip>)** - A powerful, comprehensive utility for displaying graphics and information based on buffs, debuffs, and other triggers. Bug: progress texture animation bug. Alternatives: [WeakAuras (Maczuga backport + Inuk fix)](#weakau-inu)
