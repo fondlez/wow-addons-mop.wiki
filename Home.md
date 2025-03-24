@@ -535,6 +535,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [OmniBar-MoP (ManneN1 backport)](#omniba-mannen1)
 * [PvP Score Board](#pvp-sco-boa)
 * [PVPSound](#pvpsound)
+* [REFlex](#reflex)
 * [SafeQueue](#safequeue)
 * [sArena](#sarena)
 * [SaySapped](#saysapped)
@@ -1216,6 +1217,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='reagen-toc-m4d6'></a>**[ReagentRestocker](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/ReagentRestocker-v8.2.zip>)** - Automatically restocks your reagents, arrows, etc. when you visit the appropriate vendors or your bank.
 * <a id='recap'></a>**[Recap](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Recap_4dot773.zip>)** - Displays the damage and healing of all participants in combat
 * <a id='recount'></a>**[Recount](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Recount-2014-09-06-r1269.zip>)** - Records Damage and Healing for Graph Based Display.
+* <a id='reflex'></a>**[REFlex](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/REFlex-0.9.8.7.zip>)** - Recording statistics of played battlegrounds (both normal and rated) and arena matches. Recording honor gain history. CSV dump. Commands: `/reflex`, `/gg`.
 * <a id='reforg-e-0rlj'></a>**[ReforgeLite](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/ReforgeLite-v1.38.zip>)** - Calculates optimal reforging for given weights/caps.
 * <a id='reforgerade'></a>**[Reforgerade](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Reforgerade-r52.zip>)** - Reforges your gear to the results returned by reforging calculators.
 * <a id='reload'></a>**[Reload](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/r/Reload-1.1.2.zip>)** - Reload adds slash commands and customizable key bindings to reload your ui. Commands: `/rl`, `/reload`, `/reloadui`
