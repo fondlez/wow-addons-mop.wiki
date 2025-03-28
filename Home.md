@@ -352,6 +352,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [ItemRack](#itemrack)
 * [KibsItemLevel](#kibsit-vel-dsbw)
 * [oGear](#ogear)
+* [oGlow](#oglow)
 * [Outfitter](#outfitter)
 * **[Pawn](#pawn)**
 * [RatingBuster](#rating-er-4cde)
@@ -1133,6 +1134,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 ### <a name="o"></a>O <a href="#toc" class="goToc">⇧</a>
 
 * <a id='ogear'></a>**[oGear](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oGear-0.1.8.zip>)** - Check your gear at a glance. With one look you can see which piece you've forgotten to enchant or gem up. You can do the same with any friendly target.. just control-click and you'll see their gems, enchants and average item level in the lower right. Shift-clicking any gems or enchants will also insert the link into your current chat or auction window.
+* <a id='oglow'></a>**[oGlow](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/oGlow-2.2.4.zip>)** - light up your items, by adding a quality border to them. It will only display this border for common quality items and above.
 * <a id='omen'></a>**[Omen](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/Omen-v3.1.8.zip>)** - A lightweight, flexible, multi-target threat meter.
 * <a id='omniba-mannen1'></a>**[OmniBar (ManneN1 backport)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/OmniBar-v12.10-%5BManneN1%5D.zip>)** - an extremely lightweight addon that tracks enemy cooldowns. Now for MoP! To open the options panel, type `/ob`
 * <a id='omnicc'></a>**[OmniCC](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/o/OmniCC_5.4.3.zip>)** - Cooldown count for everything
