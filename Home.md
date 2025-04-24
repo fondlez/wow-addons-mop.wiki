@@ -1285,7 +1285,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='stuf'></a>**[Stuf Unit Frames](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Stuf-5.4.002a.zip>)** - replacement to StellarUF. Stuf has the same initial layout and feel of StellarUF, but Stuf is highly customizable.
 * <a id='sudoku'></a>**[Sudoku](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/sudoku-r23.zip>)** - creates unique Sudoku puzzles of various difficulties and provides an intuitive interface for solving them.
 * <a id='sunnart'></a>**[SunnArt](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SunnArt-3.68.zip>)** - Allows you to modify the size of the rendered 3D area of the screen with textured bars in the non-rendered areas
-* <a id='sushisort'></a>**[SushiSort](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SushiSort-v5.2.0.0.zip>)** - Bag ans Bank Sorting Addon. Access the menu with "/ss"
+* <a id='sushisort'></a>**[SushiSort](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SushiSort-v5.2.0.0.zip>)** - Bag and Bank Sorting Addon. Access the menu with "/ss"
 
 ### <a name="t"></a>T <a href="#toc" class="goToc">⇧</a>
 
