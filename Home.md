@@ -33,7 +33,8 @@ If you downloaded your addon from a Github site - usually via the green Code but
 
 <ins>Example</ins>
 * GOOD :white_check_mark: : `Interface\AddOns\LunaUnitFrames\LunaUnitFrames.toc`
-* BAD :x: : `Interface\AddOns\LunaUnitFrames-master\LunaUnitFrames\LunaUnitFrames.toc`
+* BAD :x: : `Interface\AddOns\LunaUnitFrames\LunaUnitFrames\LunaUnitFrames.toc`
+* BAD :x: : `Interface\AddOns\LunaUnitFrames-master\LunaUnitFrames.toc`
 
 ## <a name="browse-by-category"></a>Browse by Category <a href="#toc" class="goToc">⇧</a>
 
