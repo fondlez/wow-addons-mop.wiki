@@ -198,8 +198,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
     * Alternatives: [WeakAuras (Maczuga backport + Inuk fix)](#weakau-inu)
 * [WeakAuras (Maczuga backport + Inuk fix)](#weakau-inu) - **Try This Version!**
 * **[WeakAuras 2.0.8](#weakauras)**
-    * ancient final 2014 version of this workhorse addon for original Mists of Pandaria.
-    * only of technical or veteran interest. Use Alternatives instead.
+    * ancient final 2014 version of this workhorse addon for original Mists of Pandaria. Use Alternatives instead.
     * Alternatives: [WeakAuras (Maczuga backport + Inuk fix)](#weakau-inu)
 * [ZOMGBuffs](#zomgbuffs)
 
