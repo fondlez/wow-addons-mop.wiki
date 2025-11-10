@@ -706,6 +706,7 @@ Highly popular addons from Retail are marked in **[BOLD](#bold "Very bold, darin
 * [AffDots](#affdots)
 * [Bitten's SpellFlash: Warlock](#bit-spe-wlk)
 * [Ellipsis](#ellipsis)
+* [SoulSpeak](#soulspeak)
 * [WarlockReminder](#warloc-rem)
 
 #### <a name="warrior"></a>Warrior <a href="#toc" class="goToc">⇧</a>
@@ -1276,6 +1277,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='smartres2'></a>**[SmartRes2](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SmartRes2-Release_2.7.4.zip>)** - Co-ordinated targetless Party and Raid wipe recovery. Evolved
 * <a id='snowfa-rso-3p53'></a>**[SnowfallCursor](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SnowfallCursor_1.0.zip>)** - Highlights the cursor when it is moving
 * <a id='sorha-questlog'></a>**[SorhaQuestLog](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SorhaQuestLog-r106.zip>)** - allows the display of quests and achievements on the screen in a configurable way
+* <a id='soulspeak'></a>**[SoulSpeak](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SoulSpeak5.7.zip>)** - addon for warlocks to communicate and manage various soul events! Includes a soul shards manager to destroy shards above a maximum. Builtin support for LDB(Broker) panels.
 * <a id='spamal'></a>**[Spamalyzer](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/Spamalyzer-5.4.1.1-2-g80eb116.zip>)** - monitors and collects data for traffic on the AddOn communication channels in order to help identify AddOns which are sending unnecessary or excessive traffic.
 * <a id='spartanui'></a>**[SpartanUI](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpartanUI-3.2.1.zip>)** - User Interface combining elegant artwork with well designed features.
 * <a id='spell-ale-51'></a>**[SpellAlerter (5.1)](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/s/SpellAlerter-v2.15a.zip>)** - a basic spell alert mod based off the original SpellAlert mod. Features: Add any spell and ability you want to be alerted to; Three filters: Enemy Spellcasts, Enemy Buffs, and Friendly Debuffs; Additional filtering for players only (reduces spam from things such as Mirror Image); Each alert can have its own sound play. It's similar to making triggers in MSBT but a lot more simplified. Commands: `/sa` or `/spellalerter`. 
