@@ -9,12 +9,12 @@
 
 ### <a name="faq-addon-install"></a>How to install a WoW addon
 
-1. Install World of Warcraft to a location that is **not** read-only and does **not** have special permissions, e.g. bad locations would be `C:\Program Files`, `C:\Program Files (x86)` or `C:\Windows`. Best practice is to create a custom folder instead, e.g. `D:\Games\World of Warcraft`.
+1. Install World of Warcraft to a location that is **not** read-only and does **not** have special permissions, e.g. bad locations would be `C:\Program Files`, `C:\Program Files (x86)` or `C:\Windows`. Best practice is to create a custom folder instead, e.g. D:\Games\World of Warcraft.
 2. If you never launched WoW, double click WoW.exe or otherwise launch WoW.
 3. Log in with one of your characters.
 4. After login, exit the game completely. In future, to add new addons you will still need to exit the game to see them.
 5. Download the addon that you want.
-6. Extract it into the WoW `Interface\AddOns` folder, e.g. C:\GAMES\World of Warcraft\Interface\AddOns
+6. Extract it into the WoW `Interface\AddOns` folder, e.g. D:\GAMES\World of Warcraft\Interface\AddOns
     * [Tutorial: How to unzip a Zip file](<https://www.wikihow.com/Unzip-a-File#Windows>)
     * [Video Tutorial: How to unzip a Zip file](<https://www.youtube.com/watch?v=XAFwU2BQwHE>)
     * [Tutorial: How to extract a Rar file](https://www.wikihow.com/Unrar)
