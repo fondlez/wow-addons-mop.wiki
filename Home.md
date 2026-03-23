@@ -14,7 +14,7 @@
 3. Log in with one of your characters.
 4. After login, exit the game completely. In future, to add new addons you will still need to exit the game to see them.
 5. Download the addon that you want.
-6. Extract it into the WoW `Interface\AddOns` folder, e.g. D:\GAMES\World of Warcraft\Interface\AddOns
+6. Extract it into the WoW `Interface\AddOns` folder, e.g. D:\Games\World of Warcraft\Interface\AddOns
     * [Tutorial: How to unzip a Zip file](<https://www.wikihow.com/Unzip-a-File#Windows>)
     * [Video Tutorial: How to unzip a Zip file](<https://www.youtube.com/watch?v=XAFwU2BQwHE>)
     * [Tutorial: How to extract a Rar file](https://www.wikihow.com/Unrar)
