@@ -1059,7 +1059,7 @@ ElvUI is a full UI replacement. It completely replaces the default Blizzard UI a
 * <a id='last-sec'></a>**[Last Second Diminishing Returns Display](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LastSecond.zip>)** - show all relevant diminishing return timers on yourself, your party members, all arena opponents, your current target, and your focus. THIS ADDON WORKS OUTSIDE OF THE ARENA. Each display is individually movable, allowing maximum customization of your UI. You can also change the size of these displays. Each separate DR category is configurable, allowing you to customize the addon to only show certain spell groups. For example, if you were a rogue you would be able to turn off the "fear" DR category to avoid unnecessary clutter and information. You may also turn on and off all displays so that you see the ones you are interested in. For example, you can turn off the DR timer display on yourself and your party, and still see the DR timer displays on all 5 arena opponents if you wish.
 * <a id='leatri-plu-5rdh'></a>**[Leatrix_Plus](<https://github.com/fondlez/wow-addons-mop/raw/main/addons/l/LeatrixPlus_5.4.8.zip>)** - quality of life improvements to enhance the default user interface:
     * Automation: Party, Blockers, Character, Blizzard.
-    * Interaction: Vendor, Groups, Loot Alerts.
+    * Interaction: Vendor (Junk), Groups, Loot Alerts.
     * Chat: General, Mechanics, Chat Colors.
     * Text: Zone Text, Mail Text, Combat Text, Quest Detail Text, Error Text.
     * Interface: World Map + Fog of War reveal (cursor coordinates, map scale, map opacity, quest details), Controls, Minimap, Information, Frames.
